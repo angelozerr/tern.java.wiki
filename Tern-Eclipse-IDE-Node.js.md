@@ -14,7 +14,7 @@ After selecting Tern with node.js, you must configure the node.js runtime proces
 
 ### Native Node.js
 
-If you have installed node.js, select "Native Node.js" : 
+If you have [installed node.js](http://nodejs.org/), select "Native Node.js" : 
  
 ![Native Node.js](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_SelectNativeNodejs.png)
 
