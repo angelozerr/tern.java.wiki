@@ -5,7 +5,7 @@
 It is recommanded to use Eclipse JEE distribution because Tern Eclipse IDE works with JSDT (extends completion of JSDT).
 
 * Install Tern Eclipse IDE with update site available at http://oss.opensagres.fr/tern.repository/1.0.0-SNAPSHOT/
- * [Configure Nodejs](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js). 
+* [Configure Nodejs](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js). 
 
 ## Tern IDE - Configuration
 
