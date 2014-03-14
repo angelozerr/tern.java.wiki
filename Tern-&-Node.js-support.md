@@ -1,0 +1,17 @@
+[tern.js](http://ternjs.net/) provides the [node](https://github.com/marijnh/tern/blob/master/plugin/node.js) Tern plugin which gives a support for [Node.js](http://nodejs.org/).
+
+After installing and converting your project as Tern Project https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE , you can check the node plugin : 
+
+![Check Node Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_NodeJSCheckNodePlugin.png)
+
+After that you can benefit with Node.js completion on require : 
+
+![Require Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_NodeJSCompletionOnRequire.png)
+
+Tern is able to know the module of teh require and if you write require('fs'), you can benefit from fs functions completions : 
+
+![FS Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_NodeJSCompletionOnFSReadFile.png)
+
+Tern is able to know the type of the function argument and you can benefit from err functions completion : 
+
+![jQuery](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_NodeJSCompletionOnErr.png)
