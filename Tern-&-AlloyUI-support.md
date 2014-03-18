@@ -1,19 +1,33 @@
-# Why AlloyUI Tern plugin?
+# Completion for AUI Framework.
 
 [AlloyUI](http://alloyui.com/) is a framework built on top of YUI3 (JavaScript) that uses Bootstrap (HTML/CSS) to provide a simple API for building high scalable applications.
 
 [Liferay](https://www.liferay.com) uses [AlloyUI](http://alloyui.com/), so a Tern Plugin for AlloyUI is interesting to provide **AlloyUI completion in Javascript editor** in several context  :
 
- * **Eclipse IDE**: Liferay IDE could integrate Tern IDE to benefit from AlloyUI completion in JSDT Javascritpt Editor.
- * ** Web Browser**: WebContent can include some Javascript like AlloyUI. With the tern plugin, completion could be available for AUI. It exists today a CodeMirror Addon to plug it to tern, but AUI uses ACE Editor, but I think it will be easy to create it.
+ * **Eclipse IDE**: when you write JSP inside Eclipse IDE, you can use scripts with AUI. I think it should be cool to have completion on AUI framework.
+ * **Web Browser**: in the Liferay portal, you can edit WebContent, Template with a ACE EDitor and insert some scripts like AUI. I think it should be cool to have completion on AUI framework.
+ 
+# AlloyUI Tern plugin 
+ 
+[tern.js](http://ternjs.net/) is a Javascript inference engine which can be used in Browser context and with tern.java, this engine can be used in Java context and Eclipse IDE context.
+With tern, you can write your Tern plugin to manage your Javascript framework. the [alloyui.js](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/alloyui.js) 
+is a tern plugin which manages AUI. 
 
-PAY ATTENTION : the [alloyui.js](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/alloyui.js) tern plugin is just a simple POC.
-It manages just few methods of AUI functions like A.Node.one, A.Node.addClass, but not the whole. I think it should be very cool to generate Tern JSON Def from the AUI documentation. 
-For that, any help are welcome!
+But PAY Attention, it is just a simple POC. It manages just few methods of AUI functions like A.Node.one, A.Node.addClass, but not the whole. 
+
+I think it should be very cool to generate Tern JSON Def from the AUI documentation. For that, any help are welcome!
 
 # AlloyUI & Web Browser
 
-You can see online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/alloyui.html
+tern.js can be used inside a WebBrowser. It exists a CodeMirror Addon which is enable to plug tern with CodeMirror. 
+
+If you wish to see in action AUI & CodeMirror, you can play with the online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/alloyui.html
+
+Here a screenshot of AUI completion with CodeMirror : 
+
+![Completion with CodeMirror](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionWithCodeMirror.png)
+
+In Liferay context, ACE Editor is used. I think it's not very difficult to develop the same glue than tern CodeMirror addon, to use Tern in ACE.
 
 # AlloyUI & Eclipse IDE 
 
