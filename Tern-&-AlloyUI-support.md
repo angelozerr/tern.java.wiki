@@ -2,7 +2,11 @@
 
 [AlloyUI](http://alloyui.com/) is a framework built on top of YUI3 (JavaScript) that uses Bootstrap (HTML/CSS) to provide a simple API for building high scalable applications.
 
-[Liferay](https://www.liferay.com) uses [AlloyUI](http://alloyui.com/), so a Tern Plugin for AlloyUI is interesting to provide **AlloyUI completion in Javascript editor** in several context  :
+[Liferay](https://www.liferay.com) uses [AlloyUI](http://alloyui.com/), so a Tern Plugin for AlloyUI is interesting to provide **AlloyUI completion in Javascript editor** like this : 
+
+![Completion on AUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnYUINode.png)
+
+With Liferay, AlloyUI completion should be available in 2 contexts:
 
  * **Eclipse IDE**: when you write JSP inside Eclipse IDE, you can use scripts with AUI. I think it should be cool to have completion on AUI framework.
  * **Web Browser**: in the Liferay portal, you can edit WebContent, Template with a ACE EDitor and insert some scripts like AUI. I think it should be cool to have completion on AUI framework.
