@@ -1,6 +1,6 @@
 [tern.js](http://ternjs.net/) provides the [jquery](https://github.com/marijnh/tern/blob/master/defs/jquery.json) JSON Type Definition which gives a support for [jQuery](http://jquery.com/).
 
-After installing and convert your project as Tern Project https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE , you can check the jquery def.
+After installing and convert your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)) , you can check the jQuery def.
 
 After that you can benefit with jQuery completion on $ : 
 
