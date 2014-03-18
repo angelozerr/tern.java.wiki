@@ -2,6 +2,8 @@
 
 After installing and convert your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)) , you can check the jQuery def.
 
+![Check Node Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCheckDef.png)
+
 After that you can benefit with jQuery completion on $ : 
 
 ![jQuery](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnDollar.png)
