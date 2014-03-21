@@ -1,1 +1,13 @@
-Tern & CordovaJS support
+[tern.js](http://ternjs.net/) provides the [cordovajs](https://github.com/marijnh/tern/blob/master/plugin/cordovajs.js) Tern plug-in which gives a support for [Cordova.js](http://cordova.apache.org/).
+
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the [cordovajs](https://github.com/marijnh/tern/blob/master/plugin/cordovajs.js) plugin. 
+
+![Check CordovaJS Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_CordovaJSCheckCordovaJSPlugin.png)
+
+After that you can benefit with cordova.js completion for cordova object as well as on other variables and methods provided by CordovaJS: 
+
+![Completion For Cordova Object ](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_CordovaJSCompletionForCordovaObject.png)
+
+Tern is able to provide the the content assist on cordova object's members: 
+
+![Completion on Cordova Object](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_CordovaJSCompletionForCordovaObjectMembers.png)
