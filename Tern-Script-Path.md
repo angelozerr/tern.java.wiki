@@ -1,2 +1,80 @@
+Before using Tern IDE features (completion, hyperlink, etc) in Javascript files, you must configure **Tern Script Path** to load Javascript of your project. 
+Tern Script Path can be compared to "Java Build Path" in Java context with the JDT Plugin.
 
-See https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View#define-script-path
+It exists 3 kinds of script path : 
+
+ * **File** : you can set at hand each JS files which must be loaded or set HTML/JSP files which contains script element to load.
+ * **Folder** :  you can set the folder which contains your JS files to load. 
+ * **Project** : you can set a project (which have the tern nature) if you wish to load JS files coming from an external project.
+
+If you use [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse), you can see explanation about Tern script path too [here](See https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View#define-script-path).
+
+To explain how to configure tern script paths, we use a simple project which contains 2 JS files : 
+ 
+![JS Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsJSProject.png)
+ 
+The first thing you must to do is to configure this project to Tern project :
+ 
+ * with **Configure to Tern Project...** : if you wish to use Tern IDE. This action will add tern and to your project.
+ * with **Configure to AngularJS Project...** : if you wish to use [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse). This action will add tern and angular nature to your project.
+ 
+![Configure to Tern Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsConfigureToTernProject.png)
+ 
+After that, if your node.js path is well installed, you can use JS completion : 
+ 
+![Completion on Arr1](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionOnArr1.png)
+ 
+In this screenshot, you can see that only arr1 is shown and not arr2, because tern script path is not well configured.
+  
+# File - Tern Script Path
+ 
+In Tern->Script Paths, you can add your JS files with Add File : 
+ 
+![Add File](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsAddFile.png)
+ 
+If you expand file nodes, you will see the JS files which will be loaded : 
+ 
+![Add File](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsAddFileExpand.png)
+ 
+If you validate this configuration and you retry to open completion, you will see arr1 and arr2 : 
+ 
+![Completion with Add File](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionWithAddFile.png)
+ 
+# Folder - Tern Script Path
+ 
+You can do the same thing with "Add Folder" button by selecting your JS folder : 
+ 
+![Add File](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionAddFolder.png)
+ 
+If you expand file nodes, you will see the JS files which will be loaded : 
+ 
+![Add Folder](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsAddFolderExpand.png)
+ 
+If you validate this configuration and you retry to open completion, you will see arr1 and arr2 : 
+ 
+![Completion with Add Folder](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionWithAddFile.png)
+ 
+ # Project - Tern Script Path
+
+Imagine that you a second project (a commons project which hosts commons JS files) which hosts JS files taht you wish to use in your first project : 
+
+![Commons Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCommonsProject.png)
+
+This second project must be configured too as tern project otherwise you will not able to use it in the first project. If you use "Add Project" in the first project
+you will see that there none project to select.
+
+So you must configure your second project with script paths too : 
+
+![Commons Project to tern project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCommonsProjectToTernProject.png)
+
+In your first project, if you click on "Add Project", you will able to select your second project : 
+
+![Add Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsAddProject.png)
+ 
+If you expand file nodes, you will see the JS files which will be loaded : 
+ 
+![Add Folder](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsAddProjectExpand.png)
+ 
+If you validate this configuration and you retry to open completion, you will see arr1, arr2 and arr3 : 
+ 
+![Completion with Add Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionWithAddProject.png)
