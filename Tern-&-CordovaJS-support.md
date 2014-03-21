@@ -1,6 +1,4 @@
-Today [tern.java](https://github.com/angelozerr/tern.java) provides the [cordovajs](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/cordovajs.js) Tern plug-in which gives a support for [Cordova.js](http://cordova.apache.org/).
-
-We hope that the official [tern.js](http://ternjs.net/) whill host this plugin.
+Today [tern.java](https://github.com/angelozerr/tern.java) provides the [cordovajs](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/cordovajs.js) Tern plug-in which gives a support for [Cordova.js](http://cordova.apache.org/). (we hope that the official [tern.js](http://ternjs.net/) whill host this plugin).
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the cordovajs plugin. 
 
