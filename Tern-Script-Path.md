@@ -54,7 +54,7 @@ If you validate this configuration and you retry to open completion, you will se
  
 ![Completion with Add Folder](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionWithAddFile.png)
  
- # Project - Tern Script Path
+# Project - Tern Script Path
 
 Imagine that you a second project (a commons project which hosts commons JS files) which hosts JS files taht you wish to use in your first project : 
 
