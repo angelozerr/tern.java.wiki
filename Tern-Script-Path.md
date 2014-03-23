@@ -48,7 +48,7 @@ You can do the same thing with "Add Folder" button by selecting your JS folder :
  
 If you expand file nodes, you will see the JS files which will be loaded : 
  
-![Add Folder](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsAddFolderExpand.png)
+![Add Folder](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionAddFolderExpand.png)
  
 If you validate this configuration and you retry to open completion, you will see arr1 and arr2 : 
  
