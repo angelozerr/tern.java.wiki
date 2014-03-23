@@ -56,12 +56,12 @@ If you validate this configuration and you retry to open completion, you will se
  
 # Project - Tern Script Path
 
-Imagine that you a second project (a commons project which hosts commons JS files) which hosts JS files taht you wish to use in your first project : 
+Imagine that you have a second project which hosts JS files that you wish to use in your first project (a commons project which hosts commons JS files) : 
 
 ![Commons Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCommonsProject.png)
 
-This second project must be configured too as tern project otherwise you will not able to use it in the first project. If you use "Add Project" in the first project
-you will see that there none project to select.
+This second project must be configured too as tern project otherwise you will not able to use it in the first project. If you click on "Add Project" 
+in the first project, you will see that there none project to select.
 
 So you must configure your second project with script paths too : 
 
