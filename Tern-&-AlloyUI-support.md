@@ -14,18 +14,16 @@ With Liferay, AlloyUI completion should be available in 2 contexts:
 # AlloyUI Tern plugin 
  
 [tern.js](http://ternjs.net/) is a Javascript inference engine which can be used in Browser context and with tern.java, this engine can be used in Java context and Eclipse IDE context.
-With tern, you can write your Tern plugin to manage your Javascript framework. the [alloyui.js](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/alloyui.js) 
+With tern, you can write your Tern plugin to manage your Javascript framework. the [aui.js](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/aui.js) 
 is a tern plugin which manages AUI. 
 
-But PAY Attention, it is just a simple POC. It manages just few methods of AUI functions like A.Node.one, A.Node.addClass, but not the whole. 
-
-I think it should be very cool to generate Tern JSON Def from the AUI documentation. For that, any help are welcome!
+This tern plugin comes from [tern.yuidoc](https://github.com/angelozerr/tern.yuidoc/) project.
 
 # AlloyUI & Web Browser
 
 tern.js can be used inside a WebBrowser. It exists a CodeMirror Addon which is enable to plug tern with CodeMirror. 
 
-If you wish to see in action AUI & CodeMirror, you can play with the online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/alloyui.html
+If you wish to see in action AUI & CodeMirror, you can play with the online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/aui.html
 
 Here a screenshot of AUI completion with CodeMirror : 
 
@@ -35,7 +33,7 @@ In Liferay context, ACE Editor is used. I think it's not very difficult to devel
 
 # AlloyUI & Eclipse IDE 
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the AlloyUI plugin:
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the AlloyUI plugin (check aui.js) :
 
 ![Check AlloyUI Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICheckPlugin.png)
 
