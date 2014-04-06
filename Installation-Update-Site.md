@@ -9,6 +9,8 @@ IMPORTANT : if you had installed the http://oss.opensagres.fr/tern.repository/1.
 
 # Releases
 
-## 0.1.0
+## 0.1.0 
 
-Update site for 0.1.0 is available at http://oss.opensagres.fr/tern.repository/0.1.0/
+The Update site for 0.1.0 is available at http://oss.opensagres.fr/tern.repository/0.1.0/
+
+O.1.0 was released on 06/04/2014. 
