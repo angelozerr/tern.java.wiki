@@ -4,7 +4,7 @@
 
 It is recommanded to use Eclipse JEE distribution because Tern Eclipse IDE works with WebTools and JSDT (extends completion of JSDT), see [Technical-information](https://github.com/angelozerr/angularjs-eclipse/wiki/Technical-information) and [#29](https://github.com/angelozerr/angularjs-eclipse/issues/29).
 
-* Install Tern Eclipse IDE with update site available at http://oss.opensagres.fr/tern.repository/1.0.0-SNAPSHOT/
+* Install Tern Eclipse IDE with [update site](https://github.com/angelozerr/tern.java/wiki/Installation-Update-Site).
 * [Configure Nodejs](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js). 
 
 ## Tern IDE - Configuration
