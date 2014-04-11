@@ -1,4 +1,4 @@
-Tern IDE Wizard
+Tern Toolings
 
 # Tern Wizard
 
