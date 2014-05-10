@@ -45,6 +45,8 @@ you will see no warnings :
 
 ![Lint no warnings with YUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_LintJSEditorNoWarningsWithYUI.png)
 
+You can notice, that completion is available for the Y instance.
+
 If you use unknown property :
 
 	YUI().useXXX('node', function(Y) {
@@ -56,3 +58,4 @@ you will see the *Unknown property 'useXXX'* warning :
 
 ![Lint warnings with YUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_LintJSEditorWarningsWithYUI.png)
 
+You can notice, that completion is not available for the Y instance.
