@@ -10,7 +10,7 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 In the following sample, we have checked **browser** tern definition : 
 
-![Check browser Def](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_BrowserDef.png)
+![Check browser Def](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_BrowserCheckDef.png)
 
 Here sample validation with `document#getElementById`. If you use known property :
 
