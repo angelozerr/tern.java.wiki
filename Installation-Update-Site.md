@@ -14,3 +14,14 @@ NOTE : if you wish to use AngularJS Eclipse, please read [here](https://github.c
 ## 0.1.0 on 06/04/2014
 
 The Update site for 0.1.0 is available at http://oss.opensagres.fr/tern.repository/0.1.0/
+
+# Snapshot
+
+The Update site for 0.2.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/0.2.0-SNAPSHOT/
+
+## Features
+
+ * Tern lint to validate JS files : see https://github.com/angelozerr/tern.java/wiki/Tern-&-Validation
+ * Add Meteor support : see https://github.com/angelozerr/tern.java/wiki/Tern-&-Meteor-support
+ * Tern toolings : wizard to create tern plugin, def and CodeMirror/Ace/Orion editor with tern. See https://github.com/angelozerr/tern.java/wiki/Tern-Toolings
+ * Add icons for tern plugin/defs in the selection of plugins/defs.
