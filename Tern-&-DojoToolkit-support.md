@@ -6,11 +6,11 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 After that you can benefit with Dojo Toolkit completion : 
 
-![Dojo Toolkit Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDEDojoToolkitCompletionOnDojo.png)
+![Dojo Toolkit Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_DojoToolkitCompletionOnDojo.png)
 
 Completion works for dojo method :
 
-![Dojo Toolkit ById Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDEDojoToolkitCompletionOnDojoById.png)
+![Dojo Toolkit ById Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_DojoToolkitCompletionOnDojoById.png)
 
 If you have checked 'browser' tern plugin, you will benefit with Node methods :
 
