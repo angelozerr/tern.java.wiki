@@ -15,7 +15,8 @@ The Update site for 0.3.0-SNAPSHOT is available at http://oss.opensagres.fr/tern
 
 ## Features
 
-TODO
+ * Improve starts of node.js server : see https://github.com/angelozerr/tern.java/issues/52
+ * Manage version of Tern Plugin : see https://github.com/angelozerr/tern.java/issues/67
 
 # Releases
 
