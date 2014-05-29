@@ -2,7 +2,8 @@
 
 Tern IDE provides 2 Update Site for install it :
 
- * use http://oss.opensagres.fr/tern.repository/0.2.0/ if you wish to install the last release of tern IDE.
+ * use http://oss.opensagres.fr/tern.repository/0.2.0/ if you wish to install the last release of tern IDE. (Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
+[sources](https://github.com/Nodeclipse/www.nodeclipse.org/tree/gh-pages/updates/anide) )
  * http://oss.opensagres.fr/tern.repository/0.3.0-SNAPSHOT/ if you wish to install the current version of Tern IDE which is not released.
 
 IMPORTANT : if you had installed the http://oss.opensagres.fr/tern.repository/1.0.0-SNAPSHOT/, please uninstall it before installing Tern IDE, otherwise Eclipse update site will not install Tern IDE.
