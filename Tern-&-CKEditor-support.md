@@ -12,4 +12,4 @@ Completion works for CKEditor method :
 
 ![CKEditor Completion On Parser](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_CKEditorCompletionOnParser.png)
 
-This CKEDitor tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/ckeditor.html).
+This CKEditor tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/ckeditor.html).
