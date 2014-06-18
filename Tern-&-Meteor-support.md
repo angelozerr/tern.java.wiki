@@ -5,5 +5,5 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 ![Check Meteor Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_MeteorCheckPlugin.png)
 
 After that you can benefit with Meteor completion : 
-
+ 
 ![Meteor Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_MeteorCompletionOnMeteor.png)
