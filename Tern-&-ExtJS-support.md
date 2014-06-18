@@ -10,6 +10,6 @@ After that you can benefit with ExtJs completion :
 
 Completion works for ExtJs method : 
 
-![ExtJs Completion On Button](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_CKEditorCompletionOnButton.png)
+![ExtJs Completion On Button](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ExtJSCompletionOnButton.png)
 
 This ExtJs tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/extjs.html).
