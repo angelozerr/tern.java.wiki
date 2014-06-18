@@ -1,6 +1,6 @@
 [tern.jsduck](https://github.com/angelozerr/tern.jsduck) provides the [extjs](https://github.com/angelozerr/tern.jsduck/tree/master/plugin) tern plugin which gives you a support for [ExtJS](http://www.sencha.com/products/extjs/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Facets** item and can select the **extjs** tern plugin and the version : 
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Facets** item and select the **extjs** tern plugin and the version : 
 
 ![Select ExtJS Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ExtJSCheckPlugin.png)
 
