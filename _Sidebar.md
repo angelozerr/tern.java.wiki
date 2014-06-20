@@ -4,6 +4,7 @@
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
     - [Toolings](Tern-Toolings)
+    - [Tern Console](Tern-Console)
 - **Tern Modules**
     - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
     - [AlloyUI](Tern-&-AlloyUI-support)
