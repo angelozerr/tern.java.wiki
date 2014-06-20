@@ -11,5 +11,7 @@
     - [jQuery](Tern-&-jQuery-support)
     - [Liferay](Tern-&-Liferay-support)
     - [Meteor](Tern-&-Meteor-support)
+    - [Node.js](Tern-&-Node.js-support)
+    - [RequireJS](Tern-&-RequireJS-support)
 - **New and Noteworthy**
     - [0.3.0](0.3.0)
