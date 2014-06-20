@@ -9,3 +9,5 @@
     - [Google Maps](Tern-&-Google-Maps-support)
     - [Grunt](Tern-&-Grunt-support)
     - [jQuery](Tern-&-jQuery-support)
+    - [Liferay](Tern-&-Liferay-support)
+    - [Meteor](Tern-&-Meteor-support)
