@@ -2,6 +2,8 @@
 - **Tern IDE**
     - [Installation Update Site](Installation-Update-Site)
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
+    - [Tern Script Path](Tern-Script-Path)
+    - [Toolings](Tern-Toolings)
 - **Tern Modules**
     - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
     - [AlloyUI](Tern-&-AlloyUI-support)
