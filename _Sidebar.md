@@ -1,5 +1,6 @@
 ## Contents
 - **Tern Modules**
+    - [Angular](https://github.com/angelozerr/angularjs-eclipse)
     - [AlloyUI](Tern-&-AlloyUI-support)
     - [CKEditor](Tern-&-CKEditor-support)
     - [CordovaJS](Tern-&-CordovaJS-support)
