@@ -11,3 +11,5 @@
     - [jQuery](Tern-&-jQuery-support)
     - [Liferay](Tern-&-Liferay-support)
     - [Meteor](Tern-&-Meteor-support)
+- **New and Noteworthy**
+    - [0.3.0](0.3.0)
