@@ -11,3 +11,5 @@
 ### Options
 
 # Node.js preferences
+
+# Tern Hover
