@@ -1,6 +1,6 @@
 [tern.js](http://ternjs.net/) provides the [jquery](https://github.com/marijnh/tern/blob/master/defs/jquery.json) JSON Type Definition which gives a support for [jQuery](http://jquery.com/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Facets** item and select the **jquery** tern JSON Type Definition : 
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **jquery** tern JSON Type Definition : 
 
 ![Check jQuery Def](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCheckDef.png)
 
