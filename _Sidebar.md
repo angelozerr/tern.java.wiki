@@ -13,5 +13,6 @@
     - [Meteor](Tern-&-Meteor-support)
     - [Node.js](Tern-&-Node.js-support)
     - [RequireJS](Tern-&-RequireJS-support)
+    - [YUI Library](Tern-&-YUI-Library-support)
 - **New and Noteworthy**
     - [0.3.0](0.3.0)
