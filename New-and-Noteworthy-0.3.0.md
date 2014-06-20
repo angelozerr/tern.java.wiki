@@ -1,3 +1,5 @@
+https://github.com/angelozerr/tern.java/issues?milestone=1&page=1&state=closed
+
 # Tern Modules
 
 ## Version
