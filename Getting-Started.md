@@ -38,7 +38,7 @@ Now you must convert your project to Tern Project :
 
 # Preferences Settings
 
-This section explains how to configure tern and angular.
+This section explains how to configure tern to use a Javascript framework.
 
 ## Global Preferences
 
