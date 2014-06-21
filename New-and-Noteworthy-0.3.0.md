@@ -17,13 +17,14 @@ You can see :
 
     * **Details** : this tabs describe the tern module and gives sume useful links like the home page of the framework, bugs to create issues if you need improvements/fix for the tern plugin, help.
     * **Dependencies** : this tabs shows dependencies of the tern module. For instance jQuery module depends on browser and ecma5 modules (jQuery JSON Type Definition uses Element definition coming from browser). If you select jQuery and __their depencencies__ is checked, it will select too ecma5 and browser.
+    * **Options** : some tern plugin can be configured. Dee node and requirejs tern plugins.
 
 ## New support
 
  * ExtJS
  * CKEditor
  * Dojo Toolkit
- * 
+ * Google Maps
 
 # Node.js preferences
 
