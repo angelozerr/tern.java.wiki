@@ -104,9 +104,14 @@ At this step we have finished to configure Tern IDE Eclipse, now it's time to ch
 
 ## Javascript Editor
 
-Open a javascript editor and try to open completion for angular model:
+Open a javascript editor, fill it with :
 
-![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSEditor.png)
+	var arr = ["a", "b"];
+	arr.
+
+and try to open completion after dot of arr variable. It must show completion items for array :
+
+![Array Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ArrayCompletion.png)
 
 This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki-troubleshooting) section.
 
