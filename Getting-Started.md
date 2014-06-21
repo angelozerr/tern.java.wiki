@@ -4,7 +4,7 @@ This page explains how to install and configure **Tern IDE**. This Eclipse plugi
 which is written in javascript. To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used. It executes
 tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
 
-For instance, here a screenshot with a jQuery completion : 
+[tern.js](http://ternjs.net/) is able to manage any Javascript framework by developping a tern plugin (see [Tern modules](#Tern Modules) for know list of tern plugin. For instance, here a screenshot with a jQuery completion : 
 
 ![jQuery completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnOn.png)
 
