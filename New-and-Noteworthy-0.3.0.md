@@ -28,6 +28,10 @@ You can see :
 
 # Node.js preferences
 
+Starts of node.js server (see [issue 52](https://github.com/angelozerr/tern.java/issues/52) was improved with test number :
+
+![Node.js](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_NodeTestNumber.png)
+
 # Tern Hover
 
 Text hover was implemented inside JSDT editor with tern. Here a screenshot with jQuery:
