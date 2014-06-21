@@ -144,4 +144,4 @@ When you will have not problem, you can see the JSON request/response of the ter
 
 See [Tern Console](https://github.com/angelozerr/tern.java/wiki/Tern-Console) for more information.
 
-If you have again, problem, please create an issue [here](https://github.com/angelozerr/angularjs-eclipse/issues?state=open).
+If you have again, problem, please create an issue [here](https://github.com/angelozerr/tern.java/issues).
