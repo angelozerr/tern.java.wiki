@@ -42,7 +42,7 @@ Tern IDE is based on the javascript inference engine [tern.js](http://ternjs.net
  
  * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
-![Native Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationNativeNode.png)
+![Native Node](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernNodejsConfigurationNativeNode.png)
 
 when the  native node is selected, it searches node binary in default folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
 it searches in your node in your "PATH" environment.   
@@ -51,4 +51,4 @@ If you wish to [download and install node.js](http://nodejs.org/download/), it's
 
  * use an embed node. For that you must install the well embed node.js according your OS : 
 
-![Embed Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationEmbedNode.png)
+![Embed Node](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernNodejsConfigurationEmbedNode.png)
