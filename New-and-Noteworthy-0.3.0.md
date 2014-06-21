@@ -2,10 +2,25 @@ Here's a list of the most noteworthy things in the tern.java 0.3.0 release which
 
 # Tern Modules
 
-Since 0.3.0, Tern facets becomes Tern Modules. The UI to select a tern plugin or JSON Type Definition was improved : 
+Since 0.3.0, Tern facets becomes Tern Modules. 
 
-* Version
-* Details/Dependencies/Options
+## Tern Modules Property Page
+
+The UI to select a tern plugin or JSON Type Definition was improved : 
+
+![Google Maps Completion On Map](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_TernModulesOverview.png)
+
+You can see : 
+
+* Version : you can select the version of tern plugin (if it provides several version)
+* Details/Dependencies/Options : when you select a tern plugin, you can see details, dependencies and options of the tern plugin : 
+
+## New support
+
+ * ExtJS
+ * CKEditor
+ * Dojo Toolkit
+ * 
 
 # Node.js preferences
 
