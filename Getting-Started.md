@@ -134,10 +134,6 @@ To do that, you must active the tern console for your project:
 
 ![TernConsoleProjectProperties](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleProjectProperties.png)
 
-and open the tern console:
-
-![TernConsoleOpen](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOpen.png)
-
 If you retry to execute completion for instance to use tern server, you will see the node.js command and the error in the console:
 
 ![TernConsoleError](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleError.png)
