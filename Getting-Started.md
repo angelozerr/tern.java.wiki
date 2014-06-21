@@ -10,4 +10,13 @@ If you want to have AngularJS, please install [AngularJS Eclipse](https://github
 
 **Tern Eclipse IDE** is developped/tested with Eclipse Kepler. It is adwised to use Kepler (even if Tern Eclipse IDE could work with older version of Eclipse).
 
-To install Tern Eclipse, please read [Installation - Update Site](Installation-Update-Site) section.
+When you will use Tern Eclipse IDE update site you will see that:
+
+![Update site](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_PluginInstallationWithUpdateSite.png.png)
+
+You must select:
+
+ * select the well *Embed Node.js* according your OS, only if you have not [node.js](http://nodejs.org/) installed on your computer.
+ * **Tern** to use tern with Eclipse IDE.
+ * **Tern - JSDT** to benefit with angular (jquery, etc) completions and hyperlink in Javascript JSDT Editor.
+ * **Tern - server - Node.js** to use tern with node.js.
