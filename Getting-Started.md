@@ -4,6 +4,10 @@ This page explains how to install and configure **Tern IDE**. This Eclipse plugi
 which is written in javascript. To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used. It executes
 tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
 
+For instance, here a screenshot with a jQuery completion : 
+
+![jQuery completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnOn.png)
+
 If you want to have AngularJS, please install [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse) which is based on tern.java.
 
 # Installation 
@@ -61,7 +65,28 @@ This section is about "project properties" dialog which is available if you sele
 
 Tern module is a [Tern Plugin](http://ternjs.net/doc/manual.html#plugins) or [JSON Type definition](http://ternjs.net/doc/manual.html#typedef).
 
-todo...
+Here a list of available tern modules : 
+
+- [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
+- [AlloyUI](Tern-&-AlloyUI-support)
+- [CKEditor](Tern-&-CKEditor-support)
+- [CordovaJS](Tern-&-CordovaJS-support)
+- [Dojo Toolkit](Tern-&-DojoToolkit-support)
+- [ExtJS](Tern-&-ExtJS-support)
+- [Google Maps](Tern-&-Google-Maps-support)
+- [Grunt](Tern-&-Grunt-support)
+- [jQuery](Tern-&-jQuery-support)
+- [Liferay](Tern-&-Liferay-support)
+- [Meteor](Tern-&-Meteor-support)
+- [Node.js](Tern-&-Node.js-support)
+- [RequireJS](Tern-&-RequireJS-support)
+- [YUI Library](Tern-&-YUI-Library-support)
+
+You can select a tern module by clicking on the **Tern / Modules ** item : 
+
+
+
+ 
 
 For isntance if you select the angular plugin, it will give you the capability to retrieve module, controllers,(custom)  directives, etc from your javascript, manages completion hyperlink, hover, validation in HTML and Javascript editor. It's enable to emulate the angular injection on your $scope, $http, etc.
 
