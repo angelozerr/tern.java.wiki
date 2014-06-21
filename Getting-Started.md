@@ -94,4 +94,6 @@ You can select a tern module by clicking on the **Tern / Modules** item :
 
 When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your Javascript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
 
-![Script paths](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernScriptPathsConfiguration.png)
+![Script paths](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsConfiguration.png)
+
+For more information, please read [Tern Script Path](Tern-Script-Path)
