@@ -52,3 +52,27 @@ If you wish to [download and install node.js](http://nodejs.org/download/), it's
  * use an embed node. For that you must install the well embed node.js according your OS : 
 
 ![Embed Node](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernNodejsConfigurationEmbedNode.png)
+
+## Project preferences
+
+This section is about "project properties" dialog which is available if you select your project and use "Properties" menu item of the contextual menu (or Alt/Enter).
+
+### Tern Modules
+
+Tern module is a [Tern Plugin](http://ternjs.net/doc/manual.html#plugins) or [JSON Type definition](http://ternjs.net/doc/manual.html#typedef).
+
+todo...
+
+For isntance if you select the angular plugin, it will give you the capability to retrieve module, controllers,(custom)  directives, etc from your javascript, manages completion hyperlink, hover, validation in HTML and Javascript editor. It's enable to emulate the angular injection on your $scope, $http, etc.
+
+### JSON Tern definitions
+
+tern.js provides several [JSON Type definition](http://ternjs.net/doc/manual.html#typedef). If you wish to benefit with completion about browser model (ex: document.get...), select it. It provides too an ecma5, jquery definition. For angular, the definition is inside the angular plugin.
+
+![JSON Tern definitions](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernJSONTypeDefinitionConfiguration.png)
+
+### Scripts path
+
+When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your Javascript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
+
+![Script paths](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernScriptPathsConfiguration.png)
