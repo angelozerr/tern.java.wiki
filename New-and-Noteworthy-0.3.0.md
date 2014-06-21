@@ -21,10 +21,10 @@ You can see :
 
 ## New support
 
- * ExtJS
- * CKEditor
- * Dojo Toolkit
- * Google Maps
+* [CKEditor](Tern-&-CKEditor-support)
+* [Dojo Toolkit](Tern-&-DojoToolkit-support) 1.8 and 1.9 (with AMD)
+* [ExtJS](Tern-&-ExtJS-support)
+* [Google Maps](Tern-&-Google-Maps-support)
 
 # Node.js preferences
 
