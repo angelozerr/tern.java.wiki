@@ -8,7 +8,7 @@ Since 0.3.0, Tern facets becomes Tern Modules.
 
 The UI to select a tern plugin or JSON Type Definition was improved : 
 
-![Google Maps Completion On Map](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_TernModulesOverview.png)
+![Tern Modules](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_TernModulesOverview.png)
 
 You can see : 
 
@@ -29,3 +29,7 @@ You can see :
 # Node.js preferences
 
 # Tern Hover
+
+Text hover was implemented inside JSDT editor with tern. Here a screenshot with jQuery:
+
+![Tern Hover](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_TernHover.png)
