@@ -12,7 +12,7 @@ If you want to have AngularJS, please install [AngularJS Eclipse](https://github
 
 When you will use Tern Eclipse IDE update site you will see that:
 
-![Update site](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_PluginInstallationWithUpdateSite.png.png)
+![Update site](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_PluginInstallationWithUpdateSite.png)
 
 You must select:
 
