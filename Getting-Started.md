@@ -24,4 +24,4 @@ You must select:
 
 Now you must convert your project to Tern Project : 
 
-![Convert To Tern Project](https://github.com/angelozerr/angularjs-eclipse/wiki/images/EclipseIDE_ConvertToTernProject.png)
+![Convert To Tern Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ConvertToTernProject.png)
