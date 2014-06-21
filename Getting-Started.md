@@ -86,19 +86,9 @@ Here a list of available tern modules :
 - [RequireJS](Tern-&-RequireJS-support)
 - [YUI Library](Tern-&-YUI-Library-support)
 
-You can select a tern module by clicking on the **Tern / Modules ** item : 
+You can select a tern module by clicking on the **Tern / Modules** item : 
 
-
-
- 
-
-For isntance if you select the angular plugin, it will give you the capability to retrieve module, controllers,(custom)  directives, etc from your javascript, manages completion hyperlink, hover, validation in HTML and Javascript editor. It's enable to emulate the angular injection on your $scope, $http, etc.
-
-### JSON Tern definitions
-
-tern.js provides several [JSON Type definition](http://ternjs.net/doc/manual.html#typedef). If you wish to benefit with completion about browser model (ex: document.get...), select it. It provides too an ecma5, jquery definition. For angular, the definition is inside the angular plugin.
-
-![JSON Tern definitions](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernJSONTypeDefinitionConfiguration.png)
+![Tern Modules](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_DojoToolkitCheckPlugin.png)
 
 ### Scripts path
 
