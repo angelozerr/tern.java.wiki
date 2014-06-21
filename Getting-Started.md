@@ -97,3 +97,50 @@ When tern is used for completion, validation, hover, hyperlink, it must load bef
 ![Script paths](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsConfiguration.png)
 
 For more information, please read [Tern Script Path](Tern-Script-Path)
+
+# Let's go!
+
+At this step we have finished to configure Tern IDE Eclipse, now it's time to check that everything works (tern with node.js is well configured).
+
+## Javascript Editor
+
+Open a javascript editor and try to open completion for angular model:
+
+![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSEditor.png)
+
+This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki-troubleshooting) section.
+
+# Troubleshooting
+
+If you have checked your configuration and completion doesn't work for HTML and Javascript editor, it means that there is a problem with tern with node.js. To verify that you can see errors with :
+
+ * **Error log** view.
+ * **Tern console**
+
+## Error log view
+
+![TernErrorLog](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernErrorLog.png)
+
+## Tern console
+
+You can trace the start of node.js server and the request/response of the tern server by using the Eclipse console.
+
+To do that, you must active the tern console for your project:
+
+![TernConsoleProjectProperties](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleProjectProperties.png)
+
+and open the tern console:
+
+![TernConsoleOpen](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOpen.png)
+
+If you retry to execute completion for instance to use tern server, you will see the node.js command and the error in the console:
+
+![TernConsoleError](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleError.png)
+
+When you will have not problem, you can see the JSON request/response of the tern server when it is use it:
+
+![TernConsoleOK](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOK.png)
+
+See [Tern Console](https://github.com/angelozerr/tern.java/wiki/Tern-Console) for more information.
+
+If you have again, problem, please create an issue [here](https://github.com/angelozerr/angularjs-eclipse/issues?state=open).
