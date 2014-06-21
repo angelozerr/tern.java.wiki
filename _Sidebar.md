@@ -1,5 +1,6 @@
 ## Contents
 - **Tern IDE**
+    - [Getting Started](Getting-Started)
     - [Installation Update Site](Installation-Update-Site)
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
