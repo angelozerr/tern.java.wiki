@@ -27,3 +27,28 @@ You must select:
 Now you must convert your project to Tern Project : 
 
 ![Convert To Tern Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ConvertToTernProject.png)
+
+# Preferences Settings
+
+This section explains how to configure tern and angular.
+
+## Global Preferences
+
+This section is about "global preferences" dialog that you open  with **Window/Preferences**.
+
+### Node.js
+
+Tern IDE is based on the javascript inference engine [tern.js](http://ternjs.net/) which is written in Javascript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
+ 
+ * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
+
+![Native Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationNativeNode.png)
+
+when the  native node is selected, it searches node binary in default folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
+it searches in your node in your "PATH" environment.   
+
+If you wish to [download and install node.js](http://nodejs.org/download/), it's important to restart your computer before using Tern IDE in order to your OS update correctly your "PATH" environment with your installed node.js.
+
+ * use an embed node. For that you must install the well embed node.js according your OS : 
+
+![Embed Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationEmbedNode.png)
