@@ -10,7 +10,7 @@ If you want to have AngularJS, please install [AngularJS Eclipse](https://github
 
 **Tern IDE** is developped/tested with Eclipse Kepler. It is adwised to use Kepler (even if Tern IDE could work with older version of Eclipse).
 
-To install **Tern IDE*, please read [Installation - Update Site](Installation-Update-Site) section.
+To install **Tern IDE**, please read [Installation - Update Site](Installation-Update-Site) section.
 
 When you will use Tern IDE update site you will see that:
 
