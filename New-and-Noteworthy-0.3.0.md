@@ -25,6 +25,7 @@ You can see :
 * [Dojo Toolkit](Tern-&-DojoToolkit-support) 1.8 and 1.9 (with AMD)
 * [ExtJS](Tern-&-ExtJS-support)
 * [Google Maps](Tern-&-Google-Maps-support)
+* [Qooxdoo](Tern-&-Qooxdoo-support)
 
 # Node.js preferences
 
