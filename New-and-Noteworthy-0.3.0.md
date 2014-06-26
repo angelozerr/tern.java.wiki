@@ -29,9 +29,15 @@ You can see :
 
 # Node.js preferences
 
-Starts of node.js server (see [issue 52](https://github.com/angelozerr/tern.java/issues/52) was improved with test number :
+Starts of node.js server (see [issue 52](https://github.com/angelozerr/tern.java/issues/52)) was improved with test number :
 
 ![Node.js](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_NodeTestNumber.png)
+
+The first time, before executing completion, hover, hyperlink, validation is executed, a node.js server is started to execute tern.js. A thread waits that node.js server is started before requesting tern server for completion, hover, hyperlink, validation.
+
+Before test number, this thread waited once, during `N` ms.
+
+Now with test number, this thread waits during `N / TestNumber` ms and do that `TestNumber` times until node.js server is started.
 
 # Tern Hover
 
