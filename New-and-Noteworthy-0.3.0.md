@@ -37,7 +37,7 @@ The first time, before executing completion, hover, hyperlink, validation is exe
 
 Before test number, this thread waited once, during `N` ms.
 
-Now with test number, this thread waits during `N / TestNumber` ms and do that `TestNumber` times until node.js server is started.
+Now with test number, this thread waits during `N/TestNumber` ms and do that `TestNumber` times until node.js server is started.
 
 # Tern Hover
 
