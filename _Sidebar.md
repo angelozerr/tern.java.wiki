@@ -23,5 +23,6 @@
     - [RequireJS](Tern-&-RequireJS-support)
     - [YUI Library](Tern-&-YUI-Library-support)
 - **New and Noteworthy**
+    - [0.4.0](New-and-Noteworthy-0.4.0)
     - [0.3.0](New-and-Noteworthy-0.3.0)
     - [0.2.0](New-and-Noteworthy-0.2.0)
