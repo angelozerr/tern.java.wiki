@@ -1,6 +1,6 @@
 Here's a list of the most noteworthy things in the tern.java 0.3.0 release which will be available for download on ? 2014. You can see [issues for 0.4.0](https://github.com/angelozerr/tern.java/issues?milestone=2&page=1&state=closed) 
 
-# Javascript Editor
+# Javascript Editor 
 
 ## Context Information 
 
