@@ -6,5 +6,5 @@ Here's a list of the most noteworthy things in the tern.java 0.3.0 release which
 
 After comletion apply of function, the function is inserted with arguments and a hover over help tip for each parameters : 
 
-![Context Information for parameters](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_ContextInformationForParameters.pn)
+![Context Information for parameters](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_ContextInformationForParameters.png)
 
