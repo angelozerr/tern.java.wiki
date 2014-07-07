@@ -83,6 +83,7 @@ Here a list of available tern modules :
 - [Liferay](Tern-&-Liferay-support)
 - [Meteor](Tern-&-Meteor-support)
 - [Node.js](Tern-&-Node.js-support)
+- [Qooxdoo](Tern-&-Qooxdoo-support)
 - [RequireJS](Tern-&-RequireJS-support)
 - [YUI Library](Tern-&-YUI-Library-support)
 
