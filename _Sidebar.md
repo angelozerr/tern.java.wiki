@@ -17,6 +17,7 @@
     - [Grunt](Tern-&-Grunt-support)
     - [jQuery](Tern-&-jQuery-support)
     - [Liferay](Tern-&-Liferay-support)
+    - [Lint (Validation)](Tern-&-Validation)
     - [Meteor](Tern-&-Meteor-support)
     - [Node.js](Tern-&-Node.js-support)
     - [Qooxdoo](Tern-&-Qooxdoo-support)
