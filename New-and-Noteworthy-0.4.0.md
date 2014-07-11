@@ -18,3 +18,21 @@ After comletion apply of function, the function is inserted with arguments and a
 
 ![Context Information for parameters](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_ContextInformationForParameters.png)
 
+## Completion/Hover Popup
+
+Hover and compeltion uses a popup to display useful informations. This popup was improved by using BrowserInformationControl like JDT does : 
+
+ * image icons are used inside the popup
+ * hyperlink are available : click on hyperlink opens a Web Browser.
+
+Before this improvment, popup had not image and available hyperlink : 
+
+![Old Hover](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_OldTernHover.png)
+
+Since 4.0.0, the popup is improved. Here a screenshot with text hover :
+
+![New Hover](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_NewTernHover.png)
+
+Here a screenshot with completion : 
+
+![New Completion](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_NewTernCompletion.png)
