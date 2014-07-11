@@ -20,7 +20,7 @@ After comletion apply of function, the function is inserted with arguments and a
 
 ## Completion/Hover Popup
 
-Hover and compeltion uses a popup to display useful informations. This popup was improved by using BrowserInformationControl like JDT does : 
+Hover and completion uses a popup to display useful informations. This popup was improved by using BrowserInformationControl like JDT does : 
 
  * image icons are used inside the popup
  * hyperlink are available : click on hyperlink opens a Web Browser.
