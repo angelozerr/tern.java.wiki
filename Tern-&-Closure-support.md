@@ -42,7 +42,7 @@ After this configuration, tern-closure uses the Closure sources to provide compl
 
 ![Closure Hyperlink](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureHyperlink.png)
 
-## Closure hyperlink
+## Closure Validation
 
 If you select lint tern module, you will benefit with validation : 
 
