@@ -36,3 +36,7 @@ Since 4.0.0, the popup is improved. Here a screenshot with text hover :
 Here a screenshot with completion : 
 
 ![New Completion](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_NewTernCompletion.png)
+
+# New Tern modules support
+
+* [Closure Library](Tern-&-Closure-support)
