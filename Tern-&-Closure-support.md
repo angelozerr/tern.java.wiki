@@ -4,6 +4,20 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 ![Select Closure Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureCheckPlugin.png)
 
-Copy [sources of Closure](https://github.com/google/closure-library/) in your Eclipse project :
+After that you can benefit with goog provide/request completion : 
 
-TODO screenshots.
+![Goog Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureCompletionOnGoog.png)
+
+If you need more completion like goog.dom, etc, you need to copy [sources of Closure](https://github.com/google/closure-library/) in your Eclipse project :
+
+![Closure source](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureCopySource.png)
+
+You must configure this dirs as closure source : 
+
+![Closure source](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureConfigureGrepDirs.png)
+
+tern-closure uses the Closure sources to provide completion for classes :
+
+![Completion on DOM](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureCompletionOnDOm.png)
+
+You can use hyperlink to go to the source.   
