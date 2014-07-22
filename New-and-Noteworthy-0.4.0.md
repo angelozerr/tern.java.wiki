@@ -37,6 +37,12 @@ Here a screenshot with completion :
 
 ![New Completion](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_NewTernCompletion.png)
 
-# New Tern modules support
+# Tern modules support
 
-* [Closure Library](Tern-&-Closure-support)
+## Closure Library
+
+Add Closure Library support : 
+
+![Completion on DOM](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureCompletionOnDOm.png)
+
+For more information, please read [Closure Library](Tern-&-Closure-support)
