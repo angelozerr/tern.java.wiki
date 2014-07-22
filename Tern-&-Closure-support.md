@@ -1,4 +1,4 @@
-[tern-closure](https://github.com/google/tern-closure) provides the [closure]s(https://github.com/google/tern-closure/blob/master/closure.js) tern plugin which adds a support for [Closure Compiler annotations](https://developers.google.com/closure/compiler/docs/js-for-compiler) and the [Closure Library](https://developers.google.com/closure/library/)
+[tern-closure](https://github.com/google/tern-closure) provides the [closure](https://github.com/google/tern-closure/blob/master/closure.js) tern plugin which adds a support for [Closure Compiler annotations](https://developers.google.com/closure/compiler/docs/js-for-compiler) and the [Closure Library](https://developers.google.com/closure/library/)
 
 This support provides completion, hyperlink, text hover and validation for Closure framework. here a screenshot with Closure completion : 
 
