@@ -14,6 +14,8 @@ NOTE : if you wish to use AngularJS Eclipse, please read [here](https://github.c
 
 Update site for 0.4.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/0.4.0-SNAPSHOT/
 
+See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.4.0) for more information.
+
 ## 0.3.0 on 24/06/2014 (released)
 
 Update site for 0.3.0 is available at http://oss.opensagres.fr/tern.repository/0.3.0/
