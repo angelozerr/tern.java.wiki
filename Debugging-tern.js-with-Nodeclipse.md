@@ -36,6 +36,7 @@ In the global preferences Tern -> Node.js, select Remote access with 1234 port.
 
   ** add --port 1234 in the Program arguments
   ** Working Directory : ${workspace_loc:/test-requirejs}
+ 
  * Restart the debug
 
 # Go go go for the debug
