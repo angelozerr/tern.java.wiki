@@ -19,6 +19,8 @@ Node.js preferences page provides 2 access mode :
 *  **direct access** : this access mode is the **default preference**. When completion, hover, hyperlink, validation is executed it **starts tern.js with node.js server in a process**. Completion, hover, hyperlink, validation waits for that node.js process is started to communicate with the tern server.
 *  **remote access** :  this access mode doesn't start the tern.js server with node.js server. Completion, hover, hyperlink, validation tries to communicate with the tern server with **the port** configured. With this configuration an external process must start the tern server. For instance Nodeclipse can start the tern.js in debug mode. When Completion, hover, hyperlink, validation are executed, it calls the node.js server and we can debug tern plugin with breakpoint by using Nodeclipse.
 
+See [Debugging tern.js](https://github.com/angelozerr/tern.java/wiki/Debugging-tern.js-with-Nodeclipse) for more infomration.
+
 # JavaScript Editor 
 
 ## Context Information 
