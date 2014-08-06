@@ -10,7 +10,16 @@ Embedded Node.js installation was improved for the update site. Before 0.4.0, th
 
 ![Embedded node.js 0.4.0](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_UpdateSite040.png)
 
-# Javascript Editor 
+# Node.js Remote/Direct Access
+
+Node.js preferences page provides 2 access mode :
+
+![Node.js Access mode](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_NodeJSRemoteAccess.png)
+
+*  **direct access** : this access mode is the **default preference**. When completion, hover, hyperlink, validation is executed it **starts tern.js with node.js server in a process**. Completion, hover, hyperlink, validation waits for that node.js process is started to communicate with the tern server.
+ *  **remote access** :  this access mode doesn't start the tern.js server with node.js server. Completion, hover, hyperlink, validation tries to communicate with the tern server with **the port** configured. With this configuration an external process must start the tern server. For instance Nodeclipse can start the tern.js in debug mode. When Completion, hover, hyperlink, validation are executed, it calls the node.js server and we can debug tern plugin with breakpoint by using Nodeclipse.
+
+# JavaScript Editor 
 
 ## Context Information 
 
