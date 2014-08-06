@@ -56,7 +56,7 @@ Tern Hyperlink is now flagged as activated, in other words it appears before the
 
 # JavaScript & HTML Editor
 
-HTML, JSP can contains JavaScript. Before 0.4.0, Tern IDE supported only completion and Hyperlink features. O.4.0 supports now text hover and validation 
+HTML, JSP can contains JavaScript. Before 0.4.0, Tern IDE supported only completion and Hyperlink features. 0.4.0 supports now text hover and validation 
 with [Lint (Validation)](https://github.com/angelozerr/tern.java/wiki/Tern-&-Validation).
 
 ## Text Hover
