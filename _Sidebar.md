@@ -5,6 +5,7 @@
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
     - [Toolings](Tern-Toolings)
+    - [Debuuging tern.js with Nodeclipse](Debugging-tern.js-with-Nodeclipse)
     - [Tern Console](Tern-Console)
 - **Tern Modules**
     - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
