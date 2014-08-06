@@ -48,6 +48,10 @@ Here a screenshot with completion :
 
 ![New Completion](https://github.com/angelozerr/tern.java/wiki/images/0.4.0/EclipseIDE_NewTernCompletion.png)
 
+## Hyperlink activation
+
+Tern Hyperlink is now flagged as activated, in other words it appears before the JSDT Hyperlink : 
+
 # Tern modules support
 
 ## Closure Library
