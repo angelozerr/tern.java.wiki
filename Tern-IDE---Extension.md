@@ -1,4 +1,3 @@
-
 # Extension points
 
 ## ternNatureAdapters
@@ -17,4 +16,4 @@ Other products may declare a custom project nature to be treated as a Tern natur
 			name = "Some example project nature ID" />
 	</extension>
 
-See [issue 38](https://github.com/angelozerr/tern.java/pull/38)
+See [issue 38](https://github.com/angelozerr/tern.java/pull/38) and [issue 99](https://github.com/angelozerr/tern.java/issues/99#issuecomment-48016895)
