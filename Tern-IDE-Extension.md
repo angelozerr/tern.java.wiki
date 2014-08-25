@@ -7,7 +7,7 @@ This will allow Tern.java to be seamlessly integrated to other products. See [is
 Other products may declare a custom project nature to be treated as a Tern nature by adding the following extension into some plugin.xml with 
 **tern.eclipse.ide.core.ternNatureAdapters** extension point.
 
-Here a sample with **ternAdaptToNature** which adds automaticly tern nature for each project which have "org.nodeclipse.ui.NodeNature" nature and configure
+Here a sample with **ternAdaptToNature** which adds automaticly tern nature for each project which have **org.nodeclipse.ui.NodeNature** nature and configure
 the **.tern-poject** with **node** tern module :
 	
 	<extension point="tern.eclipse.ide.core.ternNatureAdapters">
