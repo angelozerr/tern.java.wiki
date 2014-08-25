@@ -13,6 +13,25 @@ the .tern-poject with **node"" tern module :
 	<extension point="tern.eclipse.ide.core.ternNatureAdapters">
 	    <ternAdaptToNature
 	        id="org.nodeclipse.ui.nature"
+	        name="NodeclipseTernNatureCapability" >
+	        <defaultModules>
+	            <module name="node" withDependencies="true"/>
+	        </defaultModules>
+	    </ternAdaptToNature>
+	</extension>
+	
+where ternAdaptToNature/@id is the nature to check to consider the project as tern project.
+
+This extension point avoids :
+
+ * configuring your node project with the menu item **Convert to Tern project...**
+ * select **node** tern module in your project properties Tern -> Modules.
+ 
+Note that you can do the same thing with ternAdaptToNature/@class : 
+
+	<extension point="tern.eclipse.ide.core.ternNatureAdapters">
+	    <ternAdaptToNature
+	        id="org.nodeclipse"
 	        name="NodeclipseTernNatureCapability"
 	            class="org.nodeclipse.ui.nature.NodeclipseTernNatureCapability" >
 	        <defaultModules>
@@ -20,7 +39,7 @@ the .tern-poject with **node"" tern module :
 	        </defaultModules>
 	    </ternAdaptToNature>
 	</extension>
-	
+
 where org.nodeclipse.ui.nature.**NodeclipseTernNatureCapability** looks like this : :
 
 	package org.nodeclipse.ui.nature;
@@ -36,12 +55,4 @@ where org.nodeclipse.ui.nature.**NodeclipseTernNatureCapability** looks like thi
 		public boolean hasTernNature(IProject project) throws CoreException {
 			return project.hasNature("org.nodeclipse.ui.NodeNature");
 		}	
-	}
-	
-This extension point avoids :
-
- * configuring your node project with the menu item **Convert to Tern project...**
- * select **node** tern module in your project properties Tern -> Modules.
- 	
-	
-	
+	}	
