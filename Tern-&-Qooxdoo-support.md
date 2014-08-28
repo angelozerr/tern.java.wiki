@@ -12,4 +12,4 @@ Completion works for Qooxdoo method :
 
 ![Qooxdoo Completion On Button](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_QooxdooCompletionOnList.png)
 
-This Qooxdoo tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/qooxdoo.html).
+This Qooxdoo tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-JavaScript/demo/qooxdoo.html).

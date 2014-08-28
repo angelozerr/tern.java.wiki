@@ -1,6 +1,6 @@
 When you develop a JavaScript tern plugin you can debug it with breakpoints by using : 
 
- * Web Browser tooling like [Chrome Developer Tools](https://developer.chrome.com/devtools/index#debugging-javascript). It works great but some tern plugin can works only with node.js like [Closure Library](https://github.com/angelozerr/tern.java/wiki/Tern-&-Closure-support)
+ * Web Browser tooling like [Chrome Developer Tools](https://developer.chrome.com/devtools/index#debugging-JavaScript). It works great but some tern plugin can works only with node.js like [Closure Library](https://github.com/angelozerr/tern.java/wiki/Tern-&-Closure-support)
  * To debug tern plugin which works only with node.js, you can use [Nodeclipse](http://www.nodeclipse.org/)
 
 This section explains step by step how to debug with breakpoints [RequireJS](https://github.com/angelozerr/tern.java/wiki/Tern-&-RequireJS-supportt) tern plugin with [Nodeclipse](http://www.nodeclipse.org/)

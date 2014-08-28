@@ -16,7 +16,7 @@ Tern is able to provide the the content assist on cordova object's members:
 
 tern.js can be used inside a WebBrowser. It exists a CodeMirror Addon which is enable to plug tern with CodeMirror. 
 
-If you wish to see in action CordovaJS & CodeMirror, you can play with the online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/cordovajs.html
+If you wish to see in action CordovaJS & CodeMirror, you can play with the online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-JavaScript/demo/cordovajs.html
 
 Here a screenshot of CordovaJS completion with CodeMirror : 
 

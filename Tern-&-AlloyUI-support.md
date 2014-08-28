@@ -23,7 +23,7 @@ This tern plugin comes from [tern.yuidoc](https://github.com/angelozerr/tern.yui
 
 tern.js can be used inside a WebBrowser. It exists a CodeMirror Addon which is enable to plug tern with CodeMirror. 
 
-If you wish to see in action AUI & CodeMirror, you can play with the online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-javascript/demo/aui.html
+If you wish to see in action AUI & CodeMirror, you can play with the online demo at http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-JavaScript/demo/aui.html
 
 Here a screenshot of AUI completion with CodeMirror : 
 

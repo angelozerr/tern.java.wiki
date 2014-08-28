@@ -1,7 +1,7 @@
 # Getting Started
 
-This page explains how to install and configure **Tern IDE**. This Eclipse plugin is based on the powerful javascript inference engine [tern.js](http://ternjs.net/)
-which is written in javascript. 
+This page explains how to install and configure **Tern IDE**. This Eclipse plugin is based on the powerful JavaScript inference engine [tern.js](http://ternjs.net/)
+which is written in JavaScript. 
 
 You can see [the online tern demo](http://ternjs.net/doc/demo.html) which uses tern in Web Browser with CodeMirror.
 
@@ -46,7 +46,7 @@ This section is about "global preferences" dialog that you open  with **Window/P
 
 ### Node.js
 
-Tern IDE is based on the javascript inference engine [tern.js](http://ternjs.net/) which is written in JavaScript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
+Tern IDE is based on the JavaScript inference engine [tern.js](http://ternjs.net/) which is written in JavaScript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
  
  * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
@@ -94,7 +94,7 @@ You can select a tern module by clicking on the **Tern / Modules** item :
 
 ### Scripts path
 
-When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your JavaScript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
+When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your JavaScript. To do that you must configure your script paths by selecting your js folder which contains your JavaScripts (it's the same thing than for Java build path) :
 
 ![Script paths](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsConfiguration.png)
 
@@ -106,7 +106,7 @@ At this step we have finished to configure Tern IDE Eclipse, now it's time to ch
 
 ## JavaScript Editor
 
-Open a javascript editor, fill it with :
+Open a JavaScript editor, fill it with :
 
 	var arr = ["a", "b"];
 	arr.
