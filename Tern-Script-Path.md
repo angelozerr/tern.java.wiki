@@ -1,4 +1,4 @@
-Before using Tern IDE features (completion, hyperlink, etc) in Javascript files, you must configure **Tern Script Path** to load Javascript of your project. 
+Before using Tern IDE features (completion, hyperlink, etc) in JavaScript files, you must configure **Tern Script Path** to load JavaScript of your project. 
 Tern Script Path can be compared to "Java Build Path" in Java context with the JDT Plugin.
 
 It exists 3 kinds of script path : 

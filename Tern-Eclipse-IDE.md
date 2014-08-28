@@ -23,7 +23,7 @@ It is recommanded to use Eclipse JEE distribution because Tern Eclipse IDE works
 
 ## Completion with JSDT
 
-If you open a Javascript file with the JSDT Editor, you can benefit with Tern completion : 
+If you open a JavaScript file with the JSDT Editor, you can benefit with Tern completion : 
 
 ![Tern Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernAngularCompletion.png)
 

@@ -2,7 +2,7 @@
 
 [AlloyUI](http://alloyui.com/) is a framework built on top of YUI3 (JavaScript) that uses Bootstrap (HTML/CSS) to provide a simple API for building high scalable applications.
 
-[Liferay](https://www.liferay.com) uses [AlloyUI](http://alloyui.com/), so a Tern Plugin for AlloyUI is interesting to provide **AlloyUI completion in Javascript editor** like this : 
+[Liferay](https://www.liferay.com) uses [AlloyUI](http://alloyui.com/), so a Tern Plugin for AlloyUI is interesting to provide **AlloyUI completion in JavaScript editor** like this : 
 
 ![Completion on AUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnYUINode.png)
 
@@ -13,8 +13,8 @@ With Liferay, AlloyUI completion should be available in 2 contexts:
  
 # AlloyUI Tern plugin 
  
-[tern.js](http://ternjs.net/) is a Javascript inference engine which can be used in Browser context and with tern.java, this engine can be used in Java context and Eclipse IDE context.
-With tern, you can write your Tern plugin to manage your Javascript framework. the [aui.js](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/aui.js) 
+[tern.js](http://ternjs.net/) is a JavaScript inference engine which can be used in Browser context and with tern.java, this engine can be used in Java context and Eclipse IDE context.
+With tern, you can write your Tern plugin to manage your JavaScript framework. the [aui.js](https://github.com/angelozerr/tern.java/blob/master/core/tern.server.nodejs/node_modules/tern/plugin/aui.js) 
 is a tern plugin which manages AUI. 
 
 This tern plugin comes from [tern.yuidoc](https://github.com/angelozerr/tern.yuidoc/) project.

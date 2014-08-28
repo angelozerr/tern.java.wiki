@@ -8,7 +8,7 @@ You can see [the online tern demo](http://ternjs.net/doc/demo.html) which uses t
 To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used. It executes
 tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
 
-[tern.js](http://ternjs.net/) is able to manage any Javascript framework by developping a tern plugin (see [Tern modules](#tern-modules) to know list of tern plugin). For instance, here a screenshot with a jQuery completion : 
+[tern.js](http://ternjs.net/) is able to manage any JavaScript framework by developping a tern plugin (see [Tern modules](#tern-modules) to know list of tern plugin). For instance, here a screenshot with a jQuery completion : 
 
 ![jQuery completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnOn.png)
 
@@ -38,7 +38,7 @@ Now you must convert your project to Tern Project :
 
 # Preferences Settings
 
-This section explains how to configure tern to use a Javascript framework.
+This section explains how to configure tern to use a JavaScript framework.
 
 ## Global Preferences
 
@@ -46,7 +46,7 @@ This section is about "global preferences" dialog that you open  with **Window/P
 
 ### Node.js
 
-Tern IDE is based on the javascript inference engine [tern.js](http://ternjs.net/) which is written in Javascript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
+Tern IDE is based on the javascript inference engine [tern.js](http://ternjs.net/) which is written in JavaScript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
  
  * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
@@ -94,7 +94,7 @@ You can select a tern module by clicking on the **Tern / Modules** item :
 
 ### Scripts path
 
-When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your Javascript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
+When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your JavaScript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
 
 ![Script paths](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsConfiguration.png)
 
@@ -104,7 +104,7 @@ For more information, please read [Tern Script Path](Tern-Script-Path)
 
 At this step we have finished to configure Tern IDE Eclipse, now it's time to check that everything works (tern with node.js is well configured).
 
-## Javascript Editor
+## JavaScript Editor
 
 Open a javascript editor, fill it with :
 
@@ -119,7 +119,7 @@ This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki
 
 # Troubleshooting
 
-If you have checked your configuration and completion doesn't work for HTML and Javascript editor, it means that there is a problem with tern with node.js. To verify that you can see errors with :
+If you have checked your configuration and completion doesn't work for HTML and JavaScript editor, it means that there is a problem with tern with node.js. To verify that you can see errors with :
 
  * **Error log** view.
  * **Tern console**
