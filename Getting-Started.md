@@ -10,23 +10,23 @@ tern.js with [node.js](http://nodejs.org/). That's why you will see that, you mu
 
 [tern.js](http://ternjs.net/) is able to manage any JavaScript framework by developping a tern plugin (see [Tern modules](#tern-modules) to know list of tern plugin). For instance, here a screenshot with a jQuery completion : 
 
-![jQuery completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnOn.png)
+![jQuery completion](images/EclipseIDE_jQueryCompletionOnOn.png)
 
 If you want to use AngularJS, please install [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse) which is based on tern.java.
 
 # Installation 
 
-**Tern IDE** is developped/tested with Eclipse Kepler. It is adwised to use Kepler (even if Tern IDE could work with older version of Eclipse).
+**Tern IDE** is developped/tested with Eclipse 4.4 (Luna). It is advised to use Luna (even if Tern IDE could work with older version of Eclipse).
 
 To install **Tern IDE**, please read [Installation - Update Site](Installation-Update-Site) section.
 
 When you will use Tern IDE update site you will see that:
 
-![Update site](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_PluginInstallationWithUpdateSite.png)
+![Update site](images/EclipseIDE_PluginInstallationWithUpdateSite.png)
 
 You must select:
 
- * the well *Embed Node.js* according your OS, only if you have not [node.js](http://nodejs.org/) installed on your computer.
+ * **Tern - Embed Node.js** if you have not [node.js](http://nodejs.org/) installed on your computer. Node.js is required to execute tern.js.
  * **Tern IDE** to use tern with Eclipse IDE.
  * **Tern - Tooling** if you want to generate tern plugin, JSON Type Definition or Web Browser editor (CodeMirror, Ace, Orion) with tern. For more information please read [Tern Toolings](Tern-Toolings)
 
@@ -34,7 +34,7 @@ You must select:
 
 Now you must convert your project to Tern Project : 
 
-![Convert To Tern Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ConvertToTernProject.png)
+![Convert To Tern Project](images/EclipseIDE_ConvertToTernProject.png)
 
 # Preferences Settings
 
@@ -50,7 +50,7 @@ Tern IDE is based on the JavaScript inference engine [tern.js](http://ternjs.net
  
  * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
-![Native Node](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernNodejsConfigurationNativeNode.png)
+![Native Node](images/EclipseIDE_TernNodejsConfigurationNativeNode.png)
 
 when the  native node is selected, it searches node binary in default folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
 it searches in your node in your "PATH" environment.   
@@ -59,7 +59,7 @@ If you wish to [download and install node.js](http://nodejs.org/download/), it's
 
  * use an embed node. For that you must install the well embed node.js according your OS : 
 
-![Embed Node](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernNodejsConfigurationEmbedNode.png)
+![Embed Node](images/EclipseIDE_TernNodejsConfigurationEmbedNode.png)
 
 ## Project preferences
 
@@ -90,13 +90,13 @@ Here a list of available tern modules :
 
 You can select a tern module by clicking on the **Tern / Modules** item : 
 
-![Tern Modules](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_DojoToolkitCheckPlugin.png)
+![Tern Modules](images/EclipseIDE_DojoToolkitCheckPlugin.png)
 
 ### Scripts path
 
 When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your JavaScript. To do that you must configure your script paths by selecting your js folder which contains your JavaScripts (it's the same thing than for Java build path) :
 
-![Script paths](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsConfiguration.png)
+![Script paths](images/EclipseIDE_TernScriptPathsConfiguration.png)
 
 For more information, please read [Tern Script Path](Tern-Script-Path)
 
@@ -113,7 +113,7 @@ Open a JavaScript editor, fill it with :
 
 and try to open completion after dot of arr variable. It must show completion items for array :
 
-![Array Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ArrayCompletion.png)
+![Array Completion](images/EclipseIDE_ArrayCompletion.png)
 
 This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki-troubleshooting) section.
 
@@ -144,6 +144,6 @@ When you will have not problem, you can see the JSON request/response of the ter
 
 ![TernConsoleOK](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOK.png)
 
-See [Tern Console](https://github.com/angelozerr/tern.java/wiki/Tern-Console) for more information.
+See [Tern Console](Tern-Console) for more information.
 
 If you have again, problem, please create an issue [here](https://github.com/angelozerr/tern.java/issues).
