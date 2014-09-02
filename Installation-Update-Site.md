@@ -16,7 +16,7 @@ Update site for 0.6.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.rep
 
 ## 0.5.0 on 01/09/2014 (released)
 
-Update site for 0.5.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/0.5.0/
+Update site for 0.5.0 is available at http://oss.opensagres.fr/tern.repository/0.5.0/
 
 See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.5.0) for more information.
 
