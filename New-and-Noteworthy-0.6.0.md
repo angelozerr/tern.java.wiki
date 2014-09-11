@@ -11,3 +11,13 @@ Before 0.6.0, tern completions items was displayed after JSDT completion items :
 Since 0.6.0, tern completions items is displayed before JSDT completion items : 
 
 ![JSDT After Tern](https://github.com/angelozerr/tern.java/wiki/images/0.6.0/EcLipseIDE_JSDTAfterTernCompletion.png)
+
+# Tern modules support
+
+## Google Apps Script
+
+Add Google Apps Script support : 
+
+![Completion on Body](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_GASCompletionOnBody.png)
+
+For more information, please read [Google Apps Script](Tern-&-Google-Apps-Script-support)
