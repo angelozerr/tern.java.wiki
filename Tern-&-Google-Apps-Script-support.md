@@ -4,7 +4,7 @@ This support provides completion, hyperlink, text hover and validation for Googl
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **gas** tern plugin : 
 
-![Select ExtJS Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_GASCheckPlugin.png)
+![Select GAS Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_GASCheckPlugin.png)
 
 After that you can benefit with Google Apps Script completion : 
 
