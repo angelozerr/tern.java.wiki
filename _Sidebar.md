@@ -15,6 +15,7 @@
     - [CordovaJS](Tern-&-CordovaJS-support)
     - [Dojo Toolkit](Tern-&-DojoToolkit-support)
     - [ExtJS](Tern-&-ExtJS-support)
+    - [Google Apps Script](Tern-&-Google-Apps-Script-support)
     - [Google Maps](Tern-&-Google-Maps-support)
     - [Grunt](Tern-&-Grunt-support)
     - [jQuery](Tern-&-jQuery-support)
