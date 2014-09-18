@@ -5,7 +5,7 @@
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
     - [Toolings](Tern-Toolings)
-    - [Debuuging tern.js](Debugging-tern.js-with-Nodeclipse)
+    - [Debugging tern.js](Debugging-tern.js-with-Nodeclipse)
     - [Tern Console](Tern-Console)
     - [Features](Features)
 - **Tern Modules**
