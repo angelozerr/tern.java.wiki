@@ -34,6 +34,8 @@ Severity of validation rule of the [Lint (Validation)](Tern-&-Validation) can be
 
 ![Lint options](images/0.6.0/EcLipseIDE_TernLintOptions.png)
 
+Please read [Validation Rules](https://github.com/angelozerr/tern-lint/wiki/Validation-Rules) to know what this tern lint is able to validate.
+
 ## Google Apps Script
 
 Add Google Apps Script support : 
