@@ -2,6 +2,8 @@
 
 [tern-lint](https://github.com/angelozerr/tern-lint) provides the [lint.js](https://github.com/angelozerr/tern-lint/blob/master/lint.js) Tern plugin which is enable to validate your JS files. Please note, that this lint.js is experimetal.
 
+Please read [Validation Rules](https://github.com/angelozerr/tern-lint/wiki/Validation-Rules) to know what this tern lint is able to validate.
+
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the **lint** plugin. 
 
 ![Check Lint Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_LintCheckPlugin.png)
