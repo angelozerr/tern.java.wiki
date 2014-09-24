@@ -98,3 +98,7 @@ public class AlloyFileConfiguration implements ITernFileConfiguration {
 	}
 }
 ```
+
+### Sample
+
+See Liferay IDE https://github.com/liferay/liferay-ide/blob/master/jsdt/plugins/com.liferay.ide.alloy.core/plugin.xml#L85
