@@ -55,4 +55,46 @@ where org.nodeclipse.ui.nature.**NodeclipseTernNatureCapability** looks like thi
 		public boolean hasTernNature(IProject project) throws CoreException {
 			return project.hasNature("org.nodeclipse.ui.NodeNature");
 		}	
-	}	
+	}
+
+## ternFileConfigurations
+
+Tern IDE is enable to support JavaScript inside HTML when script is declared inside script element. If you wish to support other HTML element, you can do it with **tern.eclipse.ide.core.ternFileConfigurations** extension point.
+
+Here a sample which supports both Liferay AlloyUI tag <aui:script> and standard <script> elements : 
+
+```xml
+<extension
+      point="tern.eclipse.ide.core.ternFileConfigurations">
+   <configuration
+         class="com.liferay.ide.alloy.core.AlloyFileConfiguration">
+   </configuration>
+</extension>
+```
+AlloyFileConfiguration : 
+
+```java
+package com.liferay.ide.alloy.core;
+
+import org.eclipse.core.resources.IFile;
+
+import tern.eclipse.ide.core.ITernFileConfiguration;
+import tern.server.protocol.html.ScriptTagRegion;
+
+public class AlloyFileConfiguration implements ITernFileConfiguration {
+
+	public static final ScriptTagRegion AUI_SCRIPT_TAG = new ScriptTagRegion(
+			"aui:script");
+
+	public static final ScriptTagRegion[] ALLOYUI_SCRIPT_TAGS = new ScriptTagRegion[] {
+			ScriptTagRegion.SCRIPT_TAG, AUI_SCRIPT_TAG };
+
+	@Override
+	public ScriptTagRegion[] getScriptTags(IFile file) {
+		if ("jsp".equals(file.getFileExtension())) {
+			return ALLOYUI_SCRIPT_TAGS;
+		}
+		return null;
+	}
+}
+```
