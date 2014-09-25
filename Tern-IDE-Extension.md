@@ -36,7 +36,7 @@ Note that you can do the same thing with ternAdaptToNature/@class :
     <ternAdaptToNature
         id="org.nodeclipse"
         name="NodeclipseTernNatureCapability"
-            class="org.nodeclipse.ui.nature.NodeclipseTernNatureCapability" >
+        class="org.nodeclipse.ui.nature.NodeclipseTernNatureCapability" >
         <defaultModules>
             <module name="node" withDependencies="true"/>
         </defaultModules>
