@@ -6,7 +6,7 @@ which is written in JavaScript.
 You can see [the online tern demo](http://ternjs.net/doc/demo.html) which uses tern in Web Browser with CodeMirror.
 
 To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used. It executes
-tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
+tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embedded [node.js](http://nodejs.org/). 
 
 [tern.js](http://ternjs.net/) is able to manage any JavaScript framework by developping a tern plugin (see [Tern modules](#tern-modules) to know list of tern plugin). For instance, here a screenshot with a jQuery completion : 
 
