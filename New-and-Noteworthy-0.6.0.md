@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the tern.java 0.6.0 release which will be available for download on ?. You can see [issues for 0.6.0](https://github.com/angelozerr/tern.java/issues?milestone=4&page=1&state=closed)
+Here's a list of the most noteworthy things in the tern.java 0.6.0 release which is enable since October 2014. You can see [issues for 0.6.0](https://github.com/angelozerr/tern.java/issues?milestone=4&page=1&state=closed)
 
 # Using JSDT "Include Path" for tern script path
 
