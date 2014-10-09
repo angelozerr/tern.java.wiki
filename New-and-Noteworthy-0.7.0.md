@@ -4,15 +4,14 @@ Here's a list of the most noteworthy things in the tern.java 0.7.0 release which
 
 ## generate anonymous function
 
-Do the same thing for elt variable :
+When a completion item defines a function which have a function, parameter, the applied completion generate an anonymous function.
+
+For instance if you apply `Node#addEventListener(type: string, listener: fn(e: +Event), capture: bool) : 
 
 ![Elt completion](images/EclipseIDE_AdvancedCompletionOnElt.png)
 
-Now let's see how to "**generate anonymous function**" option can help you. Select `addEventListener`. 
-
-The completion applied, uses JSON Type Definition to generate `addEventListener` parameters and an anonymous function for `listener` parameter with a `e` parameter :   
+it generates `addEventListener` parameters and an anonymous function for `listener` parameter with a `e` parameter :   
 
 ![Apply completion](images/EclipseIDE_AdvancedCompletionApplyAddEventListener.png)
 
-
-See here for more information.
+For more information, please read [here](https://github.com/angelozerr/tern.java/wiki/Tern-Advanced-Completion)
