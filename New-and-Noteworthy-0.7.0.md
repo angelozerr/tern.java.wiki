@@ -6,7 +6,7 @@ Here's a list of the most noteworthy things in the tern.java 0.7.0 release which
 
 When a completion item defines a function which have a function, parameter, the applied completion generate an anonymous function.
 
-For instance if you apply `Node#addEventListener(type: string, listener: fn(e: +Event), capture: bool) : 
+For instance if you apply `Node#addEventListener(type: string, listener: fn(e: +Event), capture: bool)` : 
 
 ![Elt completion](images/EclipseIDE_AdvancedCompletionOnElt.png)
 
