@@ -24,6 +24,7 @@
     - [Lint (Validation)](Tern-&-Validation)
     - [Meteor](Tern-&-Meteor-support)
     - [Node.js](Tern-&-Node.js-support)
+    - [Node.js Express](Tern-&-Node-Express-support)
     - [Qooxdoo](Tern-&-Qooxdoo-support)
     - [RequireJS](Tern-&-RequireJS-support)
     - [YUI Library](Tern-&-YUI-Library-support)
