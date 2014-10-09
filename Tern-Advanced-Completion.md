@@ -5,7 +5,7 @@ Tern uses JSON Type Definition to define a JavaScript framework. Tern IDE uses t
  * to provides completion.
  * to apply completion item.
  
-Since 0.7.0, Tern IDE provides the "**generate anonymous function**" option which is used to generate anonymous function (if completion item has a function as parameter  when completion item is applied.
+Since [0.7.0](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.7.0), Tern IDE provides the "**generate anonymous function**" option which is used to generate anonymous function (if completion item has a function as parameter  when completion item is applied.
 
  TODO : add a preference page to enable/disable this option.
 
