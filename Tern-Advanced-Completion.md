@@ -64,6 +64,6 @@ Click on Tab to select the focus inside the generated anonymous function :
 
 You can use Tab to select anew parameter `type`. Click on Esc to break this mode.
 
-Note that, tern knows that e variable is an Event type. You can open completion for `e` :
+Note that, tern knows that `e` variable is an Event type. You can open completion for `e` :
 
 ![Event completion](images/EclipseIDE_AdvancedCompletionEventCompletion.png)
