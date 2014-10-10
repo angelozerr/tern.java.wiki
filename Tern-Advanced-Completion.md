@@ -5,7 +5,17 @@ Tern uses JSON Type Definition to define a JavaScript framework. Tern IDE uses t
  * to provides completion.
  * to apply completion item.
  
-Since [0.7.0](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.7.0), Tern IDE provides the "**generate anonymous function**" option which is used to generate anonymous function (if completion item has a function as parameter  when completion item is applied.
+Since [0.7.0](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.7.0), Tern IDE provides two settings for content assist :  
+
+![Content Assist preferences](images/EclipseIDE_AdvancedCompletionPreferences.png)
+
+
+ * **Generate anonymous function** : to generate anonymous function with well parameters when compeltion is applied for parameter which defines a function.
+ * **Expand function** : to shows a compeltion item per function which defines optional parameters.
+ 
+## Generate anonymous function
+ 
+"**Generate anonymous function**" option which is used to generate anonymous function (if completion item has a function as parameter  when completion item is applied.
 
  TODO : add a preference page to enable/disable this option.
 
@@ -67,3 +77,13 @@ You can use Tab to select anew parameter `type`. Click on Esc to break this mode
 Note that, tern knows that `e` variable is an Event type. You can open completion for `e` :
 
 ![Event completion](images/EclipseIDE_AdvancedCompletionEventCompletion.png)
+
+## Expand function
+
+With expand selected : 
+
+![With expand completion](images/EclipseIDE_AdvancedCompletionWithExpand.png)
+
+Without expand selected : 
+
+![Without expand completion](images/EclipseIDE_AdvancedCompletionWithoutExpand.png)
