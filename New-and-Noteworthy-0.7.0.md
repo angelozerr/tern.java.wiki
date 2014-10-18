@@ -15,3 +15,31 @@ it generates `addEventListener` parameters and an anonymous function for `listen
 ![Apply completion](images/EclipseIDE_AdvancedCompletionApplyAddEventListener.png)
 
 For more information, please read [here](https://github.com/angelozerr/tern.java/wiki/Tern-Advanced-Completion)
+
+# Tern modules support
+
+Tern 0.7.0 support now 3 node.js libraries.
+
+## Node.js Express
+
+Add a support for [express web application framework for node support] :
+
+![Express Completion](images/EclipseIDE_NodeExpressCompletion.png)
+
+For more information, please read [Node.js Express](Tern-&-Node-Express-support).
+
+## Node.js MongoDB Native
+
+Add a support for [Mongo DB Native NodeJS Driver](http://mongodb.github.io/node-mongodb-native/) :
+
+![MongoDB Native Completion](images/EclipseIDE_NodeMongoDBNativeCompletion.png)
+
+For more information, please read [Node.js MongoDB Native](Tern-&-Node-MongoDB-Native-support).
+
+## Node.js Mongoose
+
+Add a support for[Mongoose](http://mongoosejs.com/) :
+
+![Mongoose Completion](images/EclipseIDE_NodeMongooseCompletion.png)
+
+For more information, please read [Node.js Mongoose](Tern-&-Node-Mongoose-support).
