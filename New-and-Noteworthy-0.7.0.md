@@ -43,3 +43,17 @@ Add a support for[Mongoose](http://mongoosejs.com/) :
 ![Mongoose Completion](images/EclipseIDE_NodeMongooseCompletion.png)
 
 For more information, please read [Node.js Mongoose](Tern-&-Node-Mongoose-support).
+
+## Lint "Unused variable/function")
+
+[Lint (Validation)](Tern-&-Validation) was improved to validate :
+
+ * **unused variable**  : 
+
+![Lint options](images/EclipseIDE_LintUnusedVariable.png)
+
+* **unused function**  :
+
+![Lint options](images/EclipseIDE_LintUnusedFunction.png)
+
+Please read [Validation Rules](https://github.com/angelozerr/tern-lint/wiki/Validation-Rules) to know what this tern lint is able to validate.
