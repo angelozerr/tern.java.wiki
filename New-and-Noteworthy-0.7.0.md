@@ -57,3 +57,9 @@ For more information, please read [Node.js Mongoose](Tern-&-Node-Mongoose-suppor
 ![Lint options](images/EclipseIDE_LintUnusedFunction.png)
 
 Please read [Validation Rules](https://github.com/angelozerr/tern-lint/wiki/Validation-Rules) to know what this tern lint is able to validate.
+
+## Modules label
+
+Tern modules shows a custom label instead of using the tern module name : 
+
+![Lint options](images/0.7.0/TernModulesLabel.png)
