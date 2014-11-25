@@ -12,12 +12,12 @@ In tern.java, parsing JS files is done the first time (when tern server is start
 tern script path can be configured : 
 
  * at hand
- * automaticly by using JSDT Install Path.
+ * automatically by using JSDT Install Path.
 
 tern script path must be improved : 
 
- * disbale/enable JSDT Install path -> Tern script path. Indeed with JSDT Install path you could parse the whole JS files of your project.
+ * disable/enable JSDT Install path -> Tern script path. Indeed with JSDT Install path you could parse the whole JS files of your project.
  * support exclude folder tern script path.
  * Improve JSDT Install Path -> Tern script path https://github.com/angelozerr/tern.java/issues/168
 
- * idea to improve performance : use **tern condense** to analyze the first time a lot of js files and generate th result of the analyze with tern condense in file bsystem. The second starts of tern server will use those result of analyze coming from fiilesystem
+ * idea to improve performance: use **tern condense** to analyze the first time a lot of js files and generate the result of the analyze with tern condense in file system. The second starts of tern server will use those result of analyze coming from file system
