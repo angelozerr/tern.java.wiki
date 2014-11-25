@@ -71,5 +71,3 @@ Tern modules shows a custom label instead of using the tern module name :
 Tern hover which displays **Origin** becomes **clickable** to open the given file with click : 
 
 ![Clickable origin](images/0.7.0/TernHoverClickableOrigin.png)
-
-TernHoverClickableOrigin.png
