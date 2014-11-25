@@ -50,11 +50,11 @@ For more information, please read [Node.js Mongoose](Tern-&-Node-Mongoose-suppor
 
  * **unused variable**  : 
 
-![Lint options](images/EclipseIDE_LintUnusedVariable.png)
+![Unused variable](images/EclipseIDE_LintUnusedVariable.png)
 
 * **unused function**  :
 
-![Lint options](images/EclipseIDE_LintUnusedFunction.png)
+![Unused function](images/EclipseIDE_LintUnusedFunction.png)
 
 Please read [Validation Rules](https://github.com/angelozerr/tern-lint/wiki/Validation-Rules) to know what this tern lint is able to validate.
 
@@ -62,4 +62,14 @@ Please read [Validation Rules](https://github.com/angelozerr/tern-lint/wiki/Vali
 
 Tern modules shows a custom label instead of using the tern module name : 
 
-![Lint options](images/0.7.0/TernModulesLabel.png)
+![Modules label](images/0.7.0/TernModulesLabel.png)
+
+# Tern Hover
+
+## Clickable origin
+
+Tern hover which displays **Origin** becomes **clickable** to open the given file with click : 
+
+![Clickable origin](images/0.7.0/TernHoverClickableOrigin.png)
+
+TernHoverClickableOrigin.png
