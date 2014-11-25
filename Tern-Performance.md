@@ -20,5 +20,4 @@ tern script path must be improved :
  * support exclude folder tern script path.
  * Improve JSDT Install Path -> Tern script path https://github.com/angelozerr/tern.java/issues/168
 
- * idea to improve performance : 
-  * use tern condense to analyze the first time a lot of js files and generate th result of the analyze with tern condense in file bsystem. The second starts of tern server will use those result of analyze coming from fiilesystem
+ * idea to improve performance : use **tern condense **to analyze the first time a lot of js files and generate th result of the analyze with tern condense in file bsystem. The second starts of tern server will use those result of analyze coming from fiilesystem
