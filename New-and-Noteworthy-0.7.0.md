@@ -66,6 +66,12 @@ Tern modules shows a custom label instead of using the tern module name :
 
 # Tern Hover
 
+## Open declaration
+
+When hover is opened you can click on the left icon to open the declaration of the hovered expression (like JDT):
+
+![Open declaration](images/0.7.0/TernHoverOpenDeclaration.png)
+
 ## Clickable origin
 
 Tern hover which displays **Origin** becomes **clickable** to open the given file with click : 
