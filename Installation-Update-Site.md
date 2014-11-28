@@ -6,7 +6,7 @@ Tern IDE provides 2 Update Site for install it :
 [sources](https://github.com/Nodeclipse/www.nodeclipse.org/tree/gh-pages/updates/anide) )
  * http://oss.opensagres.fr/tern.repository/0.7.0-SNAPSHOT/ if you wish to install the current version of Tern IDE which is not released. (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
 
-IMPORTANT : if you had installed the http://oss.opensagres.fr/tern.repository/1.0.0-SNAPSHOT/, please uninstall it before installing Tern IDE, otherwise Eclipse update site will not install Tern IDE.
+IMPORTANT : if you had installed the http://oss.opensagres.fr/tern.repository/1.0.0-SNAPSHOT/ built in 2014, please uninstall it before installing Tern IDE, otherwise Eclipse update site will not install Tern IDE.
 
 NOTE : if you wish to use AngularJS Eclipse, please read [here](https://github.com/angelozerr/angularjs-eclipse/wiki/Installation-Update-Site)
 
