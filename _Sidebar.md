@@ -27,9 +27,9 @@
     - [Node.js Express](Tern-&-Node-Express-support)
     - [Node.js MongoDB Native](Tern-&-Node-MongoDB-Native-support)
     - [Node.js Mongoose](Tern-&-Node-Mongoose-support)
-    - [tabris.js](Tern-&-Tabris-support)
     - [Qooxdoo](Tern-&-Qooxdoo-support)
     - [RequireJS](Tern-&-RequireJS-support)
+    - [tabris.js](Tern-&-Tabris-support)
     - [YUI Library](Tern-&-YUI-Library-support)
 - **New and Noteworthy**
     - [0.7.0](New-and-Noteworthy-0.7.0)
