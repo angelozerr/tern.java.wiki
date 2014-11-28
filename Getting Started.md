@@ -89,6 +89,7 @@ Here a list of available tern modules :
 - [Node.js Mongoose](Tern-&-Node-Mongoose-support)
 - [Qooxdoo](Tern-&-Qooxdoo-support)
 - [RequireJS](Tern-&-RequireJS-support)
+- [tabris.js](Tern-&-Tabris-support)
 - [YUI Library](Tern-&-YUI-Library-support)
 
 You can select a tern module by clicking on the **Tern / Modules** item : 
