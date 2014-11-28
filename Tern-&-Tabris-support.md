@@ -34,6 +34,4 @@ You can validate your tabris code by using the tern plugin lint. After checking 
 
  * or unknown property: 
  
- ![Unknown property lint](images/EclipseIDE_TabrisLintGetUnknownProperty.png)
- 
- EclipseIDE_TabrisLintGetUnknownProperty.png
+![Unknown property lint](images/EclipseIDE_TabrisLintGetUnknownProperty.png)
