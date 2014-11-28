@@ -44,6 +44,14 @@ Add a support for[Mongoose](http://mongoosejs.com/) :
 
 For more information, please read [Node.js Mongoose](Tern-&-Node-Mongoose-support).
 
+## tabris.js
+
+Add a support for[tabris.js](https://github.com/eclipsesource/tabris-js) :
+
+![Tabris Completion](images/EclipseIDE_TabrisCompletion.png)
+
+For more information, please read [tabris.js support](Tern-&-Tabris-support).
+
 ## Lint "Unused variable/function")
 
 [Lint (Validation)](Tern-&-Validation) was improved to validate :
