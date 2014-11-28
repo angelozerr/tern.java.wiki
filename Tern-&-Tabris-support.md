@@ -7,3 +7,7 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 After that you can benefit with [tabris.js - native apps in JavaScript](https://github.com/eclipsesource/tabris-js) completion : 
 
 ![Tabris Completion](images/EclipseIDE_TabrisCompletion.png)
+
+The `this` of function listener is recognized as tabris widget : 
+
+![Tabris Completion](images/EclipseIDE_TabrisCompletionOnThis.png)
