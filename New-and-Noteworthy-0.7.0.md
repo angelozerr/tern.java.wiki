@@ -46,7 +46,7 @@ For more information, please read [Node.js Mongoose](Tern-&-Node-Mongoose-suppor
 
 ## tabris.js
 
-Add a support for[tabris.js](https://github.com/eclipsesource/tabris-js) :
+Add a support for [tabris.js](https://github.com/eclipsesource/tabris-js) :
 
 ![Tabris Completion](images/EclipseIDE_TabrisCompletion.png)
 
