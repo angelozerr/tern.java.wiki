@@ -10,4 +10,14 @@ After that you can benefit with [tabris.js - native apps in JavaScript](https://
 
 The `this` of function listener is recognized as tabris widget : 
 
-![Tabris Completion](images/EclipseIDE_TabrisCompletionOnThis.png)
+![Tabris this Completion](images/EclipseIDE_TabrisCompletionOnThis.png)
+
+The widget get method waits a parameter name which returns a value. For instance 
+
+ * get('text') returns a string : 
+
+![Tabris get text Completion](images/EclipseIDE_TabrisCompletionGetText.png)
+
+ * get('bounds') returns a bounds object : 
+
+![Tabris get bounds Completion](images/EclipseIDE_TabrisCompletionGetBounds.png)
