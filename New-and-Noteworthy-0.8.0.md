@@ -1,1 +1,10 @@
-Here's a list of the most noteworthy things in the tern.java 0.8.0 release which will be available for download on ?. You can see [issues for 0.8.0](https://github.com/angelozerr/tern.java/issues?milestone=6&page=1&state=closed)
+Here's a list of the most noteworthy things in the tern.java 0.8.0 release which will be available for download at ?. You can see [issues for 0.8.0](https://github.com/angelozerr/tern.java/issues?milestone=6&page=1&state=closed)
+
+# Tern modules
+
+## node.js & module completion
+
+tern.js is able to implement your own completion. The node.js tern plugin uses this feature to support completion for module : 
+
+![node.js completion module](images/EclipseIDE_NodeJSCompletionOnRequireModule.png)
+
