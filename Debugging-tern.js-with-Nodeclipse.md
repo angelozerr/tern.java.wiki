@@ -7,28 +7,28 @@ This section explains step by step how to debug with breakpoints [RequireJS](htt
 
 Note that the procedure is a litlle complex and not perfect and should be improved.
 
-## Installation
+### Installation
 
  * Install Nodeclipse
  * Install tern.java >= 0.4.0
 
-## Create sample project
+### Create sample project
 
  * Create a simple project
  * Convert the project to tern
  * Select Closure Library in the property page Tern -> Modules
 
-## Configure Remote Access
+### Configure Remote Access
 
 In the global preferences Tern -> Node.js, select Remote access with 1234 port. 
 
-## Create tern Nodeclipse project
+### Create tern Nodeclipse project
 
  * Create a Nodeclipse project that you can name with tern
  * Go to your eclipse/plugins folder and copy/paste the content of the node_modules of tern.core plugin
  * Rename tern\bin\tern to tern\bin\tern.js
 
-## Start tern in debug mode
+### Start tern in debug mode
 
  * Select tern\bin\tern.js and open the contextual menu with Debug As -> Node Application
  * Stop the debug.
@@ -37,7 +37,7 @@ In the global preferences Tern -> Node.js, select Remote access with 1234 port.
   * Working Directory: ${workspace_loc:/test-requirejs}
  * Restart the debug
 
-## Go go go for the debug
+### Go go go for the debug
 
  * Open tern\plugin\requirejs.js
  * set a breakpoint after infer.registerFunction("requireJS"
