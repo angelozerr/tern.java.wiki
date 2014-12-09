@@ -8,3 +8,9 @@ tern.js is able to implement your own completion. The node.js tern plugin uses t
 
 ![node.js completion module](images/EclipseIDE_NodeJSCompletionOnRequireModule.png)
 
+## node.js & require module validation
+
+If you select Node lint, you can benefit with validation for require module : 
+
+![node lint](images/EclipseIDE_NodeJSLintOnRequireModule.png)
+
