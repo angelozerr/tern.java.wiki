@@ -19,3 +19,9 @@ Tern is able to know the module of the require and if you write require('fs'), y
 Tern is able to know the type of the function argument and you can benefit from err functions completion : 
 
 ![error](images/EclipseIDE_NodeJSCompletionOnErr.png)
+
+## Node Lint
+
+If you select Node lint, you can benefit with validation for require module : 
+
+![node lint](images/EclipseIDE_NodeJSLintOnRequireModule.png)
