@@ -26,7 +26,7 @@ After that, if your node.js path is well installed, you can use JS completion :
  
 In this screenshot, you can see that only arr1 is shown and not arr2, because tern script path is not well configured.
   
-# File - Tern Script Path
+### a) File - Tern Script Path
  
 In Tern->Script Paths, you can add your JS files with Add File : 
  
@@ -40,7 +40,7 @@ If you validate this configuration and you retry to open completion, you will se
  
 ![Completion with Add File](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionWithAddFile.png)
  
-# Folder - Tern Script Path
+### b) Folder - Tern Script Path
  
 You can do the same thing with "Add Folder" button by selecting your JS folder : 
  
@@ -54,7 +54,7 @@ If you validate this configuration and you retry to open completion, you will se
  
 ![Completion with Add Folder](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsCompletionWithAddFile.png)
  
-# Project - Tern Script Path
+### c) Project - Tern Script Path
 
 Imagine that you have a second project which hosts JS files that you wish to use in your first project (a commons project which hosts commons JS files) : 
 
