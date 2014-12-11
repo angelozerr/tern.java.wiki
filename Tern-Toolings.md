@@ -15,7 +15,8 @@ This wizard gives you the capability to create a Tern [JSON type definition](htt
 
 This wizard gives you the capability to create a Tern [Server plugin](http://ternjs.net/doc/manual.html#plugins) file.
 
-See [Tern-Toolings-Server-Plugins](Tern-Toolings-Server-Plugins) for more informations.
+See [Creating Tern Plugins](Creating-Tern-Plugins) for more informations.
+
 # Tern Web Browser Wizard
 
 Tern IDE provides Web Browser wizard to create an HTML editor with [Eclipse Orion](http://www.eclipse.org/orion/), [CodeMirror](http://codemirror.net/) or [Ace](http://ace.c9.io/)
