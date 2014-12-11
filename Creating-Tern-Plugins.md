@@ -1,10 +1,10 @@
 Tern Toolings are for helping with extending Tern IDE, and not for Tern IDE users.
 
-# Server Plugin
+# Tern (Server) Plugin
 
 Server plugins gives you the capability to generate a simple tern plugin. 
 
-## Server Plugin generation
+## Tern (Server) Plugin generation
 
 Open the wizard selection (Ctrl+N) and select **Tern / Server plugin** : 
 
@@ -80,7 +80,7 @@ Create a JS file and test the generated tern plugin :
 
 ![Server plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ServerTestCompletion.png)
 
-# Some informations to rewrite it...
+# Some information to rewrite ...
 
 This wiki is to summarize knowledge.  
 Please create issues for particular problems.
@@ -90,7 +90,3 @@ Tern plugins and JSON Tern definition are generally references as modules inside
 TODO see #19 #20 #43 [#125](https://github.com/angelozerr/tern.java/issues/125) and marijnh/tern#443 
 
 Since 0.7.0 plugin list is not hard-coded and you can use your own tern repository.
-
-## Add custom Tern Plugin
-
-## Add custom JSON Tern definition
