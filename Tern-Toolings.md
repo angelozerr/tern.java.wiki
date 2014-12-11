@@ -1,5 +1,5 @@
 Tern Toolings are for helping with extending Tern IDE,
-and not for Tern IDE users.
+and for advanced Tern IDE users.
 
 # Tern Wizard
 
