@@ -16,7 +16,7 @@ To explain how to configure tern script paths, we use a simple project which con
 The first thing you must to do is to configure this project to Tern project :
  
  * with **Configure to Tern Project...** : if you wish to use Tern IDE. This action will add tern and to your project.
- * with **Configure to AngularJS Project...** : if you wish to use [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse). This action will add tern and angular nature to your project.
+ * with **Configure to AngularJS Project...** : if you wish to use [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse). This action will add `.tern-project` file and angular nature to your project.
  
 ![Configure to Tern Project](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernScriptPathsConfigureToTernProject.png)
  
