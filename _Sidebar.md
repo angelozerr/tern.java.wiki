@@ -1,13 +1,14 @@
 ## Contents
 - **Tern IDE**
     - [Getting Started](Getting-Started)
+    - [Features](Features)
     - [Installation Update Site](Installation-Update-Site)
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
     - [Tern Toolings](Tern-Toolings)
     - [Debugging tern.js](Debugging-tern.js-with-Nodeclipse)
     - [Tern Console](Tern-Console)
-    - [Features](Features)
+    - [Creating Tern Plugins](Creating-Tern-Plugins)
 - **Tern Modules**
     - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
     - [AlloyUI](Tern-&-AlloyUI-support)
