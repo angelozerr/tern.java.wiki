@@ -4,7 +4,7 @@
     - [Installation Update Site](Installation-Update-Site)
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
-    - [Toolings](Tern-Toolings)
+    - [Tern Toolings](Tern-Toolings)
     - [Debugging tern.js](Debugging-tern.js-with-Nodeclipse)
     - [Tern Console](Tern-Console)
     - [Features](Features)
