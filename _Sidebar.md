@@ -30,7 +30,7 @@
     - [Node.js Mongoose](Tern-&-Node-Mongoose-support)
     - [Qooxdoo](Tern-&-Qooxdoo-support)
     - [RequireJS](Tern-&-RequireJS-support)
-    - [tabris.js](Tern-&-Tabris-support)
+    - [Tabris.js](Tern-&-Tabris-support)
     - [YUI Library](Tern-&-YUI-Library-support)
 - **New and Noteworthy**
     - [0.8.0](New-and-Noteworthy-0.8.0)
