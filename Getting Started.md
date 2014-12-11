@@ -85,6 +85,7 @@ Here a list of available tern modules :
 - [Liferay](Tern-&-Liferay-support)
 - [Meteor](Tern-&-Meteor-support)
 - [Node.js](Tern-&-Node.js-support)
+- [Node.js Express](Tern-&-Node-Express-support)
 - [Node.js MongoDB Native](Tern-&-Node-MongoDB-Native-support)
 - [Node.js Mongoose](Tern-&-Node-Mongoose-support)
 - [Qooxdoo](Tern-&-Qooxdoo-support)
