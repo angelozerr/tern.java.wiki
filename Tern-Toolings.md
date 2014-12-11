@@ -1,23 +1,23 @@
 Tern Toolings are for helping with extending Tern IDE,
 and for advanced Tern IDE users.
 
-# Tern Wizard
+# Tern Wizards
 
-Tern IDE provides several wizard : 
+Tern IDE provides several wizards : 
  
 ![Tern Wizard](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernWizard.png)
 
-## JSON type definitions
+### Tern JSON type definitions
 
 This wizard gives you the capability to create a Tern [JSON type definition](http://ternjs.net/doc/manual.html#typedef) file.
 
-## Server plugins
+### Tern (Server) plugins
 
 This wizard gives you the capability to create a Tern [Server plugin](http://ternjs.net/doc/manual.html#plugins) file.
 
 See [Creating Tern Plugins](Creating-Tern-Plugins) for more informations.
 
-# Tern Web Browser Wizard
+# Tern Web Browser (Editor) Wizard
 
 Tern IDE provides Web Browser wizard to create an HTML editor with [Eclipse Orion](http://www.eclipse.org/orion/), [CodeMirror](http://codemirror.net/) or [Ace](http://ace.c9.io/)
  and [Tern](http://ternjs.net/) : 
