@@ -14,3 +14,8 @@ If you select Node lint, you can benefit with validation for require module :
 
 ![node lint](images/EclipseIDE_NodeJSLintOnRequireModule.png)
 
+# Tern Toolings
+
+Download tern plugins from ternjs plugins.json 
+
+![](https://cloud.githubusercontent.com/assets/1932211/5320373/8ae650fc-7cb1-11e4-978f-edee13a0105a.png)
