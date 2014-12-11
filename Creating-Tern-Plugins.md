@@ -1,4 +1,4 @@
-This wiki it to summary knowledge.  
+This wiki is to summarize knowledge.  
 Please create issues for particular problems.
 
 Tern plugins and JSON Tern definition are generally references as modules inside tern.java project.
