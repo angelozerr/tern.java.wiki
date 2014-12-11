@@ -1,7 +1,7 @@
 Before using Tern IDE features (completion, hyperlink, etc) in JavaScript files, you must configure **Tern Script Path** to load JavaScript of your project. 
 Tern Script Path can be compared to "Java Build Path" in Java context with the JDT Plugin.
 
-It exists 3 kinds of script path : 
+There exist 3 kinds of script path : 
 
  * **File** : you can set at hand each JS files which must be loaded or set HTML/JSP files which contains script element to load.
  * **Folder** :  you can set the folder which contains your JS files to load. 
