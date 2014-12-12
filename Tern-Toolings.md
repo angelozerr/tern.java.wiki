@@ -17,10 +17,10 @@ This wizard gives you the capability to create a Tern [Server plugin](http://ter
 
 See [Creating Tern Plugins](Creating-Tern-Plugins) for more informations.
 
-# Tern Web Browser (Editor) Wizard
+# Tern Web Browser (Editor) Wizards
 
-Tern IDE provides Web Browser wizard to create an HTML editor with [Eclipse Orion](http://www.eclipse.org/orion/), [CodeMirror](http://codemirror.net/) or [Ace](http://ace.c9.io/)
- and [Tern](http://ternjs.net/) : 
+Tern IDE provides wizards to create an Web Browser HTML editors like [Eclipse Orion](http://www.eclipse.org/orion/), [CodeMirror](http://codemirror.net/) or [Ace](http://ace.c9.io/)
+ with [Tern](http://ternjs.net/) : 
 
 ![Tern Wizard Web Browser](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebBrowser.png)
 
