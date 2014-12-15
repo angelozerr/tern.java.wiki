@@ -1,5 +1,9 @@
 Tern Toolings are for helping with extending Tern IDE, and not for Tern IDE users.
 
+See <https://github.com/marijnh/tern/issues/443>  
+<https://github.com/angelozerr/tern-jug> tern plugin example
+
+
 # Tern (Server) Plugin
 
 Server plugins gives you the capability to generate a simple tern plugin. 
