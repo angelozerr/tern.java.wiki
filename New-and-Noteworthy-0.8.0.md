@@ -20,6 +20,10 @@ Tern is now able to support object literal completion. This feature is used for 
 
 ![Completion for RequireJS](images/EclipseIDE_RequireJSCompletionOnRequireJSConfig.png)
 
+When you apply completion, it generates a property key/value :
+
+![Completion for RequireJS](images/EclipseIDE_RequireJSCompletionOnRequireJSConfigApply.png)
+
 # Tern Toolings
 
 Download tern plugins from ternjs plugins.json 
