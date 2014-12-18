@@ -14,6 +14,12 @@ If you select Node lint, you can benefit with validation for require module :
 
 ![node lint](images/EclipseIDE_NodeJSLintOnRequireModule.png)
 
+## RequireJS object literal completion
+
+Tern is now able to support object literal completion. This feature is used for RequireJS config object : 
+
+![Completion for RequireJS](images/EclipseIDE_RequireJSCompletionOnRequireJSConfig.png)
+
 # Tern Toolings
 
 Download tern plugins from ternjs plugins.json 
