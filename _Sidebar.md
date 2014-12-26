@@ -10,6 +10,7 @@
     - [Tern Toolings](Tern-Toolings)
     - [Debugging tern.js](Debugging-tern.js-with-Nodeclipse)
     - [Creating Tern Plugins](Creating-Tern-Plugins)
+    - [Development Resources](Tern-Toolings-Development-Resources)
 - **Tern Modules**
     - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
     - [AlloyUI](Tern-&-AlloyUI-support)
