@@ -21,6 +21,7 @@
     - [ExtJS](Tern-&-ExtJS-support)
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)
     - [Google Maps](Tern-&-Google-Maps-support)
+    - [Jasmine](Tern-&-Jasmine-support)
     - [Grunt](Tern-&-Grunt-support)
     - [jQuery](Tern-&-jQuery-support)
     - [Liferay](Tern-&-Liferay-support)
