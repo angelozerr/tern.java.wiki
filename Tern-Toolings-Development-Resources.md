@@ -1,3 +1,5 @@
+? rename to Tern.java Development ?
+
 # Sources
 
 You can `git clone https://github.com/angelozerr/tern.java.git`  
