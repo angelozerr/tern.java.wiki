@@ -1,6 +1,6 @@
 # Sources
 
-You can `git clone https://github.com/angelozerr/tern.java.git`
+You can `git clone https://github.com/angelozerr/tern.java.git`  
 or install source features from "Tern Tooling Development Resources" category.
 See https://github.com/angelozerr/tern.java/pull/215
 
