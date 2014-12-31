@@ -1,4 +1,4 @@
-? rename to Tern.java Development ?
+? rename to Tern Development ?
 
 # Sources
 
