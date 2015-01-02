@@ -26,7 +26,11 @@ When you apply completion, it generates a property key/value :
 
 ## Jasmine support
 
-TODO : screenshot
+Add [Jasmine](http://jasmine.github.io/) support: 
+
+![Jasmine describe Completion Apply](images/EclipseIDE_JasmineExpectCompletion.png)
+
+For more information, please read [Jasmine support](Tern-&-Jasmine-support)
 
 # Tern Toolings
 

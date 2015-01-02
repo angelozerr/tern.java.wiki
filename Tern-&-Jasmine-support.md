@@ -1,1 +1,19 @@
-TODO
+[tern-jasmine](https://github.com/angelozerr/tern-jasmine) provides the [Jasmine](https://github.com/angelozerr/tern-jasmine/tree/master/jasmine.js) tern plugin which gives you a support for [Jasmine](http://jasmine.github.io/).
+
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **jasmine** tern plugin : 
+
+![Select Jasmine Plugin](images/EclipseIDE_JasmineCheckPlugin.png)
+
+After that you can benefit with Jasmine completion like `describe`, `it`, etc: 
+
+![Jasmine describe Completion](images/EclipseIDE_JasmineDescribeCompletion.png)
+
+After applying `describe` completion, it generates the full signature of the function: 
+
+![Jasmine describe Completion Apply](images/EclipseIDE_JasmineDescribeCompletionApply.png)
+
+You can benefit with Jasmine completion `expect` available matchers: 
+
+![Jasmine describe Completion Apply](images/EclipseIDE_JasmineExpectCompletion.png)
+ 
+This Jasmine tern plugin can be used inside WebBrowser. You can see demo TODO.
