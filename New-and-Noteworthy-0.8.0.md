@@ -35,8 +35,8 @@ For more information, please read [Jasmine support](Tern-&-Jasmine-support)
 ## Protractor support
 
 Add [Protractor](http://angular.github.io/protractor/#/) support: 
-
-![Protractor Completion Apply](images/EclipseIDE_ProtractorCompletion.png)
+ 
+![Protractor By Completion](images/EclipseIDE_ProtractorByCompletion.png)
 
 For more information, please read [Protractor support](Tern-&-Protractor-support)
 
