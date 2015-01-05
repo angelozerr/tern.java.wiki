@@ -33,6 +33,7 @@
     - [Node.js Mongoose](Tern-&-Node-Mongoose-support)
     - [Protractor](Tern-&-Protractor-support)
     - [Qooxdoo](Tern-&-Qooxdoo-support)
+    - [snabbt.js](Tern-&-Snabbt-support)
     - [RequireJS](Tern-&-RequireJS-support)
     - [Tabris.js](Tern-&-Tabris-support)
     - [YUI Library](Tern-&-YUI-Library-support)
