@@ -92,6 +92,7 @@ Here a list of available tern modules :
 - [Protractor](Tern-&-Protractor-support)
 - [Qooxdoo](Tern-&-Qooxdoo-support)
 - [RequireJS](Tern-&-RequireJS-support)
+- [snabbt.js](Tern-&-Snabbt-support)
 - [tabris.js](Tern-&-Tabris-support)
 - [YUI Library](Tern-&-YUI-Library-support)
 
