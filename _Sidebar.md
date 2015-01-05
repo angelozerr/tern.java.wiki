@@ -31,6 +31,7 @@
     - [Node.js Express](Tern-&-Node-Express-support)
     - [Node.js MongoDB Native](Tern-&-Node-MongoDB-Native-support)
     - [Node.js Mongoose](Tern-&-Node-Mongoose-support)
+    - [Protractor](Tern-&-Protractor-support)
     - [Qooxdoo](Tern-&-Qooxdoo-support)
     - [RequireJS](Tern-&-RequireJS-support)
     - [Tabris.js](Tern-&-Tabris-support)
