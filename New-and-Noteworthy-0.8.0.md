@@ -38,7 +38,7 @@ Add [Protractor](http://angular.github.io/protractor/#/) support:
 
 ![Protractor Completion Apply](images/EclipseIDE_ProtractorCompletion.png)
 
-For more information, please read [Protractorsupport](Tern-&-Protractor-support)
+For more information, please read [Protractor support](Tern-&-Protractor-support)
 
 # Tern Toolings
 
