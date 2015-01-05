@@ -44,7 +44,7 @@ For more information, please read [Protractor support](Tern-&-Protractor-support
 
 Add [snabbt.js](http://daniel-lundin.github.io/snabbt.js/) support: 
  
-![Protractor By Completion](images/EclipseIDE_SnabbtCompletion.png)
+![Protractor By Completion](images/EclipseIDE_SnabbtObjectLiteralCompletion.png)
 
 For more information, please read [snabbt.js support](Tern-&-Snabbt-support)
 
