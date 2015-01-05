@@ -40,6 +40,14 @@ Add [Protractor](http://angular.github.io/protractor/#/) support:
 
 For more information, please read [Protractor support](Tern-&-Protractor-support)
 
+## snabbt.js support
+
+Add [snabbt.js](http://daniel-lundin.github.io/snabbt.js/) support: 
+ 
+![Protractor By Completion](images/EclipseIDE_SnabbtCompletion.png)
+
+For more information, please read [snabbt.js support](Tern-&-Snabbt-support)
+
 # Tern Toolings
 
 Download tern plugins from ternjs plugins.json 
