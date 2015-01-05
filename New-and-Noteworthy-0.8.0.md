@@ -32,6 +32,14 @@ Add [Jasmine](http://jasmine.github.io/) support:
 
 For more information, please read [Jasmine support](Tern-&-Jasmine-support)
 
+## Protractor support
+
+Add [Protractor](http://angular.github.io/protractor/#/) support: 
+
+![Protractor Completion Apply](images/EclipseIDE_ProtractorCompletion.png)
+
+For more information, please read [Protractorsupport](Tern-&-Protractor-support)
+
 # Tern Toolings
 
 Download tern plugins from ternjs plugins.json 
