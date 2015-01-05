@@ -89,6 +89,7 @@ Here a list of available tern modules :
 - [Node.js Express](Tern-&-Node-Express-support)
 - [Node.js MongoDB Native](Tern-&-Node-MongoDB-Native-support)
 - [Node.js Mongoose](Tern-&-Node-Mongoose-support)
+- [Protractor](Tern-&-Protractor-support)
 - [Qooxdoo](Tern-&-Qooxdoo-support)
 - [RequireJS](Tern-&-RequireJS-support)
 - [tabris.js](Tern-&-Tabris-support)
