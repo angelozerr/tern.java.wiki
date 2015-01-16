@@ -1,6 +1,24 @@
 Here's a list of the most noteworthy things in the tern.java 0.8.0 release which will be available for download at ?. You can see [issues for 0.8.0](https://github.com/angelozerr/tern.java/issues?milestone=6&page=1&state=closed)
 
+# Tern completion
+
 # Tern modules
+
+## Guess types
+
+When completion is applied, it's possible to open a second completion with variable which matches the type of the parameter function.
+
+To activate this mode, you must check the Guess Completion tern plugin : 
+
+![tern completion](images/EclipseIDE_GuessTypesCheckPlugin.png)
+
+After that you, when you open a completion : 
+
+![tern completion](images/EclipseIDE_GuessTypesTernCompletion.png)
+
+and you apply a completion item (here addEventListener), guess type opens a second popup with variables (here string variables):
+ 
+![Completion applied](images/EclipseIDE_GuessTypesCompletionApplied.png)
 
 ## node.js & module completion
 
