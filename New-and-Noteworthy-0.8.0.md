@@ -4,24 +4,18 @@ Here's a list of the most noteworthy things in the tern.java 0.8.0 release which
 
 # Tern modules
 
-## Guess types
+## Completion Guess
 
-When completion is applied, it's possible to open a second completion with variable which matches the type of the parameter function.
-
-To activate this mode, you must check the Guess Completion tern plugin : 
-
-![tern completion](images/EclipseIDE_GuessTypesCheckPlugin.png)
-
-After that, when you open a completion : 
-
-![tern completion](images/EclipseIDE_GuessTypesTernCompletion.png)
-
-and you apply a completion item (here `addEventListener`), guess type opens a second popup with variables. In this case `string` variables are shown, 
-because the first parameter of `addEventListener` is `string` type : 
- 
+When completion is applied, it's possible to open a second completion with variable which matches the type of the parameter function : 
 ![Completion applied](images/EclipseIDE_GuessTypesCompletionApplied.png)
 
 See [Completion Guess](Tern-&-Completion-Guess-support) for more informations.
+
+## Completion String
+
+![Completion String](images/EclipseIDE_CompletionString.png)
+
+See [Completion String](Tern-&-Completion-String-support) for more informations.
 
 ## node.js & module completion
 
