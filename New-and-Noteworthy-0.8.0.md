@@ -12,13 +12,16 @@ To activate this mode, you must check the Guess Completion tern plugin :
 
 ![tern completion](images/EclipseIDE_GuessTypesCheckPlugin.png)
 
-After that you, when you open a completion : 
+After that, when you open a completion : 
 
 ![tern completion](images/EclipseIDE_GuessTypesTernCompletion.png)
 
-and you apply a completion item (here addEventListener), guess type opens a second popup with variables (here string variables):
+and you apply a completion item (here `addEventListener`), guess type opens a second popup with variables. In this case `string` variables are shown, 
+because the first parameter of `addEventListener` is `string` type : 
  
 ![Completion applied](images/EclipseIDE_GuessTypesCompletionApplied.png)
+
+See [Completion Guess](Tern-&-Completion-Guess-support) for more informations.
 
 ## node.js & module completion
 

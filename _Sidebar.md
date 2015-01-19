@@ -16,6 +16,8 @@
     - [AlloyUI](Tern-&-AlloyUI-support)
     - [CKEditor](Tern-&-CKEditor-support)
     - [Closure Library](Tern-&-Closure-support)
+    - [Completion Guess](Tern-&-Completion-Guess-support)
+    - [Completion String](Tern-&-Completion-String-support)
     - [CordovaJS](Tern-&-CordovaJS-support)
     - [Dojo Toolkit](Tern-&-DojoToolkit-support)
     - [ExtJS](Tern-&-ExtJS-support)
