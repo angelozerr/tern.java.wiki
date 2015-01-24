@@ -17,6 +17,14 @@ See [Completion String](Tern-&-Completion-String-support) for more informations.
 
 # Tern modules
 
+## ECMAScript 6 support
+
+Add [ECMAScript 6](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/ECMAScript_6_support_in_Mozilla) support: 
+
+![ECMAScript6 Promise Completion](images/EclipseIDE_ECMAScript6PromiseCompletion.png)
+
+For more information, please read [ECMAScript](Tern-&-ECMAScript-support)
+
 ## node.js & module completion
 
 tern.js is able to implement your own completion. The node.js tern plugin uses this feature to support completion for module : 

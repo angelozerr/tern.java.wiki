@@ -20,6 +20,7 @@
     - [Completion String](Tern-&-Completion-String-support)
     - [CordovaJS](Tern-&-CordovaJS-support)
     - [Dojo Toolkit](Tern-&-DojoToolkit-support)
+    - [ECMAScript](Tern-&-ECMAScript-support)
     - [ExtJS](Tern-&-ExtJS-support)
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)
     - [Google Maps](Tern-&-Google-Maps-support)
