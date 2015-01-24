@@ -2,8 +2,6 @@ Here's a list of the most noteworthy things in the tern.java 0.8.0 release which
 
 # Tern completion
 
-# Tern modules
-
 ## Completion Guess
 
 When completion is applied, it's possible to open a second completion with variable which matches the type of the parameter function : 
@@ -16,6 +14,8 @@ See [Completion Guess](Tern-&-Completion-Guess-support) for more informations.
 ![Completion String](images/EclipseIDE_CompletionString.png)
 
 See [Completion String](Tern-&-Completion-String-support) for more informations.
+
+# Tern modules
 
 ## node.js & module completion
 
@@ -62,6 +62,14 @@ Add [snabbt.js](http://daniel-lundin.github.io/snabbt.js/) support:
 ![snabbt Completion](images/EclipseIDE_SnabbtObjectLiteralCompletion.png)
 
 For more information, please read [snabbt.js support](Tern-&-Snabbt-support)
+
+# Preferences
+
+## Default modules
+
+When you convert a project to tern, `ECMAScript 5` and `Completion guess` is available by default. To change that you can change the global preferences !   
+
+![Default modules](images/EclipseIDE_DefaultModulesPreferences.png)
 
 # Tern Toolings
 
