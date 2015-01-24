@@ -78,9 +78,3 @@ For more information, please read [snabbt.js support](Tern-&-Snabbt-support)
 When you convert a project to tern, `ECMAScript 5` and `Completion guess` is available by default. To change that you can change the global preferences !   
 
 ![Default modules](images/EclipseIDE_DefaultModulesPreferences.png)
-
-# Tern Toolings
-
-Download tern plugins from ternjs plugins.json 
-
-![](https://cloud.githubusercontent.com/assets/1932211/5320373/8ae650fc-7cb1-11e4-978f-edee13a0105a.png)
