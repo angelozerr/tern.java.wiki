@@ -23,7 +23,7 @@ Add [ECMAScript 6](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_i
 
 ![ECMAScript6 Promise Completion](images/EclipseIDE_ECMAScript6PromiseCompletion.png)
 
-For more information, please read [ECMAScript](Tern-&-ECMAScript-support)
+For more information, please read [ECMAScript6 support](Tern-&-ECMAScript-support#ecmascript-6)
 
 ## node.js & module completion
 
