@@ -29,6 +29,8 @@ This extension point avoids :
  * configuring your node project with the menu item **Convert to Tern project...**
  * select **node** tern module in your project properties Tern -> Modules.
  
+### ITernNatureCapability 
+
 Note that you can do the same thing with ternAdaptToNature/@class : 
 
 ```xml
@@ -62,6 +64,54 @@ public class NodeclipseTernNatureCapability implements ITernNatureCapability {
 }
 ```
 
+### IDefaultTernModulesProvider
+
+The following sample uses static default tern modules. If you wish to add default tern modules with dynamic mean (eg : for some tern modules which supports version like AlloyUI), you can implement  **tern.eclipse.ide.core.IDefaultTernModulesProvider** like this : 
+
+```java
+package org.nodeclipse.ui.nature;
+	
+import java.util.ArrayList;
+import java.util.Collection;
+
+import org.eclipse.core.resources.IProject;
+import org.eclipse.core.runtime.CoreException;
+
+import tern.eclipse.ide.core.DefaultTernModule;
+import tern.eclipse.ide.core.IDefaultTernModulesProvider;
+import tern.eclipse.ide.core.ITernNatureCapability;
+import tern.server.TernPlugin;
+	
+import tern.eclipse.ide.core.ITernNatureCapability;
+	
+public class NodeclipseTernNatureCapability implements ITernNatureCapability {
+	
+	@Override
+	public boolean hasTernNature(IProject project) throws CoreException {
+		return project.hasNature("org.nodeclipse.ui.NodeNature");
+	}
+
+	@Override
+	public Collection<DefaultTernModule> getTernModules(IProject project) {
+		Collection<DefaultTernModule> modules = new ArrayList<DefaultTernModule>();
+                // here you can manage your condition if node must be added or not.
+		modules.add(new DefaultTernModule(TernPlugin.node.getName()));
+		return modules;
+	}	
+}
+```
+
+And the extenion point not need to declare node : 
+
+```xml
+<extension point="tern.eclipse.ide.core.ternNatureAdapters">
+    <ternAdaptToNature
+        id="org.nodeclipse"
+        name="NodeclipseTernNatureCapability"
+        class="org.nodeclipse.ui.nature.NodeclipseTernNatureCapability" >
+    </ternAdaptToNature>
+</extension>
+```
 ## ternFileConfigurations
 
 Tern IDE is enable to support JavaScript inside HTML when script is declared inside script element. If you wish to support other HTML element, you can do it with **tern.eclipse.ide.core.ternFileConfigurations** extension point.
