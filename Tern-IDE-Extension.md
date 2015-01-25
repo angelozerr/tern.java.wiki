@@ -88,7 +88,7 @@ import tern.server.protocol.html.ScriptTagRegion;
 
 public class AlloyFileConfiguration implements ITernFileConfiguration {
 
-	public static final ScriptTagRegion AUI_SCRIPT_TAG = new ScriptTagRegion(
+	public static final ScriptTagRegion AUI_SCRIPT_TAG = new ScriptTagRegion("script",
 			"aui:script");
 
 	public static final ScriptTagRegion[] ALLOYUI_SCRIPT_TAGS = new ScriptTagRegion[] {
