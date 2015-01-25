@@ -94,7 +94,7 @@ public class NodeclipseTernNatureCapability implements ITernNatureCapability {
 	@Override
 	public Collection<DefaultTernModule> getTernModules(IProject project) {
 		Collection<DefaultTernModule> modules = new ArrayList<DefaultTernModule>();
-                // here you can manage your condition if node must be added or not.
+		// here you can manage your condition if node must be added or not.
 		modules.add(new DefaultTernModule(TernPlugin.node.getName()));
 		return modules;
 	}	
