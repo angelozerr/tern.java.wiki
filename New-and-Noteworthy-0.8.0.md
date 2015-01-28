@@ -2,14 +2,14 @@ Here's a list of the most noteworthy things in the tern.java 0.8.0 release which
 
 # Tern completion
 
-## Completion Guess
+## Completion Guess plugin
 
 When completion is applied, it's possible to open a second completion with variable which matches the type of the parameter function : 
 ![Completion applied](images/EclipseIDE_GuessTypesCompletionApplied.png)
 
 See [Completion Guess](Tern-&-Completion-Guess-support) for more informations.
 
-## Completion String
+## Completion String plugin
 
 ![Completion String](images/EclipseIDE_CompletionString.png)
 
