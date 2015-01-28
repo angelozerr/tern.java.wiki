@@ -13,7 +13,7 @@ NOTE : if you wish to use AngularJS Eclipse, please read [here](https://github.c
 
 ## 0.9.0-SNAPSHOT (snapshot)
 
-Update site for 0.8.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/0.9.0-SNAPSHOT/
+Update site for 0.9.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/0.9.0-SNAPSHOT/
 
 See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.9.0) for more information.
 
