@@ -3,7 +3,6 @@
     - [Getting Started](Getting-Started)
     - [Installation Update Site](Installation-Update-Site)
     - [Features](Features)
-    - [Completion String](Tern-&-Completion-String-support)
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
     - [Tern Console](Tern-Console)
