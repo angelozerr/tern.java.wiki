@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the tern.java 0.8.0 release which will is availabled for download since 01/28/2015. You can see [issues for 0.8.0](https://github.com/angelozerr/tern.java/issues?milestone=6&page=1&state=closed)
+Here's a list of the most noteworthy things in the tern.java 0.8.0 release which is available for download since 01/28/2015. You can see [issues for 0.8.0](https://github.com/angelozerr/tern.java/issues?milestone=6&page=1&state=closed)
 
 # Tern completion
 
