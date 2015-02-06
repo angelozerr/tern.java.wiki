@@ -10,17 +10,42 @@ After that you can benefit with [tabris.js - native apps in JavaScript](https://
 
 ![Tabris Completion](images/EclipseIDE_TabrisCompletion.png)
 
+## tabris#create
+
+Completion provides methods of `tabris` like `create` method : 
+
+![Tabris Completion Create](images/EclipseIDE_TabrisCompletionCreate.png)
+
+Completion provides Widget and Action type : 
+ 
+![Tabris Completion Create](images/EclipseIDE_TabrisCompletionCreateType.png)
+
+## tabris Widget
+
+Completion provides methods of `Widget` like `on` method : 
+
+![Tabris Completion Widget](images/EclipseIDE_TabrisCompletionWidget.png)
+
+### this
+
 The `this` of function listener is recognized as tabris widget : 
 
 ![Tabris this Completion](images/EclipseIDE_TabrisCompletionOnThis.png)
 
+
+### properties
+
+Completion provides available properties for `get` method : 
+
+![Tabris Completion Properties](images/EclipseIDE_TabrisCompletiongetProperties.png)
+
 The widget get method waits a parameter name which returns a value. For instance 
 
- * get('text') returns a string : 
+ * `get('text')` returns a string : 
 
 ![Tabris get text Completion](images/EclipseIDE_TabrisCompletionGetText.png)
 
- * get('bounds') returns a bounds object : 
+ * `get('bounds')` returns a bounds object : 
 
 ![Tabris get bounds Completion](images/EclipseIDE_TabrisCompletionGetBounds.png)
 
