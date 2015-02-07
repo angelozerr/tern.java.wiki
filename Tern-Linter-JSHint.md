@@ -8,7 +8,7 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 After that you your JavaScript files are validate with JSHint : 
 
-[!JSHint sample](images/EclipseIDE_JSHintSample.png)
+![JSHint sample](images/EclipseIDE_JSHintSample.png)
 
 # What is the difference with jshint-eclipse?
 
