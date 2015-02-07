@@ -19,4 +19,4 @@ Each linter are tern plugin which are executed with node.js. The goal of tern li
 
  * TernBuilder.
  * Tern Script path to ignore JavaScript files to ignore.
- * Tern Hover Problem : when there is an error text is highligted but hover doesn't show the error (it shows the doc of the hovered text). 
+ * Tern Hover Problem : when there is an error text is highligted but hover doesn't show the error (it shows the doc of the hovered text). See [Issue 245](https://github.com/angelozerr/tern.java/issues/245)
