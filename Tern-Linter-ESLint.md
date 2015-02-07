@@ -8,4 +8,8 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 After that you your JavaScript files are validate with ESLint : 
 
-[!ESLint sample](images/EclipseIDE_ESLintSample.png)
+![ESLint sample](images/EclipseIDE_ESLintSample.png)
+
+# TODO : 
+
+Provide an UI Preferences to customize ESLint. See https://github.com/angelozerr/tern.java/issues/234
