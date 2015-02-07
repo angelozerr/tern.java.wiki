@@ -111,6 +111,10 @@ When tern is used for completion, validation, hover, hyperlink, it must load bef
 
 For more information, please read [Tern Script Path](Tern-Script-Path)
 
+# Validator
+
+Tern IDE provides several linter like ESLint, JSHint. Please read [Tern Linter](https://github.com/angelozerr/tern.java/wiki/Tern-Linter) section for more information.
+
 # Let's go!
 
 At this step we have finished to configure Tern IDE Eclipse, now it's time to check that everything works (tern with node.js is well configured).
