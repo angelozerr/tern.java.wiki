@@ -30,7 +30,7 @@ Since 0.6.0, tern completions items is displayed before JSDT completion items :
 
 ## Lint options
 
-Severity of validation rule of the [Lint (Validation)](Tern-&-Validation) can be customized : 
+Severity of validation rule of the [Lint (Validation)](Tern-&-Lint-Validation) can be customized : 
 
 ![Lint options](images/0.6.0/EcLipseIDE_TernLintOptions.png)
 

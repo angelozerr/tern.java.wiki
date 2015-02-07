@@ -54,7 +54,7 @@ For more information, please read [tabris.js support](Tern-&-Tabris-support).
 
 ## Lint "Unused variable/function")
 
-[Lint (Validation)](Tern-&-Validation) was improved to validate :
+[Lint (Validation)](Tern-&-Lint-Validation) was improved to validate :
 
  * **unused variable**  : 
 

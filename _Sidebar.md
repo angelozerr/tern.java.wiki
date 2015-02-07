@@ -40,10 +40,10 @@
   - **Completion**
     - [Completion Guess](Tern-&-Completion-Guess-support)
     - [Completion String](Tern-&-Completion-String-support)
-  - **Linter**
-    - [Lint (Validation)](Tern-&-Validation)
-    - [ESLint (Validation)](Tern-&-ESLint-Validation)
-    - [JSHint (Validation)](Tern-&-JSHint-Validation)
+  - **[Linter (Validator)](Tern-Linter)**
+    - [Lint](Tern-Linter-Lint)
+    - [ESLint](Tern-Linter-ESLint)
+    - [JSHint](Tern-Linter-JSHint)
 - **New and Noteworthy**
     - [0.9.0](New-and-Noteworthy-0.9.0)
     - [0.8.0](New-and-Noteworthy-0.8.0)

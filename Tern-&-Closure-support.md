@@ -44,6 +44,6 @@ After this configuration, tern-closure uses the Closure sources to provide compl
 
 ## Closure Validation
 
-If you select [lint](https://github.com/angelozerr/tern.java/wiki/Tern-&-Validation) tern module, you will benefit with validation : 
+If you select [lint](https://github.com/angelozerr/tern.java/wiki/Tern-&-Lint-Validation) tern module, you will benefit with validation : 
 
 ![Closure validation](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ClosureValidation.png)
