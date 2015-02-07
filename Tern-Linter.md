@@ -9,9 +9,10 @@ Tern IDE provides several linter to validate your JavaScritpt files :
 Tern linter is able to use those linter : 
 
  * as you are typing on the JavaScript Editor
- * you can combine several linter.
  * when you save your JavaScript files if TernBuilder is activated (See Tern -> Validation).
  
+You can combine several linter.
+
 Each linter are tern plugin which are executed with node.js. The goal of tern linter is to provide the capability to add your own linter (ex : JSLint) easily (it's almost possible). 
 
 # Improvment 
