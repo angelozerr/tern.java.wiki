@@ -13,7 +13,7 @@ Tern linter is able to use those linter :
  
 You can combine several linter.
 
-Each linter are tern plugin which are executed with node.js. The goal of tern linter is to provide the capability to add your own linter (ex : JSLint) easily (it's almost possible). 
+Each linter are tern plugin which are executed with node.js. The goal of tern linter is to provide the capability to add your own linter (ex : JSLint) easily (it's almost possible).  See [Issue 244](https://github.com/angelozerr/tern.java/issues/244)
 
 # Improvment 
 
