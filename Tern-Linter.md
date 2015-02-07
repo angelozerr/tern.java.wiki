@@ -1,6 +1,6 @@
 # Tern Linter (Validator)
 
-Tern IDE provides several linter to validate your JavaScritpt files : 
+Since [0.9.0](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.9.0) Tern IDE provides several linter to validate your JavaScritpt files : 
 
  * [Lint](Tern-Linter-Lint) which is a semantic linter.
  * [ESLint](Tern-Linter-ESLint).
