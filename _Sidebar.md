@@ -44,6 +44,7 @@
     - [Lint](Tern-Linter-Lint)
     - [ESLint](Tern-Linter-ESLint)
     - [JSHint](Tern-Linter-JSHint)
+    - [JSCS](Tern-Linter-JSCS)    
 - **New and Noteworthy**
     - [0.9.0](New-and-Noteworthy-0.9.0)
     - [0.8.0](New-and-Noteworthy-0.8.0)
