@@ -16,7 +16,8 @@ Provide an UI Preferences to customize JSHint. See https://github.com/angelozerr
 
 # What is the difference with jshint-eclipse?
 
-[jshint-eclipse](https://github.com/eclipsesource/jshint-eclipse) provides the capability to validate your JavaScript files with JSHint. Difference with the tern-jshint are : 
+[jshint-eclipse](https://github.com/eclipsesource/jshint-eclipse) provides the capability to validate your JavaScript files with JSHint.  
+Differences with the tern-jshint are : 
 
  * tern-jshint is able to validate JavaScript files while jshint-eclipse is not.
  * tern-jshint is executed with node.js while jshint-eclipse is executed with Rhino.
