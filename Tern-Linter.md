@@ -5,7 +5,7 @@ Since [0.9.0](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.
  * [Lint](Tern-Linter-Lint) which is a semantic linter.
  * [ESLint](Tern-Linter-ESLint).
  * [JSHint](Tern-Linter-JSHint).
- * [JSCS](Tern-Linter-JSCS).
+ * [JSCS](Tern-Linter-JSCS). ( JSCS is JavaScript Code Style checker http://jscs.info/ )
   
 Tern linter is able to use those linter : 
 
