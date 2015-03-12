@@ -13,7 +13,7 @@ Since [0.9.0](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.
  * `Manual/Build` Validation like other WTP Validators (HTML, XML, etc).
 
 Tern linters are tern modules, so to activate validation with those linters, you must just select it (one or several) in the `Tern / Modules` project properties page. So it's possible to validate your JavaScript files with 
-[Lint](Tern-Linter-Lint) and [JSHint](Tern-Linter-JSHint) together.
+[Lint](Tern-Linter-Lint) and [JSHint](Tern-Linter-JSHint) together for instance.
 
 Each linter are tern plugin which are executed with node.js. The goal of tern linter is to provide the capability to add your own linter (ex : JSLint) easily (it's almost possible).  See [Issue 244](https://github.com/angelozerr/tern.java/issues/244)
 
