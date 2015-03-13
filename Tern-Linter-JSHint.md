@@ -10,9 +10,15 @@ After that you your JavaScript files are validate with JSHint :
 
 ![JSHint sample](images/EclipseIDE_JSHintSample.png)
 
-# TODO : 
+# JSHint Preferences : 
 
-Provide an UI Preferences to customize JSHint. See https://github.com/angelozerr/tern.java/issues/242
+## Default
+
+![Check JSHint Plugin](images/EclipseIDE_JSHintPreferencesConfig.png)
+
+## Use config files
+
+![Check JSHint Plugin](images/EclipseIDE_JSHintPreferencesConfigFile.png)
 
 # What is the difference with jshint-eclipse?
 
