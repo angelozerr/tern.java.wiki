@@ -40,10 +40,7 @@ If you prefer using a `.jshintrc` file (which must be stored in your project), c
 [jshint-eclipse](https://github.com/eclipsesource/jshint-eclipse) provides the capability to validate your JavaScript files with JSHint.  
 Differences with the tern-jshint are : 
 
- * tern-jshint is able to validate JavaScript files when you are typing while jshint-eclipse cannot do that.
+ * tern-jshint is able to validate JavaScript files with a WTP Tern Validator : so it provides as you type validation (not supported by jshint-eclipse) and Manula/Build validation.
  * tern-jshint is executed with node.js while jshint-eclipse is executed with Rhino.
- * tern-jshint highlight the text where there is an error while tern-jshint adds just a warning icon.
- * tern-jshint support warning and error (but it cannot be customized today). 
- * TernBuilder must be improved.
+ * tern-jshint highlight the text where there is an error while tern-jshint adds just a warning icon. 
  * jshint-eclipse has a powerfull support to match files which must be validated. Tern IDE must improve Tern Script path to ignore files for instance.
- * tern-jshint cannot be customized.
