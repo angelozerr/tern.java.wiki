@@ -2,21 +2,36 @@
 
 [tern-jshint](https://github.com/angelozerr/tern-jshint) provides the [jshint.js](https://github.com/angelozerr/tern-jshint/blob/master/jshint.js) Tern plugin which is enable to validate your JavaScript files with JSHint.
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the **jshint** plugin. 
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the `JSHint` plugin. 
 
 ![Check JSHint Plugin](images/EclipseIDE_JSHintCheckPlugin.png)
 
-After that you your JavaScript files are validate with JSHint : 
+or go at `Tern / Validation / JSHint` and click on `Enable` checkbox.
+
+After that your JavaScript files are validate with JSHint : 
 
 ![JSHint sample](images/EclipseIDE_JSHintSample.png)
 
 # JSHint Preferences : 
 
-## Default
+You can configure JSHint with UI project property page `Tern / Validation / JSHint`. 
+
+There are 2 means to configure JSHint : 
+
+ * **config** : it stores the JSHint configuration in the `.tern-project`.
+ * **configFile** : it uses a JSHint config from a selected `.jshintrc` file.
+
+## config
+
+After checked the `Enable` checkbox, a treeview displays JSHint option that you can update : 
 
 ![Check JSHint Plugin](images/EclipseIDE_JSHintPreferencesConfig.png)
 
-## Use config files
+This configuration is saved inside `.tern-project`.
+
+## configFile
+
+If you prefer using a `.jshintrc` file (which must be stored in your project), check the `Use config files` checkbox and click on `Browse` button to select the `.jshintrc` that you wish to use.
 
 ![Check JSHint Plugin](images/EclipseIDE_JSHintPreferencesConfigFile.png)
 
