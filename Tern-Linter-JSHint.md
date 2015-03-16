@@ -25,15 +25,40 @@ There are 2 means to configure JSHint :
 
 After checked the `Enable` checkbox, a treeview displays JSHint option that you can update : 
 
-![Check JSHint Plugin](images/EclipseIDE_JSHintPreferencesConfig.png)
+![JSHint config](images/EclipseIDE_JSHintPreferencesConfig.png)
 
-This configuration is saved inside `.tern-project`.
+The JSHint configuration is saved inside `.tern-project` :
+
+```json
+{
+	"plugins":{
+		"jshint":{
+			"config":{
+				"curly":true,
+				"maxerr":50
+			}
+		}
+	}
+}
+```
 
 ## configFile
 
 If you prefer using a `.jshintrc` file (which must be stored in your project), check the `Use config files` checkbox and click on `Browse` button to select the `.jshintrc` that you wish to use.
 
-![Check JSHint Plugin](images/EclipseIDE_JSHintPreferencesConfigFile.png)
+![JSHint config file](images/EclipseIDE_JSHintPreferencesConfigFile.png)
+
+The JSHint file to use is saved inside `.tern-project` :
+
+```json
+{
+	"plugins":{
+		"jshint":{
+			"configFile": ".jshintrc"
+		}
+	}
+}
+```
 
 # What is the difference with jshint-eclipse?
 
