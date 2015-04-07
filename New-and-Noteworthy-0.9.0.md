@@ -16,7 +16,7 @@ When Tern server is parsing and analysing JavaScript files for a long time, comp
  
 # Grunt & Gulp support
 
-[JavaScript Build Eclipse](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started) based on [tern.java]https://github.com/angelozerr/tern.java) is a set of plugins based on [tern.java](https://github.com/angelozerr/tern.java) which gives support for [Grunt](http://gruntjs.com/) and [Gulp](http://gulpjs.com/) (and more?). It provides the `Build Explorer` view which looks like the `Ant` view. The `Build Explorer` displays in a tree the tasks : 
+[JavaScript Build Eclipse](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started) is a set of plugins based on [tern.java](https://github.com/angelozerr/tern.java) which gives support for [Grunt](http://gruntjs.com/) and [Gulp](http://gulpjs.com/) (and more?). It provides the `Build Explorer` view which looks like the `Ant` view. The `Build Explorer` displays in a tree the tasks : 
 
 ![Build file View](https://github.com/angelozerr/jsbuild-eclipse/wiki/images/BuildFileView_Overview.png)
 
