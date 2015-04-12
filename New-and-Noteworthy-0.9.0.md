@@ -42,3 +42,20 @@ To collect tasks / targets from `Gruntfile.js` / `glupfile.js`, [tern.java](http
 Those tern plugins are used too for JavaScript editor completion : 
 
 ![grunt completion](https://github.com/angelozerr/jsbuild-eclipse/wiki/images/GruntCompletion.png)
+
+# YUI / AlloyUI Improvement
+
+YUI / AlloyUI tern plugins was improved with the following features : 
+
+ * completion for object literal : 
+
+![YUI completion object literal](images/EclipseIDE_YUICompletionForY_AceEditorAttributes.png)
+ 
+ * completion for available modules : 
+
+![YUI Completion module](images/EclipseIDE_YUICompletionForYUseModules.png)
+
+ * validation module (which is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
+
+![YUI validation module](images/EclipseIDE_YUIValidationForYUseModules.png)
+ 

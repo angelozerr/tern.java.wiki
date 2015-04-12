@@ -56,3 +56,17 @@ If you use 'aui-node', you will see that YUI instance is injected in the callbac
 A.one returns an instance of (YUI)Node, you can benefit with completion of (YUI)Node :
 
 ![Completion on AUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnYUINode.png)
+
+# Completion for object literal : 
+
+![YUI completion object literal](images/EclipseIDE_YUICompletionForY_AceEditorAttributes.png)
+ 
+# Completion for available modules : 
+
+![YUI Completion module](images/EclipseIDE_YUICompletionForYUseModules.png)
+
+# Validation module 
+ 
+Validation module is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
+
+![YUI validation module](images/EclipseIDE_YUIValidationForYUseModules.png)
