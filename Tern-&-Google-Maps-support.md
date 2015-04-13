@@ -13,3 +13,13 @@ Completion works for Google Maps method :
 ![Google Maps Completion On Map](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_GMapsCompletionOnMap.png)
 
 This Google Maps tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-JavaScript/demo/gmaps.html).
+
+# Object literal 
+
+Completion for object literal : 
+
+![GMaps Object literal completion](images/EclipseIDE_GMapsObjectLiteralCompletion.png)
+ 
+Validation for object literal (which is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
+
+![GMaps Object literal validation](images/EclipseIDE_GMapsObjectLiteralValidation.png)

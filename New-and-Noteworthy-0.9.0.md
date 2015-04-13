@@ -58,4 +58,16 @@ YUI / AlloyUI tern plugins was improved with the following features :
  * validation module (which is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
 
 ![YUI validation module](images/EclipseIDE_YUIValidationForYUseModules.png)
+
+# Google Maps Improvement
+
+[Google Maps JavaScript Api support](https://github.com/angelozerr/tern.java/wiki/Tern-&-Google-Maps-support) was improved with the following features : 
+
+ * completion for object literal : 
+
+![GMaps Object literal completion](images/EclipseIDE_GMapsObjectLiteralCompletion.png)
+ 
+ * validation for object literal (which is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
+
+![GMaps Object literal validation](images/EclipseIDE_GMapsObjectLiteralValidation.png)
  
