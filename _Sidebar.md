@@ -47,6 +47,7 @@
     - [JSHint](Tern-Linter-JSHint)
     - [JSCS](Tern-Linter-JSCS)    
 - **New and Noteworthy**
+    - [0.10.0](New-and-Noteworthy-0.10.0)
     - [0.9.0](New-and-Noteworthy-0.9.0)
     - [0.8.0](New-and-Noteworthy-0.8.0)
     - [0.7.0](New-and-Noteworthy-0.7.0)

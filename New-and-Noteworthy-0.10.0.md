@@ -1,0 +1,1 @@
+Here's a list of the most noteworthy things in the tern.java 0.10.0 release which will be available for download at ?. You can see [issues for 0.10.0](https://github.com/angelozerr/tern.java/issues?milestone=8&page=1&state=closed) 
