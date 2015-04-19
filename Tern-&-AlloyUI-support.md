@@ -61,7 +61,7 @@ A.one returns an instance of (YUI)Node, you can benefit with completion of (YUI)
 
 ![YUI completion object literal](images/EclipseIDE_YUICompletionForY_AceEditorAttributes.png)
  
-# Completion for available modules : 
+# Completion for available modules
 
  * Completion for modules : 
 
