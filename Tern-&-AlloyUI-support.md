@@ -63,9 +63,15 @@ A.one returns an instance of (YUI)Node, you can benefit with completion of (YUI)
  
 # Completion for available modules : 
 
+ * Completion for modules : 
+
 ![YUI Completion module](images/EclipseIDE_YUICompletionForYUseModules.png)
 
-# Validation module 
+ * Completion for submodules :
+ 
+![YUI submodules completion](images/EclipseIDE_YUICompletionForYUseSubModules.png)
+
+# Validation module & submodules
  
 Validation module is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
 
