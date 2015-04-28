@@ -76,3 +76,16 @@ A.one returns an instance of (YUI)Node, you can benefit with completion of (YUI)
 Validation module is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
 
 ![YUI validation module](images/EclipseIDE_YUIValidationForYUseModules.png)
+
+# YUI Class extension & mix
+
+[Anim](http://yuilibrary.com/yui/docs/api/classes/Anim.html) class extends [Base](http://yuilibrary.com/yui/docs/api/classes/Base.html) which provides none methods/properties but which **uses** several classes like [BaseCore](http://yuilibrary.com/yui/docs/api/classes/BaseCore.html), [AttributeCore](http://yuilibrary.com/yui/docs/api/classes/AttributeCore.html). The tern plugin is able to mix 
+BaseCore, AttributeCore methods/properties in Base to provide for instance [addAttr](http://yuilibrary.com/yui/docs/api/classes/AttributeCore.html#method_addAttr):
+
+![AlloyUI Anim & Mix](images/EclipseIDE_AlloyUIAnimClassWithMix.png)
+
+# A.Node Augments
+
+AlloyUI [A.Node](http://alloyui.com/api/classes/A.Node.html) augments the [YUI3 Node](http://alloyui.com/api/classes/Node.html) with more util methods. The tern plugin is able to mix YUI3 node with AlloyUI A.Node to provide for instance [ancestorsByClassName](http://alloyui.com/api/classes/A.Node.html#method_ancestorsByClassName):
+
+![AlloyUI augments node](images/EclipseIDE_AlloyUIAugmentsNode.png)
