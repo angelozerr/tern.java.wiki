@@ -30,8 +30,9 @@ Your project uses somes tern modules. For instance if you use browser support an
 You can see methods of `getElement` of DOM node in the completion although the `a` variable is not a DOM node, why? It's because default [guess of completion](http://ternjs.net/doc/manual.html#req_completions) :
 
 ```
-When completing a property and no completions are found, Tern will use some heuristics 
-to try and return some properties anyway. Set this to false to turn that off.
+When completing a property and no completions are found, 
+Tern will use some heuristics to try and return some properties anyway. 
+Set this to false to turn that off.
 ```
 
 Now you can change the guess value with `Tern / Completion` project properties : 
