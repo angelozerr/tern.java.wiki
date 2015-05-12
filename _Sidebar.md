@@ -27,6 +27,7 @@
   - [Gulp](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
   - [jQuery](Tern-&-jQuery-support)
     - [jQuery UI](Tern-&-jQueryUI-support)
+    - [jQuery Mobile](Tern-&-jQueryMobile-support)
   - [Liferay](Tern-&-Liferay-support)
   - [Meteor](Tern-&-Meteor-support)
   - [Node.js](Tern-&-Node.js-support)    
