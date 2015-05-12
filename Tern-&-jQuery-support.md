@@ -2,11 +2,11 @@
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **jquery** tern JSON Type Definition : 
 
-![Check jQuery Def](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCheckDef.png)
+![Check jQuery Def](images/EclipseIDE_jQueryCheckDef.png)
 
 After that you can benefit with jQuery completion on $ : 
 
-![jQuery](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnDollar.png)
+![jQuery](images/EclipseIDE_jQueryCompletionOnDollar.png)
 
 This feature is based only with just this simple JSON definition : 
 
@@ -18,7 +18,7 @@ This feature is based only with just this simple JSON definition :
 
 Completion works for jQuery method : 
 
-![jQuery](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnOn.png)
+![jQuery](images/EclipseIDE_jQueryCompletionOnOn.png)
 
 This feature is based only with just this simple JSON definition : 
 
@@ -31,7 +31,7 @@ This feature is based only with just this simple JSON definition :
 
 Tern is able to manage jQuery Event : 
 
-![jQuery](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_jQueryCompletionOnEvent.png)
+![jQuery](images/EclipseIDE_jQueryCompletionOnEvent.png)
 
 This feature is based only with just this simple JSON definition : 
 

@@ -4,7 +4,7 @@
 
 [Liferay](https://www.liferay.com) uses [AlloyUI](http://alloyui.com/), so a Tern Plugin for AlloyUI is interesting to provide **AlloyUI completion in JavaScript editor** like this : 
 
-![Completion on AUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnYUINode.png)
+![Completion on AUI](images/EclipseIDE_AlloyUICompletionOnYUINode.png)
 
 With Liferay, AlloyUI completion should be available in 2 contexts:
 
@@ -27,7 +27,7 @@ If you wish to see in action AUI & CodeMirror, you can play with the online demo
 
 Here a screenshot of AUI completion with CodeMirror : 
 
-![Completion with CodeMirror](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionWithCodeMirror.png)
+![Completion with CodeMirror](images/EclipseIDE_AlloyUICompletionWithCodeMirror.png)
 
 In Liferay context, ACE Editor is used. I think it's not very difficult to develop the same glue than tern CodeMirror addon, to use Tern in ACE.
 
@@ -35,27 +35,27 @@ In Liferay context, ACE Editor is used. I think it's not very difficult to devel
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the AlloyUI plugin (check aui.js) :
 
-![Check AlloyUI Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICheckPlugin.png)
+![Check AlloyUI Plugin](images/EclipseIDE_AlloyUICheckPlugin.png)
 
 After that you can benefit with AlloyUI completion on AUI :
 
-![Completion on AUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnAUI.png)
+![Completion on AUI](images/EclipseIDE_AlloyUICompletionOnAUI.png)
 
 Completion on AUI functions are available like use function : 
 
-![Completion on AUI.use](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnAUIUse.png)
+![Completion on AUI.use](images/EclipseIDE_AlloyUICompletionOnAUIUse.png)
 
 The A variable coming from the function callback is recognized as YUI instance, 
 
-![Completion on fnA](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnFnA.png)
+![Completion on fnA](images/EclipseIDE_AlloyUICompletionOnFnA.png)
 
 If you use 'aui-node', you will see that YUI instance is injected in the callback function with **one** method coming from the 'aui-node' module : 
 
-![Completion on 'aui-node' module](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnAUINodeModule.png)
+![Completion on 'aui-node' module](images/EclipseIDE_AlloyUICompletionOnAUINodeModule.png)
 
 A.one returns an instance of (YUI)Node, you can benefit with completion of (YUI)Node :
 
-![Completion on AUI](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_AlloyUICompletionOnYUINode.png)
+![Completion on AUI](images/EclipseIDE_AlloyUICompletionOnYUINode.png)
 
 # Completion for object literal : 
 

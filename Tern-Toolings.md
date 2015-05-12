@@ -5,7 +5,7 @@ and for advanced Tern IDE users.
 
 Tern IDE provides several wizards : 
  
-![Tern Wizard](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernWizard.png)
+![Tern Wizard](images/EclipseIDE_TernWizard.png)
 
 ### Tern JSON type definitions
 
@@ -22,37 +22,37 @@ See [Creating Tern Plugins](Creating-Tern-Plugins) for more informations.
 Tern IDE provides wizards to create an Web Browser HTML editors like [Eclipse Orion](http://www.eclipse.org/orion/), [CodeMirror](http://codemirror.net/) or [Ace](http://ace.c9.io/)
  with [Tern](http://ternjs.net/) : 
 
-![Tern Wizard Web Browser](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebBrowser.png)
+![Tern Wizard Web Browser](images/EclipseIDE_WizardTernWebBrowser.png)
 
 ## Wizard for Tern with Orion
 
 Select Orion editor : 
 
-![Tern Wizard Web Browser Select Orion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebBrowserSelectOrion.png)
+![Tern Wizard Web Browser Select Orion](images/EclipseIDE_WizardTernWebBrowserSelectOrion.png)
 
 Select JSON type definition : 
 
-![Tern Wizard Web Browser Select def](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebBrowserSelectDef.png)
+![Tern Wizard Web Browser Select def](images/EclipseIDE_WizardTernWebBrowserSelectDef.png)
 
 Select server plugin : 
 
-![Tern Wizard Web Browser Select plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebBrowserSelectPlugin.png)
+![Tern Wizard Web Browser Select plugin](images/EclipseIDE_WizardTernWebBrowserSelectPlugin.png)
 
 Select a container where you wish to generate the Orion editor index.html : 
 
-![Tern Wizard Web Browser Orion editor](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebOrionEditor.png)
+![Tern Wizard Web Browser Orion editor](images/EclipseIDE_WizardTernWebOrionEditor.png)
 
 Finish button generates Orion editor :  
 
-![Tern Wizard Web Browser index.html](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebIndexHTML.png)
+![Tern Wizard Web Browser index.html](images/EclipseIDE_WizardTernWebIndexHTML.png)
 
 If you open the generated index.html in your browser, you will see Orion editor and completion available with Ctrl+Space : 
 
-![Tern Wizard Web Browser completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebbrowserOrionBrowserCompletion.png)
+![Tern Wizard Web Browser completion](images/EclipseIDE_WizardTernWebbrowserOrionBrowserCompletion.png)
 
 Completion will use JSON type definition and server plugin taht you have selected. Here a screenshot with AngularJS that it has been selected :  
 
-![Tern Wizard Web Browser completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_WizardTernWebbrowserOrionAngularCompletion.png)
+![Tern Wizard Web Browser completion](images/EclipseIDE_WizardTernWebbrowserOrionAngularCompletion.png)
 
 Glue between tern and Orion is managed with [tern.orion](https://github.com/angelozerr/tern.orion).
 

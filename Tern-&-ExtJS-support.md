@@ -2,14 +2,14 @@
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **extjs** tern plugin and the version : 
 
-![Select ExtJS Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ExtJSCheckPlugin.png)
+![Select ExtJS Plugin](images/EclipseIDE_ExtJSCheckPlugin.png)
 
 After that you can benefit with ExtJs completion : 
 
-![ExtJs Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ExtJSCompletion.png)
+![ExtJs Completion](images/EclipseIDE_ExtJSCompletion.png)
 
 Completion works for ExtJs method : 
 
-![ExtJs Completion On Button](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ExtJSCompletionOnButton.png)
+![ExtJs Completion On Button](images/EclipseIDE_ExtJSCompletionOnButton.png)
 
 This ExtJs tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-JavaScript/demo/extjs.html).

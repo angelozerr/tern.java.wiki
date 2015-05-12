@@ -2,15 +2,15 @@
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **gmaps** tern plugin and the version : 
 
-![Select ExtJS Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_GMapsCheckPlugin.png)
+![Select ExtJS Plugin](images/EclipseIDE_GMapsCheckPlugin.png)
 
 After that you can benefit with Google Maps completion : 
 
-![ExtJs Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_GMapsCompletion.png)
+![ExtJs Completion](images/EclipseIDE_GMapsCompletion.png)
 
 Completion works for Google Maps method : 
 
-![Google Maps Completion On Map](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_GMapsCompletionOnMap.png)
+![Google Maps Completion On Map](images/EclipseIDE_GMapsCompletionOnMap.png)
 
 This Google Maps tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-JavaScript/demo/gmaps.html).
 

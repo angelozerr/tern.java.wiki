@@ -12,15 +12,15 @@ Server plugins gives you the capability to generate a simple tern plugin.
 
 Open the wizard selection (Ctrl+N) and select **Tern / Server plugin** : 
 
-![Server plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ServerPluginWizardChooseServerPlugin.png)
+![Server plugin](images/EclipseIDE_ServerPluginWizardChooseServerPlugin.png)
 
 Click on Next button and choose as container a project which has tern nature (Configure / Convert to Tern project...)
 
-![Server plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ServerPluginWizardChooseContainer.png)
+![Server plugin](images/EclipseIDE_ServerPluginWizardChooseContainer.png)
 
 After click on Finish button, a tern plugin is generated in the project root folder : 
 
-![Server plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ServerPluginPluginFile.png)
+![Server plugin](images/EclipseIDE_ServerPluginPluginFile.png)
 
 ## Server Plugin using
 
@@ -74,15 +74,15 @@ Now we will use it.
 
 By default, the JS files which are hosted in the root project, cannot be used as tern plugin. To use our generated tern plugin, we must enable **loading local plugin** : 
 
-![Server plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ServerPluginEnableLoadingLocalPlugin.png)
+![Server plugin](images/EclipseIDE_ServerPluginEnableLoadingLocalPlugin.png)
 
 Close the project properties page, reopen it, go to **Tern / Modules** and check your generated tern plugin :
 
-![Server plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ServerPluginCheckPlugin.png) 
+![Server plugin](images/EclipseIDE_ServerPluginCheckPlugin.png) 
 
 Create a JS file and test the generated tern plugin : 
 
-![Server plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ServerTestCompletion.png)
+![Server plugin](images/EclipseIDE_ServerTestCompletion.png)
 
 # Some information to rewrite ...
 

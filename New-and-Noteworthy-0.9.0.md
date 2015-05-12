@@ -18,7 +18,7 @@ When Tern server is parsing and analysing JavaScript files for a long time, comp
 
 You can validate your JavaScript files with JSHint, ESLint, JSCS or Lint based on WTP Tern Validator.
 
-![JSHint validation](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_JSHintSample.png)
+![JSHint validation](images/EclipseIDE_JSHintSample.png)
 
 See [here](https://github.com/angelozerr/tern.java/wiki/Tern-Linter) for more informations.
 

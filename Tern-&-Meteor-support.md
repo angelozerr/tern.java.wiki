@@ -2,8 +2,8 @@
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **meteor** tern plugin : 
 
-![Check Meteor Plugin](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_MeteorCheckPlugin.png)
+![Check Meteor Plugin](images/EclipseIDE_MeteorCheckPlugin.png)
 
 After that you can benefit with Meteor completion : 
  
-![Meteor Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_MeteorCompletionOnMeteor.png)
+![Meteor Completion](images/EclipseIDE_MeteorCompletionOnMeteor.png)

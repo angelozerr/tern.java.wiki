@@ -8,7 +8,7 @@ Since 0.3.0, Tern facets becomes Tern Modules.
 
 The UI to select a tern plugin or JSON Type Definition was improved : 
 
-![Tern Modules](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_TernModulesOverview.png)
+![Tern Modules](images/0.3.0/EclipseIDE_TernModulesOverview.png)
 
 You can see : 
 
@@ -31,7 +31,7 @@ You can see :
 
 Starts of node.js server (see [issue 52](https://github.com/angelozerr/tern.java/issues/52)) was improved with test number :
 
-![Node.js](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_NodeTestNumber.png)
+![Node.js](images/0.3.0/EclipseIDE_NodeTestNumber.png)
 
 The first time, before executing completion, hover, hyperlink, validation is executed, a node.js server is started to execute tern.js. A thread waits that node.js server is started before requesting tern server for completion, hover, hyperlink, validation.
 
@@ -43,4 +43,4 @@ Now with test number, this thread waits during `N/TestNumber` ms and do that `Te
 
 Text hover was implemented inside JSDT editor with tern. Here a screenshot with jQuery:
 
-![Tern Hover](https://github.com/angelozerr/tern.java/wiki/images/0.3.0/EclipseIDE_TernHover.png)
+![Tern Hover](images/0.3.0/EclipseIDE_TernHover.png)

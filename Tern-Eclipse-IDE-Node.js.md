@@ -6,7 +6,7 @@ To execute Tern (written in JavaScript) it is recommanded to execute it with Nod
 
 Open Preferences with the menu Windows/Preferences and select Tern node tree : 
 
-![Tern Node.js](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_SelectNodejsServerType.png)
+![Tern Node.js](images/EclipseIDE_SelectNodejsServerType.png)
 
 ## Configure Node.js
 
@@ -16,7 +16,7 @@ After selecting Tern with node.js, you must configure the node.js runtime proces
 
 If you have [installed node.js](http://nodejs.org/), select "Native Node.js" : 
  
-![Native Node.js](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_SelectNativeNodejs.png)
+![Native Node.js](images/EclipseIDE_SelectNativeNodejs.png)
 
 IMPORTANT : if you have installed node.js, please restart your computer before using the Tern Eclipse IDE.
 
@@ -24,6 +24,6 @@ IMPORTANT : if you have installed node.js, please restart your computer before u
 
 If you have not installed node.js, you can select according your OS, (if it's available) the embed node.js install : 
 
-![Embed Node.js](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_SelectEmbedNodejs.png)
+![Embed Node.js](images/EclipseIDE_SelectEmbedNodejs.png)
 
 

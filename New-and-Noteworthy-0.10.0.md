@@ -21,6 +21,14 @@ AlloyUI [A.Node](http://alloyui.com/api/classes/A.Node.html) augments the [YUI3 
 
 ![AlloyUI augments node](images/EclipseIDE_AlloyUIAugmentsNode.png)
 
+# Appcelerator Titanium 
+
+Add a basic support for [Appcelerator Titanium](http://docs.appcelerator.com/titanium/3.0/) :
+
+![Titanium Completion](images/EclipseIDE_TitaniumCompletion.png)
+
+For more information, please read [Titanium](Tern-&-Titanium-support).
+
 # Completion guess
 
 Your project uses somes tern modules. For instance if you use browser support and you execute the completion like this : 
