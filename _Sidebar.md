@@ -38,6 +38,7 @@
   - [snabbt.js](Tern-&-Snabbt-support)
   - [RequireJS](Tern-&-RequireJS-support)
   - [Tabris.js](Tern-&-Tabris-support)
+  - [Titanium](Tern-&-Titanium-support)
   - [YUI Library](Tern-&-YUI-Library-support)
   - **Completion**
     - [Completion Guess](Tern-&-Completion-Guess-support)
