@@ -27,7 +27,23 @@ Add a support for [jQuery UI](http://jqueryui.com/) :
 
 ![jQuery UI Completion](images/EclipseIDE_jQueryUICompletion.png)
 
-For more information, please read [Titanium](Tern-&-jQueryUI-support).
+For more information, please read [jQuery UI](Tern-&-jQueryUI-support).
+
+# jQuery Mobile
+
+Add a support for [jQuery Mobile](http://jquerymobile.com/) :
+
+![jQuery Mobile Completion](images/EclipseIDE_jQueryMobileCompletion.png)
+
+For more information, please read [jQuery Mobile](Tern-&-jQueryMobile-support).
+
+# QUnit
+
+Add a support for [QUnit](http://qunitjs.com/) :
+
+![jQuery Mobile Completion](images/EclipseIDE_jQueryQUnitCompletion.png)
+
+For more information, please read [QUnit](Tern-&-QUnit-support).
 
 # Appcelerator Titanium 
 

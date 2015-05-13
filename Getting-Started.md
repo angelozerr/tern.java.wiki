@@ -73,6 +73,7 @@ Here a list of available tern modules :
 
   - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
   - [AlloyUI](Tern-&-AlloyUI-support)
+  - [Browser](Tern-&-Browser-support)  
   - [CKEditor](Tern-&-CKEditor-support)
   - [Closure Library](Tern-&-Closure-support)
   - [CordovaJS](Tern-&-CordovaJS-support)

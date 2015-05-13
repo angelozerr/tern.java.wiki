@@ -1,8 +1,8 @@
 [tern.jqueryapi](https://github.com/angelozerr/tern.jqueryapi) provides a tern plugin for [jQuery UI](http://jqueryui.com/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **jQuery UI** tern plugin (**ECMAScript5** , **Browser** and [jQuery](Tern-&-jQuery-support) tern plugin must be selected too) : 
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **jQuery UI** tern plugin ([ECMAScript](Tern-&-ECMAScript-support), [Browser](Tern-&-Browser-support) and [jQuery](Tern-&-jQuery-support) tern plugin must be selected too) : 
 
-![Check Tabris Plugin](images/EclipseIDE_jQueryUICheckPlugin.png)
+![Check jQUery UI Plugin](images/EclipseIDE_jQueryUICheckPlugin.png)
 
 # Completion
 
