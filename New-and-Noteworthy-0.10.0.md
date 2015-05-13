@@ -21,6 +21,14 @@ AlloyUI [A.Node](http://alloyui.com/api/classes/A.Node.html) augments the [YUI3 
 
 ![AlloyUI augments node](images/EclipseIDE_AlloyUIAugmentsNode.png)
 
+# jQuery UI
+
+Add a support for [jQuery UI](http://jqueryui.com/) :
+
+![jQuery UI Completion](images/EclipseIDE_jQueryUICompletion.png)
+
+For more information, please read [Titanium](Tern-&-jQueryUI-support).
+
 # Appcelerator Titanium 
 
 Add a basic support for [Appcelerator Titanium](http://docs.appcelerator.com/titanium/3.0/) :
