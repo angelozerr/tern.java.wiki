@@ -82,8 +82,6 @@ Here a list of available tern modules :
   - [ExtJS](Tern-&-ExtJS-support)
   - [Google Apps Script](Tern-&-Google-Apps-Script-support)
   - [Google Maps](Tern-&-Google-Maps-support)
-  - [Grunt](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
-  - [Gulp](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
   - [jQuery](Tern-&-jQuery-support)
     - [jQuery UI](Tern-&-jQueryUI-support)
     - [jQuery Mobile](Tern-&-jQueryMobile-support)
@@ -99,11 +97,6 @@ Here a list of available tern modules :
   - [Tabris.js](Tern-&-Tabris-support)
   - [Titanium](Tern-&-Titanium-support)
   - [YUI Library](Tern-&-YUI-Library-support)
-  - **Tests**
-    - [Chai](Tern-&-Chai-support)
-    - [Jasmine](Tern-&-Jasmine-support)
-    - [Protractor](Tern-&-Protractor-support)
-    - [QUnit](Tern-&-QUnit-support)
   - **Completion**
     - [Completion Guess](Tern-&-Completion-Guess-support)
     - [Completion String](Tern-&-Completion-String-support)
@@ -112,6 +105,14 @@ Here a list of available tern modules :
     - [ESLint](Tern-Linter-ESLint)
     - [JSHint](Tern-Linter-JSHint)
     - [JSCS](Tern-Linter-JSCS)
+  - **Tests**
+    - [Chai](Tern-&-Chai-support)
+    - [Jasmine](Tern-&-Jasmine-support)
+    - [Protractor](Tern-&-Protractor-support)
+    - [QUnit](Tern-&-QUnit-support)
+  - **JavaScript Build**
+    - [Grunt](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
+    - [Gulp](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
 
 You can select a tern module by clicking on the **Tern / Modules** item : 
 

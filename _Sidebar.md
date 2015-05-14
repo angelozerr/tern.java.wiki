@@ -14,7 +14,7 @@
 - **Tern Modules**
   - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
   - [AlloyUI](Tern-&-AlloyUI-support)
-  - [Browser](Tern-&-Browser-support)
+  - [Browser](Tern-&-Browser-support)  
   - [CKEditor](Tern-&-CKEditor-support)
   - [Closure Library](Tern-&-Closure-support)
   - [CordovaJS](Tern-&-CordovaJS-support)
@@ -23,8 +23,6 @@
   - [ExtJS](Tern-&-ExtJS-support)
   - [Google Apps Script](Tern-&-Google-Apps-Script-support)
   - [Google Maps](Tern-&-Google-Maps-support)
-  - [Grunt](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
-  - [Gulp](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
   - [jQuery](Tern-&-jQuery-support)
     - [jQuery UI](Tern-&-jQueryUI-support)
     - [jQuery Mobile](Tern-&-jQueryMobile-support)
@@ -40,11 +38,6 @@
   - [Tabris.js](Tern-&-Tabris-support)
   - [Titanium](Tern-&-Titanium-support)
   - [YUI Library](Tern-&-YUI-Library-support)
-  - **Tests**
-    - [Chai](Tern-&-Chai-support)
-    - [Jasmine](Tern-&-Jasmine-support)
-    - [Protractor](Tern-&-Protractor-support)
-    - [QUnit](Tern-&-QUnit-support)
   - **Completion**
     - [Completion Guess](Tern-&-Completion-Guess-support)
     - [Completion String](Tern-&-Completion-String-support)
@@ -52,7 +45,15 @@
     - [Lint](Tern-Linter-Lint)
     - [ESLint](Tern-Linter-ESLint)
     - [JSHint](Tern-Linter-JSHint)
-    - [JSCS](Tern-Linter-JSCS)    
+    - [JSCS](Tern-Linter-JSCS)
+  - **Tests**
+    - [Chai](Tern-&-Chai-support)
+    - [Jasmine](Tern-&-Jasmine-support)
+    - [Protractor](Tern-&-Protractor-support)
+    - [QUnit](Tern-&-QUnit-support)
+  - **JavaScript Build**
+    - [Grunt](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
+    - [Gulp](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
 - **New and Noteworthy**
     - [0.10.0](New-and-Noteworthy-0.10.0)
     - [0.9.0](New-and-Noteworthy-0.9.0)
