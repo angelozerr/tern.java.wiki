@@ -19,8 +19,7 @@ Each linter are tern plugin which are executed with node.js. The goal of tern li
 
 ## Configuration
 
-
-### linter
+### Tern Linter
 
 To use tern validation, you must select one or several linters and configure it. Please read:  
  
