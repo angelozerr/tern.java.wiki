@@ -1,5 +1,12 @@
 Here's a list of the most noteworthy things in the tern.java 0.10.0 release which will be available for download at ?. You can see [issues for 0.10.0](https://github.com/angelozerr/tern.java/milestones/0.10.0) 
 
+# Icon for completion & hover
+
+Completion & hover icon is generated at runtime by merging the origin module (YUI, Node, etc) and the JavaScript type (Sting, Number, Boolean, Array, Function) : 
+
+![YUI submodules completion](images/0.10.0/EclipseIDE_ModuleAndJSTypeIcon.png)
+
+
 # YUI & AlloyUI improvement
 
 ## YUI & AlloyUI modules
