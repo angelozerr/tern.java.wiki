@@ -2,7 +2,7 @@
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Chai** tern plugin : 
 
-![Check Node Plugin](images/EclipseIDE_ChaiCheckNodePlugin.png)
+![Check Chai Def](images/EclipseIDE_ChaiCheckDef.png)
 
 After that you can benefit with Chai completion : 
 
