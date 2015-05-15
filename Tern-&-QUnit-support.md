@@ -13,3 +13,7 @@ After that you can benefit with [QUnit](http://jqueryui.com/) completion :
 Completion for assert is available too : 
 
 ![QUnit Assert Completion](images/EclipseIDE_QUnitCompletionAssert.png)
+
+# Web Browser
+
+You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/qunit.html) which uses CodeMirror ((inside Web Browser).
