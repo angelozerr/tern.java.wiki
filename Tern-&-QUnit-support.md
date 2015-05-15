@@ -1,4 +1,4 @@
-[tern.jqueryapi](https://github.com/angelozerr/tern.jqueryapi) provides a tern plugin for [QUnit](http://qunitjs.com/).
+[tern-qunit](https://github.com/angelozerr/tern-qunit) provides a tern plugin for [QUnit](http://qunitjs.com/).
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **QUnit** tern plugin ([ECMAScript](Tern-&-ECMAScript-support) tern plugin must be selected too) : 
 
