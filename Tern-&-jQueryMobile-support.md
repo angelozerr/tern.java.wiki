@@ -13,3 +13,7 @@ After that you can benefit with [jQuery Mobile](http://jquerymobile.com/) comple
 Completion for options properties is available too : 
 
 ![jQuery Mobile Options Completion](images/EclipseIDE_jQueryMobileObjectLiteralOptionsCompletion.png)
+
+# Web Browser
+
+You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/jquery-mobile.html) which uses CodeMirror ((inside Web Browser).
