@@ -13,3 +13,7 @@ After that you can benefit with [jQuery UI](http://jqueryui.com/) completion :
 Completion for options properties is available too : 
 
 ![jQuery UI Options Completion](images/EclipseIDE_jQueryUIObjectLiteralOptionsCompletion.png)
+
+# Web Browser
+
+You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/jquery-ui.html) which uses CodeMirror ((inside Web Browser).
