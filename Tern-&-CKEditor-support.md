@@ -12,4 +12,6 @@ Completion works for CKEditor method :
 
 ![CKEditor Completion On Parser](images/EclipseIDE_CKEditorCompletionOnParser.png)
 
-This CKEditor tern plugin can be used inside WebBrowser. You can see demo [here](http://codemirror-java.opensagres.eu.cloudbees.net/codemirror-JavaScript/demo/ckeditor.html).
+# Web Browser
+
+You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/ckeditor.html) which uses CodeMirror ((inside Web Browser).
