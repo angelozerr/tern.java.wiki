@@ -16,4 +16,4 @@ Completion for options properties is available too :
 
 # Web Browser
 
-You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/jquery-ui.html) which uses CodeMirror ((inside Web Browser).
+You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/jquery-ui.html) which uses CodeMirror (inside Web Browser).
