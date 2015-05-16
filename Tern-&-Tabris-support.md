@@ -64,3 +64,7 @@ You can validate your tabris code by using the tern plugin lint. After checking 
 # Hover
 
 ![Tabris hover](images/EclipseIDE_TabrisHover.png)
+
+# Web Browser
+
+You can play with [online demo](https://tabrisjs.com/downloads/editor.html) which uses CodeMirror (inside Web Browser).
