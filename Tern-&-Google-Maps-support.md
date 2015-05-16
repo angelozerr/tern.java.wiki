@@ -23,3 +23,7 @@ Completion for object literal :
 Validation for object literal (which is available if you enable the (Semantic) [Lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) linter) : 
 
 ![GMaps Object literal validation](images/EclipseIDE_GMapsObjectLiteralValidation.png)
+
+# Web Browser
+
+You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/gmaps.html) which uses CodeMirror (inside Web Browser).
