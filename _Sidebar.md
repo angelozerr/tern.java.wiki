@@ -14,7 +14,8 @@
 - **Tern Modules**
   - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
   - [AlloyUI](Tern-&-AlloyUI-support)
-  - [Browser](Tern-&-Browser-support)  
+  - [Browser](Tern-&-Browser-support)
+  - [Bootstrap](Tern-&-Bootstrap-support)    
   - [CKEditor](Tern-&-CKEditor-support)
   - [Closure Library](Tern-&-Closure-support)
   - [CordovaJS](Tern-&-CordovaJS-support)

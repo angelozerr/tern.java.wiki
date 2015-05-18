@@ -73,7 +73,8 @@ Here a list of available tern modules :
 
   - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
   - [AlloyUI](Tern-&-AlloyUI-support)
-  - [Browser](Tern-&-Browser-support)  
+  - [Browser](Tern-&-Browser-support)
+  - [Bootstrap](Tern-&-Bootstrap-support)    
   - [CKEditor](Tern-&-CKEditor-support)
   - [Closure Library](Tern-&-Closure-support)
   - [CordovaJS](Tern-&-CordovaJS-support)
@@ -95,6 +96,7 @@ Here a list of available tern modules :
   - [snabbt.js](Tern-&-Snabbt-support)
   - [RequireJS](Tern-&-RequireJS-support)
   - [Tabris.js](Tern-&-Tabris-support)
+  - [three.js](Tern-&-Threejs-support)  
   - [Titanium](Tern-&-Titanium-support)
   - [YUI Library](Tern-&-YUI-Library-support)
   - **Completion**

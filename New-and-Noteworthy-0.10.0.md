@@ -48,9 +48,25 @@ For more information, please read [jQuery Mobile](Tern-&-jQueryMobile-support).
 
 Add a support for [QUnit](http://qunitjs.com/) :
 
-![jQuery Mobile Completion](images/EclipseIDE_QUnitCompletionAssert.png)
+![QUnit Completion](images/EclipseIDE_QUnitCompletionAssert.png)
 
 For more information, please read [QUnit](Tern-&-QUnit-support).
+
+# Bootstrap
+
+Add a support for [Bootstrap](http://getbootstrap.com/) :
+
+![Bootstrap Completion](images/EclipseIDE_BootstrapCompletion.png)
+
+For more information, please read [Bootstrap](Tern-&-Bootstrap-support).
+
+# three.js
+
+Add a support for [three.js](http://threejs.org/) :
+
+![three.js Completion](images/EclipseIDE_ThreejsCompletion.png)
+
+For more information, please read [three.js](Tern-&-Threejs-support).
 
 # Appcelerator Titanium 
 
