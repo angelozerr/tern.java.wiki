@@ -16,4 +16,4 @@ Completion for assert is available too :
 
 # Web Browser
 
-You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/qunit.html) which uses CodeMirror ((inside Web Browser).
+You can play with [online demo](http://demo-angelozerr.rhcloud.com/CodeMirror-Java/qunit.html) which uses CodeMirror (inside Web Browser).
