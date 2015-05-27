@@ -83,6 +83,7 @@ Here a list of available tern modules :
   - [ExtJS](Tern-&-ExtJS-support)
   - **Google**
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)
+    - [Google Charts](Tern-&-Google-Charts-support)    
     - [Google Maps](Tern-&-Google-Maps-support)
   - [jQuery](Tern-&-jQuery-support)
     - [jQuery UI](Tern-&-jQueryUI-support)
