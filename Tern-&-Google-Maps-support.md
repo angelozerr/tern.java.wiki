@@ -6,7 +6,7 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 After that you can benefit with Google Maps completion : 
 
-![ExtJs Completion](images/EclipseIDE_GMapsCompletion.png)
+![Google Maps Completion](images/EclipseIDE_GMapsCompletion.png)
 
 Completion works for Google Maps method : 
 
