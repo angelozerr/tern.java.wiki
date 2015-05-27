@@ -60,6 +60,14 @@ Add a support for [Bootstrap](http://getbootstrap.com/) :
 
 For more information, please read [Bootstrap](Tern-&-Bootstrap-support).
 
+# Google Charts
+
+Add a support for [Google Charts](https://developers.google.com/chart/interactive/docs/reference) :
+
+![three.js Completion](images/EclipseIDE_GChartsCompletion.png)
+
+For more information, please read [Google Charts](Tern-&-GCharts-support).
+
 # three.js
 
 Add a support for [three.js](http://threejs.org/) :
