@@ -22,8 +22,9 @@
   - [Dojo Toolkit](Tern-&-DojoToolkit-support)
   - [ECMAScript](Tern-&-ECMAScript-support)
   - [ExtJS](Tern-&-ExtJS-support)
-  - [Google Apps Script](Tern-&-Google-Apps-Script-support)
-  - [Google Maps](Tern-&-Google-Maps-support)
+  - **Google**
+    - [Google Apps Script](Tern-&-Google-Apps-Script-support)
+    - [Google Maps](Tern-&-Google-Maps-support)
   - [jQuery](Tern-&-jQuery-support)
     - [jQuery UI](Tern-&-jQueryUI-support)
     - [jQuery Mobile](Tern-&-jQueryMobile-support)
