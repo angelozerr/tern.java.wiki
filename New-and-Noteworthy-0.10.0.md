@@ -6,7 +6,6 @@ Completion & hover icon is generated at runtime by merging the origin module (YU
 
 ![YUI submodules completion](images/0.10.0/EclipseIDE_ModuleAndJSTypeIcon.png)
 
-
 # YUI & AlloyUI improvement
 
 ## YUI & AlloyUI modules
@@ -27,6 +26,12 @@ BaseCore, AttributeCore methods/properties in Base to provide for instance [addA
 AlloyUI [A.Node](http://alloyui.com/api/classes/A.Node.html) augments the [YUI3 Node](http://alloyui.com/api/classes/Node.html) with more util methods. The tern plugin is able to mix YUI3 node with AlloyUI A.Node to provide for instance [ancestorsByClassName](http://alloyui.com/api/classes/A.Node.html#method_ancestorsByClassName):
 
 ![AlloyUI augments node](images/EclipseIDE_AlloyUIAugmentsNode.png)
+
+# Dojo 1.10
+
+Dojo 1.100support is now available. Completion on AMD module is available : 
+
+![Dojo AMD module](images/EclipseIDE_DojoToolkitCompletionOnAMDModule.png)
 
 # jQuery UI
 
