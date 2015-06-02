@@ -81,6 +81,14 @@ Add a support for [three.js](http://threejs.org/) :
 
 For more information, please read [three.js](Tern-&-Threejs-support).
 
+# Chrome Extension API
+
+Add a support for [Chrome Extension API](https://developer.chrome.com/extensions/api_index) :
+
+![Chrome Extension API Completion](images/EclipseIDE_ChromeExtensionCompletion.png)
+
+For more information, please read [Chrome Extension API](Tern-&-Chrome-Extension-support).
+
 # Appcelerator Titanium 
 
 Add a basic support for [Appcelerator Titanium](http://docs.appcelerator.com/titanium/3.0/) :

@@ -23,6 +23,7 @@
   - [ExtJS](Tern-&-ExtJS-support)
   - **Google**
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)
+    - [Google Chrome Extension](Tern-&-Chrome-Extension-support)    
     - [Closure Library](Tern-&-Closure-support)
     - [Google Charts](Tern-&-Google-Charts-support)    
     - [Google Maps](Tern-&-Google-Maps-support)
