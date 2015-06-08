@@ -6,6 +6,29 @@ Completion & hover icon is generated at runtime by merging the origin module (YU
 
 ![YUI submodules completion](images/0.10.0/EclipseIDE_ModuleAndJSTypeIcon.png)
 
+# Multi types support
+
+ternjs is now available to support multiple types. For instance `String#replace` have a `pattern` parameter which can have 2 types :  
+
+ * `string`  
+ * or  `RegExp`
+
+## Hover
+
+The hover displays the multiple types : 
+
+![Tern completion](images/TernHoverMultiTypes.png)
+
+## Guess parameter types
+
+tern-guess-types was improved to support multiple type. If you open tern completion for `string` and select `replace` : 
+
+![Tern completion](images/TernCompletionMultiTypes.png)
+
+When you apply completion, tern guess types gives the capability to retrieve variables, functions for each function parameters. Here a screenshot which shows a list of variable with string type for the `pattern` type argument : 
+
+![Tern completion](images/TernGuessTypesMultiTypes.png)
+
 # YUI & AlloyUI improvement
 
 ## YUI & AlloyUI modules
