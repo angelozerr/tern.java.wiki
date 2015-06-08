@@ -17,17 +17,17 @@ ternjs is now available to support multiple types. For instance `String#replace`
 
 The hover displays the multiple types : 
 
-![Tern completion](images/TernHoverMultiTypes.png)
+![Tern hover multi types](images/0.10.0/EclipseIDE_TernHoverMultiTypes.png)
 
 ## Guess parameter types
 
 tern-guess-types was improved to support multiple type. If you open tern completion for `string` and select `replace` : 
 
-![Tern completion](images/TernCompletionMultiTypes.png)
+![Tern completion multi types](images/0.10.0/EclipseIDE_TernCompletionMultiTypes.png)
 
 When you apply completion, tern guess types gives the capability to retrieve variables, functions for each function parameters. Here a screenshot which shows a list of variable with string type for the `pattern` type argument : 
 
-![Tern completion](images/TernGuessTypesMultiTypes.png)
+![Tern guess types multi types](images/0.10.0/EclipseIDE_TernGuessTypesMultiTypes.png)
 
 # YUI & AlloyUI improvement
 
