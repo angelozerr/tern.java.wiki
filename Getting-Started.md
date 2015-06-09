@@ -89,7 +89,7 @@ Here a list of available tern modules :
   - [jQuery](Tern-&-jQuery-support)
     - [jQuery UI](Tern-&-jQueryUI-support)
     - [jQuery Mobile](Tern-&-jQueryMobile-support)
-  - [JSDoc support](Tern-&-JSDoc-support)    
+  - [JSDoc Support](Tern-&-JSDoc-support)    
   - [Liferay](Tern-&-Liferay-support)
   - [Meteor](Tern-&-Meteor-support)
   - [Node.js](Tern-&-Node.js-support)    

@@ -1,17 +1,36 @@
 [tern.js](http://ternjs.net/) provides the [doc_comment](https://github.com/marijnh/tern/blob/master/plugin/doc_comment.js) tern plugin which gives a support for [JSDoc](http://usejsdoc.org/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **JSDoc support** tern plugin : 
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **JSDoc Support** tern plugin : 
 
-![Check JSDoc PLugin](images/EclipseIDE_JSDocCheckPlugin.png)
+![Check JSDoc Plugin](images/EclipseIDE_JSDocCheckPlugin.png)
 
-![Check JSDoc PLugin](images/EclipseIDE_JSDocStringDocType.png)
+After that, tern can use the [JSDoc tags](http://usejsdoc.org/#block-tags). Here a sample which assign the `test` variable as `String` type by using [@type](http://usejsdoc.org/tags-type.html) : 
 
-![Check JSDoc PLugin](images/EclipseIDE_JSDocStringDocTypeAndNumberType.png)
+![JSDoc String type](images/EclipseIDE_JSDocStringDocType.png)
 
 # Options 
 
-## Strong option
+The JSDoc support can be configured with several options.
 
-![Check JSDoc PLugin](images/EclipseIDE_JSDocStrongOption.png)
+## strong option
 
-## Fulldocs option
+The `strong` option `can be set to true to assign a higher-than-default weight to the types it finds in comments, and thus overrides inferred types`.
+
+Takes a sample. If you assign the `test` variable with a number value, `test` has 2 types : 
+
+ * `String` coming from the JSDoc.
+ * `Number` coming from the written code assignment.
+
+![Several types without strong](images/EclipseIDE_JSDocStringDocTypeAndNumberType.png)
+ 
+If you wish to ignore the type coming from the written code assignment and just use the type coming from the JSDoc, you must check the `strong` option : 
+
+![Check Strong option](images/EclipseIDE_JSDocStrongOption.png)
+
+After that, your `test` variable will have just types coming from JSDoc (the `toExponential` method doesn't appear in the completion popup): 
+
+![Several types with strong](images/EclipseIDE_JSDocStringDocTypeAndNumberTypeWithStrong.png)
+ 
+## fullDocs option
+
+The `fullDocs` option `can be set to true to return the full comment text instead of the first sentence.`

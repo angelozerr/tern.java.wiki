@@ -29,6 +29,13 @@ When you apply completion, tern guess types gives the capability to retrieve var
 
 ![Tern guess types multi types](images/0.10.0/EclipseIDE_TernGuessTypesMultiTypes.png)
 
+# JSDoc Support options
+
+[JSDoc Support](Tern-&-JSDoc-support#strong-option) can be configured with 2 options :
+
+ * [strong](Tern-&-JSDoc-support#strong-option) : `can be set to true to assign a higher-than-default weight to the types it finds in comments, and thus overrides inferred types`.
+ * [fulldocs](Tern-&-JSDoc-support#fulldocs-option) : `can be set to true to return the full comment text instead of the first sentence.`
+
 # YUI & AlloyUI improvement
 
 ## YUI & AlloyUI modules
