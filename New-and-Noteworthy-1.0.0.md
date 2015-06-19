@@ -2,4 +2,8 @@ Here's a list of the most noteworthy things in the tern.java 1.0.0 release which
 
 # Tern Hyperlink inside HTML
 
+Tern hyperlink is now available inside HTML editor : 
+
+![HTML tern hyperlink](images/EclipseIDE_HTMLTernHyperlink.png)
+
 # Browser Extension
