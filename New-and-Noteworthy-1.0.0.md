@@ -16,7 +16,7 @@ Tern hyperlink is now available inside HTML editor :
 
 ## Multiple type support
 
-TODO
+![Validation with multiple type](images/EclipseIDE_JSDocValidationCannotConvert.png)
 
 ## JSDoc
 
