@@ -41,6 +41,6 @@ To validate your JavaScript files with JSDoc annotations, you must :
  
  After that you tern-lint will use JSDoc annotations to validate your JavaScript files : 
 
-![Validation with JSDoc](images/EclipseIDE_EclipseIDE_JSDocValidationTypeMismatch.png) 
+![Validation with JSDoc](images/EclipseIDE_JSDocValidationTypeMismatch.png) 
 
  
