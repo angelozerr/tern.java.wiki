@@ -12,6 +12,8 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 # Validation for HTML element id
 
+If you activate [tern-lint](https://github.com/angelozerr/tern.java/wiki/Tern-Linter-Lint) you will benefit with HTML elements id validation : 
+
 ![Browser Extension Validation](images/EclipseIDE_BrowserExtensionValidation.png)
 
 # Hyperlink for HTML element id
