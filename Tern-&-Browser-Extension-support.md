@@ -5,3 +5,17 @@
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Browser Extension** tern plugin ([ECMAScript](Tern-&-ECMAScript-support), [Browser](Tern-&-Browser-support) tern plugins must be selected too) : 
 
 ![Check Browser Extension Plugin](images/EclipseIDE_BrowserExtensionCheckPlugin.png)
+
+# Completion for HTML element ids
+
+![Browser Extension Completion](images/EclipseIDE_BrowserExtensionCompletion.png)
+
+# Validation for HTML element id
+
+![Browser Extension Validation](images/EclipseIDE_BrowserExtensionValidation.png)
+
+# Hyperlink for HTML element id
+
+You can go at definition to HTML element id.
+
+![Browser Extension Hyperlink](images/EclipseIDE_BrowserExtensionHyperlink.png)
