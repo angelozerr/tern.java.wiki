@@ -163,7 +163,7 @@ If you have checked your configuration and completion doesn't work for HTML and 
 
 ## Error log view
 
-![TernErrorLog](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernErrorLog.png)
+![TernErrorLog](images/TernErrorLog.png)
 
 ## Tern console
 
@@ -171,15 +171,15 @@ You can trace the start of node.js server and the request/response of the tern s
 
 To do that, you must active the tern console for your project:
 
-![TernConsoleProjectProperties](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleProjectProperties.png)
+![TernConsoleProjectProperties](images/TernConsoleProjectProperties.png)
 
 If you retry to execute completion for instance to use tern server, you will see the node.js command and the error in the console:
 
-![TernConsoleError](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleError.png)
+![TernConsoleError](images/TernConsoleError.png)
 
 When you will have not problem, you can see the JSON request/response of the tern server when it is use it:
 
-![TernConsoleOK](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOK.png)
+![TernConsoleOK](images/TernConsoleOK.png)
 
 See [Tern Console](Tern-Console) for more information.
 

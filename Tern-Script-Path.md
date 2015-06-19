@@ -7,7 +7,7 @@ There exist 3 kinds of script path :
  * b) **Folder** :  you can set the folder which contains your JS files to load. 
  * c) **Project** : you can set a project (which have the tern nature) if you wish to load JS files coming from an external project.
 
-If you use [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse), you can see explanation about Tern script path too [here](See https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View#define-script-path).
+If you use [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse), you can see explanation about Tern script path too [here](See Angular-Explorer-View#define-script-path).
 
 To explain how to configure tern script paths, we use a simple project which contains 2 JS files : 
  
