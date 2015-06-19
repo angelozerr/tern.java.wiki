@@ -20,6 +20,6 @@ TODO
 
 ## JSDoc
 
-The [Lint]() validator is able to validate your JavaScript files by using their JSDoc annotations : 
+The [Lint](Tern-Linter-Lint) validator is able to validate your JavaScript files by using their JSDoc annotations : 
 
 ![Validation with JSDoc](images/EclipseIDE_JSDocValidationTypeMismatch.png) 
