@@ -7,3 +7,7 @@ Tern hyperlink is now available inside HTML editor :
 ![HTML tern hyperlink](images/EclipseIDE_HTMLTernHyperlink.png)
 
 # Browser Extension
+
+[Browser Extension](Tern-&-Browser-Extension-support) provides advanced features like compeltion, hyperlink, validation for HTML elements ids : 
+
+![Browser Extension Completion](images/EclipseIDE_BrowserExtensionCompletion.png)
