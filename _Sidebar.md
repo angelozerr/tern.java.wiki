@@ -15,6 +15,7 @@
   - [AngularJS](https://github.com/angelozerr/angularjs-eclipse)
   - [AlloyUI](Tern-&-AlloyUI-support)
   - [Browser](Tern-&-Browser-support)
+    - [Extension](Tern-&-Browser-Extension-support)
   - [Bootstrap](Tern-&-Bootstrap-support)    
   - [CKEditor](Tern-&-CKEditor-support)
   - [CordovaJS](Tern-&-CordovaJS-support)
