@@ -50,6 +50,7 @@
     - [Completion String](Tern-&-Completion-String-support)
   - **[Linter (Validator)](Tern-Linter)**
     - [Lint](Tern-Linter-Lint)
+      - [JSDoc](Tern-Linter-Lint-JSDoc)
     - [ESLint](Tern-Linter-ESLint)
     - [JSHint](Tern-Linter-JSHint)
     - [JSCS](Tern-Linter-JSCS)

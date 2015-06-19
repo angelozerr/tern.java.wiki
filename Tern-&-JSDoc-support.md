@@ -30,7 +30,17 @@ If you wish to ignore the type coming from the written code assignment and just 
 After that, your `test` variable will have just types coming from JSDoc (the `toExponential` method doesn't appear in the completion popup): 
 
 ![Several types with strong](images/EclipseIDE_JSDocStringDocTypeAndNumberTypeWithStrong.png)
- 
-## fullDocs option
 
-The `fullDocs` option `can be set to true to return the full comment text instead of the first sentence.`
+# Validation
+
+To validate your JavaScript files with JSDoc annotations, you must : 
+
+ * Check [Lint](Tern-Linter-Lint).
+ * Check [JSDoc support](Tern-&-JSDoc-support).
+ * Check [strong](#strong-option) option.
+ 
+ After that you tern-lint will use JSDoc annotations to validate your JavaScript files : 
+
+![Validation with JSDoc](images/EclipseIDE_EclipseIDE_JSDocValidationTypeMismatch.png) 
+
+ 

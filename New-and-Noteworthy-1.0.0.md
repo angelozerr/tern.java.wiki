@@ -11,3 +11,15 @@ Tern hyperlink is now available inside HTML editor :
 [Browser Extension](Tern-&-Browser-Extension-support) provides advanced features like completion, hyperlink, validation for HTML elements ids : 
 
 ![Browser Extension Completion](images/EclipseIDE_BrowserExtensionCompletion.png)
+
+# validation 
+
+## Multiple type support
+
+TODO
+
+## JSDoc
+
+The [Lint]() validator is able to validate your JavaScript files by using their JSDoc annotations : 
+
+![Validation with JSDoc](images/EclipseIDE_EclipseIDE_JSDocValidationTypeMismatch.png) 

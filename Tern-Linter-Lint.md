@@ -61,3 +61,7 @@ you will see the *Unknown property 'useXXX'* warning :
 ![Lint warnings with YUI](images/EclipseIDE_LintJSEditorWarningsWithYUI.png)
 
 You can notice, that completion is not available for the Y instance.
+
+# Validate with JSDoc
+
+Please read [here](Tern-&-JSDoc-support#Validation)
