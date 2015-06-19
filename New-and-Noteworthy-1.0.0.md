@@ -12,7 +12,7 @@ Tern hyperlink is now available inside HTML editor :
 
 ![Browser Extension Completion](images/EclipseIDE_BrowserExtensionCompletion.png)
 
-# validation 
+# Validation 
 
 ## Multiple type support
 
