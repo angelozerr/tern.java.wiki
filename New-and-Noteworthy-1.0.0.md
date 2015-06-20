@@ -16,6 +16,8 @@ Tern hyperlink is now available inside HTML editor :
 
 ## Multiple type support
 
+The [Lint](Tern-Linter-Lint) validator is able to validate multiple types: 
+
 ![Validation with multiple type](images/EclipseIDE_JSDocValidationCannotConvert.png)
 
 ## JSDoc
@@ -23,3 +25,7 @@ Tern hyperlink is now available inside HTML editor :
 The [Lint](Tern-Linter-Lint) validator is able to validate your JavaScript files by using their JSDoc annotations : 
 
 ![Validation with JSDoc](images/EclipseIDE_JSDocValidationTypeMismatch.png) 
+
+or like this : 
+
+![Validation with JSDoc](images/EclipseIDE_JSDocValidationInvalidArgument.png) 
