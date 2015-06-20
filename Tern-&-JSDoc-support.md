@@ -37,6 +37,7 @@ To validate your JavaScript files with JSDoc annotations, you must :
 
 * Check [Lint](Tern-Linter-Lint).
 * Check [JSDoc support](Tern-&-JSDoc-support).
+* Check [JSDoc support](Tern-&-JSDoc-support).
 * Check [strong](#strong-option) option.
  
  After that, [Lint](Tern-Linter-Lint) will use JSDoc annotations to validate your JavaScript files : 
