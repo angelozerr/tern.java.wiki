@@ -43,4 +43,6 @@ To validate your JavaScript files with JSDoc annotations, you must :
 
 ![Validation with JSDoc](images/EclipseIDE_JSDocValidationTypeMismatch.png) 
 
- 
+or like this : 
+
+![Validation with JSDoc](images/EclipseIDE_JSDocValidationInvalidArgument.png) 
