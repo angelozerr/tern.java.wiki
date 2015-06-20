@@ -100,6 +100,7 @@ Here a list of available tern modules :
   - [Qooxdoo](Tern-&-Qooxdoo-support)
   - [snabbt.js](Tern-&-Snabbt-support)
   - [RequireJS](Tern-&-RequireJS-support)
+    - [Delite](Tern-&-Delite-support)
   - [Tabris.js](Tern-&-Tabris-support)
   - [three.js](Tern-&-Threejs-support)  
   - [Titanium](Tern-&-Titanium-support)

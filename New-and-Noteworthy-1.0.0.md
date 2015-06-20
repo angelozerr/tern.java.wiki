@@ -32,4 +32,12 @@ The [Lint](Tern-Linter-Lint) validator is able to validate your JavaScript files
 
  * here a sample with function parameter type error:
 
-![Validation with JSDoc](images/EclipseIDE_JSDocValidationInvalidArgument.png) 
+![Validation with JSDoc](images/EclipseIDE_JSDocValidationInvalidArgument.png)
+
+# Delite
+
+Add a support for [Delite](http://ibm-js.github.io/delite/) :
+
+![jQuery Mobile Completion](images/EclipseIDE_DeliteCompletion.png)
+
+For more information, please read [Delite](Tern-&-Delite-support). 
