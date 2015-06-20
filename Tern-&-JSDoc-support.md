@@ -39,10 +39,16 @@ To validate your JavaScript files with JSDoc annotations, you must :
 * Check [JSDoc support](Tern-&-JSDoc-support).
 * Check [strong](#strong-option) option.
  
- After that, [Lint](Tern-Linter-Lint) will use JSDoc annotations to validate your JavaScript files : 
+ After that, the [Lint](Tern-Linter-Lint) validator is able to validate your JavaScript files by using JSDoc annotations : 
+
+## Assignment validation
+
+Here a sample with assignment type error :   
 
 ![Validation with JSDoc](images/EclipseIDE_JSDocValidationTypeMismatch.png) 
 
-or like this : 
+## Function call validation
 
-![Validation with JSDoc](images/EclipseIDE_JSDocValidationInvalidArgument.png) 
+Here a sample with function parameter type error:
+
+![Validation with JSDoc](images/EclipseIDE_JSDocValidationInvalidArgument.png)
