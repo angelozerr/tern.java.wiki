@@ -39,7 +39,7 @@ To validate your JavaScript files with JSDoc annotations, you must :
  * Check [JSDoc support](Tern-&-JSDoc-support).
  * Check [strong](#strong-option) option.
  
- After that you tern-lint will use JSDoc annotations to validate your JavaScript files : 
+ After that, [Lint](Tern-Linter-Lint) will use JSDoc annotations to validate your JavaScript files : 
 
 ![Validation with JSDoc](images/EclipseIDE_JSDocValidationTypeMismatch.png) 
 
