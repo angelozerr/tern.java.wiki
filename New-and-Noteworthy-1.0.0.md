@@ -1,5 +1,19 @@
 Here's a list of the most noteworthy things in the tern.java 1.0.0 release which will be available for download at ?. You can see [issues for 1.0.0](https://github.com/angelozerr/tern.java/milestones/1.0.0) 
 
+# Include/Exclude Tern script paths
+
+When the completion, hyperlink, hover, validation is executed the first time tern.java load some JavaScript files according your configuration of tern script paths. 
+
+You can have performance problem, for instance if you use bower, npm which load a lot of JavaSCript files inside /bower_component , /node_modules folder. Eclipse Mars excludes now by default those folders; tern.java is now able to use it.
+
+To improve performance, now you can include/exclude JavaScripts files to load by using JSDT JavaScript / Include Path : 
+
+![Include/Exclude path](images/EclipseIDE_TernSciptPathIncludeExcludeWithJSDT.png) 
+
+If you go at Tern /Scripts Path, you can check the JavaSCript files that tern.java will use: 
+
+![Include/Exclude path check](images/EclipseIDE_TernSciptPathIncludeExcludeCheck.png)
+
 # Tern Hyperlink inside HTML
 
 Tern hyperlink is now available inside HTML editor : 
