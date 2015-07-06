@@ -4,13 +4,13 @@ Here's a list of the most noteworthy things in the tern.java 1.0.0 release which
 
 When the completion, hyperlink, hover, validation is executed the first time tern.java load some JavaScript files according your configuration of tern script paths. 
 
-You can have performance problem, for instance if you use bower, npm which `download a lot of JavaScript files` inside `/bower_component` , `/node_module`s folder. Eclipse Mars excludes now by default those folders; tern.java is now able to use it.
+You can have performance problem, for instance if you use bower, npm which `download a lot of JavaScript files` inside `/bower_component` , `/node_modules` folder. Eclipse Mars excludes now by default those folders; tern.java is now able to use it.
 
 To improve performance, now you can `include/exclude JavaScripts files` to load by using `JSDT JavaScript / Include Path` : 
 
 ![Include/Exclude path](images/EclipseIDE_TernSciptPathIncludeExcludeWithJSDT.png) 
 
-If you go at Tern /Scripts Path, you can check the JavaScript files that tern.java will use: 
+If you go at `Tern /Scripts Path`, you can check that JavaScript files from your `/bower_component` , `/node_modules` folders will be ignored by tern.java: 
 
 ![Include/Exclude path check](images/EclipseIDE_TernSciptPathIncludeExcludeCheck.png)
 
