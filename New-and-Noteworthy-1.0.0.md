@@ -22,9 +22,23 @@ Tern hyperlink is now available inside HTML editor :
 
 # Browser Extension
 
-[Browser Extension](Tern-&-Browser-Extension-support) provides advanced features like completion, hyperlink, validation for HTML elements ids : 
+[Browser Extension](Tern-&-Browser-Extension-support) provides advanced features like completion, hyperlink, validation 
 
-![Browser Extension Completion](images/EclipseIDE_BrowserExtensionCompletion.png)
+ * for HTML elements ids : 
+
+![Browser Extension Completion](images/EclipseIDE_BrowserExtensionElementIdCompletion.png)
+
+* for CSS Selectors : 
+
+![Browser Extension Completion](images/EclipseIDE_BrowserExtensionCSSSelectorsCompletion.png)
+
+## jQuery Extension
+
+![jQuery Extension Completion](images/EclipseIDE_jQueryExtensionCSSSelectorsCompletion.png)
+
+## YUI
+
+![YUI Completion](images/EclipseIDE_YUICSSSelectorsCompletion.png)
 
 # Validation 
 
