@@ -2,7 +2,7 @@
 
 # IDE Packages
 
-Grab ["Enide 2015"](www.nodeclipse.org/enide/studio/2015) that has TernIDE and all Java & JavaScript tools to develop it.
+Grab ["Enide 2015"](http://www.nodeclipse.org/enide/2015/) that has TernIDE and all Java & JavaScript tools to develop it.
 Or get "Eclipse IDE for commiters" or add PDE to your Eclipse.
 
 # Sources
