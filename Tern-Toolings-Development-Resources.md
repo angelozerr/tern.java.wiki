@@ -1,5 +1,10 @@
 ? rename to Tern Development or Tern.java Development ?
 
+# IDE Packages
+
+Grab ["Enide 2015"](www.nodeclipse.org/enide/studio/2015) that has TernIDE and all Java & JavaScript tools to develop it.
+Or get "Eclipse IDE for commiters" or add PDE to your Eclipse.
+
 # Sources
 
 You can `git clone https://github.com/angelozerr/tern.java.git`  
