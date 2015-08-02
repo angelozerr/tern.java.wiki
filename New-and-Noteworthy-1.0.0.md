@@ -14,11 +14,37 @@ If you go at `Tern /Scripts Path`, you can check that JavaScript files from your
 
 ![Include/Exclude path check](images/EclipseIDE_TernSciptPathIncludeExcludeCheck.png)
 
-# Node
+# Node  (required module)
+
+## Completion 
 
 [Node support](Tern-&-NodeJS-support) was improved to support hover for required module : 
 
 ![Node Hover](images/EclipseIDE_NodeJSHoverOnRequire.png)
+
+## Validation
+
+Node extension
+
+# RequireJS (required module)
+
+[RequireJS support](Tern-&-RequireJS-support) was improved to support required module. 
+
+## Completion 
+
+![RequireJS Completion](images/EclipseIDE_RequireJSCompletionOnRequiredModule.png)
+
+## Hyperlink
+
+![RequireJS Hyperlink](images/EclipseIDE_RequireJSHyperlinkOnRequiredModule.png)
+
+## Hover
+
+?
+
+## Validation
+
+RequireJS Extension
 
 # Tern Hyperlink inside HTML
 
