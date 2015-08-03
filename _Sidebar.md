@@ -21,8 +21,8 @@
   - [CordovaJS](Tern-&-CordovaJS-support)  
   - [Dojo Toolkit](Tern-&-DojoToolkit-support)
   - [ECMAScript](Tern-&-ECMAScript-support)
-    - [ECMAScript5](Tern-&-ECMAScript5-support)  
-    - [ECMAScript6](Tern-&-ECMAScript6-support)
+    - [ES5](Tern-&-ECMAScript5-support)  
+    - [ES6](Tern-&-ECMAScript6-support)
   - [ExtJS](Tern-&-ExtJS-support)
   - **Google**
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)
