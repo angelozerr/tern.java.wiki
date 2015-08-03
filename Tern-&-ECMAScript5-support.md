@@ -4,7 +4,7 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 ![Select ECMAScript Module](images/EclipseIDE_ECMAScriptCheckModule.png)
 
-# ECMAScript 5
+# Array
 
 ECMAScript 5 gives the capability to provide completion for Array : 
  
