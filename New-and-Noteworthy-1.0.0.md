@@ -12,11 +12,17 @@ To improve performance, now you can `include/exclude JavaScripts files` to load 
 
 If you go at `Tern /Scripts Path`, you can check that JavaScript files from your `/bower_component` , `/node_modules` folders will be ignored by tern.java: 
 
-![Include/Exclude path check](images/EclipseIDE_TernSciptPathIncludeExcludeCheck.png)
+# ECMAScript 6 (Promise)
+
+ES6 [Promise](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Promise) was improved. You can benefit with `Promise#then` value completion : 
+
+![Promise Then](images/EclipseIDE_ECMAScript6PromiseThenCompletion.png)
+
+See [promise.js tests](https://github.com/marijnh/tern/blob/master/test/cases/promise.js) to know the other Promise features that tern can support.
 
 # Node  (required module)
 
-## Completion 
+## Hover 
 
 [Node support](Tern-&-NodeJS-support) was improved to support hover for required module : 
 
@@ -44,7 +50,19 @@ Node extension
 
 ## Validation
 
-RequireJS Extension
+[RequireJS Extension](Tern-&-RequireJS-Extension-support) provides the capability to validate required module : 
+
+![RequireJS Validation](images/EclipseIDE_RequireJSValidationOnRequiredModule.png)
+
+# Delite
+
+Add a support for [Delite](http://ibm-js.github.io/delite/) :
+
+![Delite Completion](images/EclipseIDE_DeliteCompletion.png)
+
+As Delite uses RequireJS, you can benefit with the whole features of [RequireJS support](Tern-&-RequireJS-support).
+
+For more information, please read [Delite](Tern-&-Delite-support). 
 
 # Tern Hyperlink inside HTML
 
@@ -73,14 +91,6 @@ Tern hyperlink is now available inside HTML editor :
 ## YUI
 
 ![YUI Completion](images/EclipseIDE_YUICSSSelectorsCompletion.png)
-
-# Delite
-
-Add a support for [Delite](http://ibm-js.github.io/delite/) :
-
-![jQuery Mobile Completion](images/EclipseIDE_DeliteCompletion.png)
-
-For more information, please read [Delite](Tern-&-Delite-support). 
 
 # Validation 
 
