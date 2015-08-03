@@ -1,4 +1,4 @@
-[tern](http://ternjs.net/) provides a support for **ES5** with [ecma5.json](https://github.com/marijnh/tern/blob/master/defs/ecma5.json).
+[tern](http://ternjs.net/) provides a support for **ES5** with [ecma5.json](https://github.com/marijnh/tern/blob/master/defs/ecma5.json). It uses [acorn](https://github.com/marijnh/acorn) parser which is able to parse **ES5** JavaScript code.
 
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **ECMAScript** `module` and **5** `version`: 
 
