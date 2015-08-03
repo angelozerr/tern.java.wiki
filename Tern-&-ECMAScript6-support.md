@@ -4,6 +4,10 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 ![Select ECMAScript Module](images/EclipseIDE_ECMAScriptCheckModule.png)
 
+# ES6 module support
+
+Please sponsor [@marijnjh](https://github.com/marijn) in order to [tern supports ES6 module](https://github.com/marijnh/tern/issues/559#issuecomment-126207963)
+
 # Promise
 
 [ECMAScript 6](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/ECMAScript_6_support_in_Mozilla) provides [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) object. If you select `ECMAScript 6` module, Tern provides completion for this object : 
