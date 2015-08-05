@@ -114,3 +114,19 @@ The [Lint](Tern-Linter-Lint) validator is able to validate your JavaScript files
 
 ![Validation with JSDoc](images/EclipseIDE_JSDocValidationInvalidArgument.png)
 
+# Validation Settings Changed
+
+When you add/remove a [linter](Tern-Linter) ([Lint](Tern-Linter-Lint), [JSHint](Tern-Linter-JSHint), etc) : 
+
+ * at hand from your `.tern-project`
+ * or with the UI `Tern -> Modules` property page:
+
+![Add Lint](images/EclipseIDE_ValidationSettingsChangedAddLint.png)
+
+a dialog appears to launch or not the validation.
+
+![Dialog](images/EclipseIDE_ValidationSettingsChangedDialog.png)
+
+The click on **Yes** button execute the validation : 
+
+![Marker](images/EclipseIDE_ValidationSettingsChangedMarkerError.png)
