@@ -130,3 +130,7 @@ a dialog appears to launch or not the validation.
 The click on **Yes** button execute the validation : 
 
 ![Marker](images/EclipseIDE_ValidationSettingsChangedMarkerError.png)
+
+# Tern Explorer
+
+![Tern Explorer](images/EclipseIDE_TernExplorer.png)
