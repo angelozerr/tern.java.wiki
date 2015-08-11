@@ -2,7 +2,7 @@
 
 ![Tern Explorer- Show View](images/EclipseIDE_TernExplorerCompareToOutline.png)
 
-This View provides the same features than JSDT Outline but it tries to improve it. In previous screenshot, you can see Tern Explorer View and JSDT Outline. In teh following sample : 
+This View provides the same features than JSDT Outline but it tries to improve it. In previous screenshot, you can see Tern Explorer View and JSDT Outline. In the following sample : 
 
 ```javascript
 var arr = ["string"];
