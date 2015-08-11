@@ -27,8 +27,6 @@ You can notice :
  
 # Tern Explorer View
 
-![Check Outline Plugin](images/EclipseIDE_OutlineCheckPlugin.png)
-
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Outline** tern plugin (**ECMAScript** tern plugin must be selected too) : 
 
 ![Check Outline Plugin](images/EclipseIDE_OutlineCheckPlugin.png)
