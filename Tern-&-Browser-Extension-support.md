@@ -8,6 +8,10 @@
 
 ![Browser Extension Completion](images/EclipseIDE_BrowserExtensionCSSSelectorsCompletion.png)
 
+ * Event types:
+
+![Browser Extension Completion](images/EclipseIDE_BrowserExtensionEventTypesCompletion.png)
+
 After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Browser Extension** tern plugin ([ECMAScript](Tern-&-ECMAScript-support), [Browser](Tern-&-Browser-support) tern plugins must be selected too) : 
 
 ![Check Browser Extension Plugin](images/EclipseIDE_BrowserExtensionCheckPlugin.png)
@@ -47,3 +51,21 @@ You can go at definition to HTML element id.
 If you activate [tern-lint](Tern-Linter-Lint) you will benefit with validation for CSS selectors syntax, HTML elements id validation : 
 
 ![Browser Extension Validation](images/EclipseIDE_BrowserExtensionCSSSelectorsValidation.png)
+
+# Event types
+
+## Completion for Event types
+
+![Browser Extension Completion](images/EclipseIDE_BrowserExtensionEventTypesCompletion.png)
+
+## Hover for Event types
+
+You can hover the string event type to show some informations:
+
+![Browser Extension Hyperlink](images/EclipseIDE_BrowserExtensionEventTypesHover.png)
+
+## Validation for Event types
+
+If you activate [tern-lint](Tern-Linter-Lint) you will benefit with validation for Event types validation : 
+
+![Browser Extension Validation](images/EclipseIDE_BrowserExtensionEventTypesValidation.png)
