@@ -133,4 +133,6 @@ The click on **Yes** button execute the validation :
 
 # Tern Explorer
 
+[Tern Explorer](Tern-Outline-support) is an Eclipse View which looks like **JSDT Outline** and try to improve it:
+
 ![Tern Explorer](images/EclipseIDE_TernExplorer.png)
