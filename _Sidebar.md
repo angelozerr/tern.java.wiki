@@ -6,6 +6,7 @@
     - [Tern-Eclipse-IDE](Tern-Eclipse-IDE)
     - [Tern Script Path](Tern-Script-Path)
     - [Tern Console](Tern-Console)
+    - [Tern Outline](Tern-Outline-support)
 - **Tern Toolings**
     - [Tern Toolings](Tern-Toolings)
     - [Debugging tern.js](Debugging-tern.js-with-Nodeclipse)
