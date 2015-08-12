@@ -47,10 +47,10 @@ and compare the Tern Explorer View with JSDT Outline:
 
 You can notice : 
 
- * `arr` is an array of string (JSDT Outline doesn't shows that).
- * `n1` is a number or a string (JSDT Outline doesn't shows that).
- * `sum` function body contains `tmp` variable (JSDT Outline doesn't shows that).
- * `sum` function returns a number (JSDT Outline doesn't shows that).
+ * `arr` is an array of string (JSDT Outline doesn't show that).
+ * `n1` is a number or a string (JSDT Outline doesn't show that).
+ * `sum` function body contains `tmp` variable (JSDT Outline doesn't show that).
+ * `sum` function returns a number (JSDT Outline doesn't show that).
 
 ## ES6
 
