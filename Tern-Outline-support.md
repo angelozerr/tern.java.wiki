@@ -2,7 +2,31 @@
 
 ![Tern Explorer- Show View](images/EclipseIDE_TernExplorerCompareToOutline.png)
 
-This View provides the same features than JSDT Outline but it tries to improve it. In previous screenshot, you can see Tern Explorer View and JSDT Outline. In the following sample : 
+This View provides the same features than JSDT Outline but it tries to improve it.
+
+# Tern Explorer View 
+
+## Outline Module
+
+After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Outline** tern plugin (**ECMAScript** tern plugin must be selected too) : 
+
+![Check Outline Plugin](images/EclipseIDE_OutlineCheckPlugin.png)
+
+## Open View
+
+Open the `Tern Explorer View` with `Window/Show View/Other...` and select `JavaScript/Tern Explorer`: 
+
+![Tern Explorer- Show View](images/EclipseIDE_TernExplorerShowView.png)
+
+## Use View
+
+The view displays the outline of the current JavaScript editor and is refreshed as soon as the editor content is changed:
+
+![Tern Explorer](images/EclipseIDE_TernExplorer.png)
+
+# Tern Explorer vs JSDT Outline
+
+Takes the following sample:
 
 ```javascript
 var arr = ["string"];
@@ -17,6 +41,9 @@ function sum(x1, x2) {
 
 var n2 = arr;
 ```
+and compare the Tern Explorer View with JSDT Outline:
+
+![Tern Explorer- Show View](images/EclipseIDE_TernExplorerCompareToOutline.png)
 
 You can notice : 
 
@@ -24,15 +51,14 @@ You can notice :
  * `n1` is a number or a string (JSDT Outline doesn't shows that).
  * `sum` function body contains `tmp` variable (JSDT Outline doesn't shows that).
  * `sum` function returns a number (JSDT Outline doesn't shows that).
- 
-# Tern Explorer View
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Outline** tern plugin (**ECMAScript** tern plugin must be selected too) : 
+## ES6
 
-![Check Outline Plugin](images/EclipseIDE_OutlineCheckPlugin.png)
+As tern is based on acorn, it can parse ES6, so tern explorer will be able to display ES6 class.
 
-Open the Tern Explorer view : 
+## Extension
 
-![Tern Explorer- Show View](images/EclipseIDE_TernExplorerShowView.png)
+The tern explorer will be able to display : 
 
-![Tern Explorer](images/EclipseIDE_TernExplorer.png)
+ * angular modules, controllers like https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View
+ * grunt/gulp tasks like https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started#build-explorer
