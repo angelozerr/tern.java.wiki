@@ -1,4 +1,4 @@
-[tern-outline](https://github.com/angelozerr/tern-outline) provides the [outline](https://github.com/angelozerr/tern-outline/outline.js) Tern plugin which gives a support for Outline. This plugin is used by `Tern Explorer View` to fill it with the current content of JSDT JavaScritpt editor :
+[tern-outline](https://github.com/angelozerr/tern-outline) provides the [outline](https://github.com/angelozerr/tern-outline/outline.js) Tern plugin which gives a support for Outline. This plugin is used by `Tern Explorer View` to fill it with the current content of JSDT JavaScript editor :
 
 ![Tern Explorer- Show View](images/EclipseIDE_TernExplorerCompareToOutline.png)
 
