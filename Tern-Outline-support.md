@@ -62,3 +62,10 @@ The tern explorer will be able to display :
 
  * angular modules, controllers like https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View
  * grunt/gulp tasks like https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started#build-explorer
+
+# Why an another View?
+
+The content of this view should : 
+
+ * appears in the Navigator View. Today it's not possible, because I would like hav efeedback about the outline (performance problem?)
+ * appears in the clasic Outline. Today it's not possible because JSDT doesn't provide the capability to extend the Outline.
