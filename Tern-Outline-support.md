@@ -67,5 +67,5 @@ The tern explorer will be able to display :
 
 The content of this view should : 
 
- * appears in the Navigator View. Today it's not possible, because I would like hav efeedback about the outline (performance problem?)
+ * appears in the Navigator View. Today it's not possible, because I would like have feedback about the outline (performance problem?)
  * appears in the clasic Outline. Today it's not possible because JSDT doesn't provide the capability to extend the Outline.
