@@ -70,6 +70,7 @@
     - [Grunt](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
     - [Gulp](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
 - **New and Noteworthy**
+    - [1.0.1](New-and-Noteworthy-1.0.1)
     - [1.0.0](New-and-Noteworthy-1.0.0)
     - [0.10.0](New-and-Noteworthy-0.10.0)
     - [0.9.0](New-and-Noteworthy-0.9.0)
