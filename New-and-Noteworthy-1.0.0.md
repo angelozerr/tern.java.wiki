@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the tern.java 1.0.0 release which will be available for download at ?. You can see [issues for 1.0.0](https://github.com/angelozerr/tern.java/milestones/1.0.0) 
+Here's a list of the most noteworthy things in the tern.java 1.0.0 release which is available for download since 30/08/2015. You can see [issues for 1.0.0](https://github.com/angelozerr/tern.java/milestones/1.0.0) 
 
 # Include/Exclude Tern script paths
 
