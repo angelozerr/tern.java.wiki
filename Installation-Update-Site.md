@@ -4,18 +4,18 @@ Tern IDE provides 2 Update Site for install it :
 
  * use http://oss.opensagres.fr/tern.repository/1.0.0/ if you wish to install the last release of tern IDE. (Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
 [sources](https://github.com/Nodeclipse/www.nodeclipse.org/tree/gh-pages/updates/anide) )
- * http://oss.opensagres.fr/tern.repository/1.0.1-SNAPSHOT/ if you wish to install the current version of Tern IDE which is not released. (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
+ * http://oss.opensagres.fr/tern.repository/1.1.0-SNAPSHOT/ if you wish to install the current version of Tern IDE which is not released. (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
 
 IMPORTANT : if you had installed the http://oss.opensagres.fr/tern.repository/1.0.0-SNAPSHOT/ built in 2014, please uninstall it before installing Tern IDE,  
 otherwise Eclipse will not update Tern IDE.
 
 NOTE : if you wish to use AngularJS Eclipse, please read [here](Installation-Update-Site)
 
-## 1.0.1-SNAPSHOT (snapshot)
+## 1.1.0-SNAPSHOT (snapshot)
 
-Update site for 1.0.1-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/1.0.1-SNAPSHOT/
+Update site for 1.1.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/1.1.0-SNAPSHOT/
 
-See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-1.0.1) for more information.
+See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-1.1.0) for more information.
 
 ## 1.0.0 at 30/08/2015  (released)
 
