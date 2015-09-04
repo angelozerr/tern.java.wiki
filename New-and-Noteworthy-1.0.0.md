@@ -22,33 +22,33 @@ See [promise.js tests](https://github.com/marijnh/tern/blob/master/test/cases/pr
 
 # Node  (required module)
 
-## Hover 
+#### Hover 
 
 [Node support](Tern-&-NodeJS-support) was improved to support hover for required module : 
 
 ![Node Hover](images/EclipseIDE_NodeJSHoverOnRequire.png)
 
-## Validation
+#### Validation
 
 Node extension
 
-# RequireJS (required module)
+## RequireJS (required module)
 
 [RequireJS support](Tern-&-RequireJS-support) was improved to support required module. 
 
-## Completion 
+#### Completion 
 
 ![RequireJS Completion](images/EclipseIDE_RequireJSCompletionOnRequiredModule.png)
 
-## Hyperlink
+#### Hyperlink
 
 ![RequireJS Hyperlink](images/EclipseIDE_RequireJSHyperlinkOnRequiredModule.png)
 
-## Hover
+#### Hover
 
 ?
 
-## Validation
+#### Validation
 
 [RequireJS Extension](Tern-&-RequireJS-Extension-support) provides the capability to validate required module : 
 
