@@ -24,6 +24,9 @@
   - [ECMAScript](Tern-&-ECMAScript-support)
     - [ES5](Tern-&-ECMAScript5-support)  
     - [ES6](Tern-&-ECMAScript6-support)
+        - [Modules support](Tern-&-ECMAScript-Modules-support)
+        - [Class support](Tern-&-ECMAScript-Class-support)
+        - [Promise](Tern-&-ECMAScript-Promise-support)    
   - [ExtJS](Tern-&-ExtJS-support)
   - **Google**
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)

@@ -4,8 +4,8 @@
 
 It is recommanded to use the Eclipse JEE distribution because Tern Eclipse IDE works with WebTools and JSDT (extends completion of JSDT), see the [Technical-information](technical information) and [issue #29](https://github.com/angelozerr/angularjs-eclipse/issues/29).
 
-* Install Tern Eclipse IDE via the [update site](https://github.com/angelozerr/tern.java/wiki/Installation-Update-Site).
-* [Configure Node.js](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js). 
+* Install Tern Eclipse IDE via the [update site](https://github.com/angelozerr/tern.java/wiki/Installation-Update-Site) or with Marketplace [![Eclipse install](https://marketplace.eclipse.org/sites/all/modules/custom/marketplace/images/installbutton.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1784264).
+* By default, tern.java uses **embed node.js**, so you can use tern.java out of box, but you can [configure Node.js](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js). 
 
 ## Tern IDE - Configuration
 
@@ -13,16 +13,24 @@ It is recommanded to use the Eclipse JEE distribution because Tern Eclipse IDE w
 
 ![Convert To Tern Project](images/EclipseIDE_ConvertToTernProject.png)
 
-### Configure Tern Plugin
+### Configure ECMAScript
 
-![Tern Plugin](images/EclipseIDE_TernPluginProperty.png)
+With Tern property, you can configure:
 
-### Configure Tern JSON Type Definitions
+ * **ECMAScript version** and if you wish to use [ECMASCript modules](Tern-&-ECMAScript-Modules-support):
 
-![Tern Defs](images/EclipseIDE_TernDefsProperty.png)
+![Tern Modules](images/EclipseIDE_ConfigureECMAScript.png)
 
-## Completion with JSDT
+ * use of [JSDoc support](Tern-&-JSDoc-support).
+ 
+### Configure Tern Modules
 
-If you open a JavaScript file with the JSDT Editor, you can benefit from Tern's auto-completion features:
+Select your tern modules according the JavaScript framework you wish to use ([jQuery](Tern-&-jQuery-support), [Node.js](Tern-&-Node.js-support), etc):
 
-![Tern Completion](images/EclipseIDE_TernAngularCompletion.png)
+![Tern Modules](images/EclipseIDE_ConfigureTernModules.png)
+
+### Tern features
+
+Once those configuration are done, you can benefit from Tern's auto-completion, hover, hyperlink and validation.
+
+![Tern Completion](images/EclipseIDE_TernjQueryCompletion.png)

@@ -1,0 +1,1 @@
+Support for ES modules => scope for each JS file.

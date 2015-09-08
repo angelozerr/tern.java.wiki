@@ -6,3 +6,8 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 ## Pretty Print
 
+# Tern Property pages
+
+If project has JavaScript nature (JSDT) : JavaScript/Tern
+If project has NOT JavaScript nature (JSDT) : Tern
+
