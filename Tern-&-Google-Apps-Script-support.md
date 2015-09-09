@@ -2,7 +2,7 @@
 
 This support provides completion, hyperlink, text hover and validation for Google Apps Script framework. 
 
-After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **gas** tern plugin : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern / Modules** item and select the **gas** tern plugin : 
 
 ![Select GAS Plugin](images/EclipseIDE_GASCheckPlugin.png)
 
