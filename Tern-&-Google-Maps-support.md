@@ -1,6 +1,6 @@
 [tern.googleapi](https://github.com/angelozerr/tern.googleapi) provides the [gmaps](https://github.com/angelozerr/tern.googleapi/tree/master/plugin) tern plugin which gives you a support for [Google Maps JavaScript API](https://developers.google.com/maps/documentation/JavaScript/).
 
-After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **Google Maps** tern plugin and the version : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern / Modules** item and select the **Google Maps** tern plugin and the version : 
 
 ![Select ExtJS Plugin](images/EclipseIDE_GMapsCheckPlugin.png)
 
