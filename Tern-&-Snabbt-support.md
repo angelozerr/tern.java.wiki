@@ -1,6 +1,6 @@
 [tern-snabbt](https://github.com/daniel-lundin/tern-snabbt) provides the [snabbt.js](https://github.com/daniel-lundin/tern-snabbt/tree/master/snabbt.js) tern plugin which gives you a support for [snabbt.js](http://daniel-lundin.github.io/snabbt.js/).
 
-After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **snabbt** tern plugin : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern / Modules** item and select the **snabbt** tern plugin : 
 
 ![Select Snabbt Plugin](images/EclipseIDE_SnabbtCheckPlugin.png)
 
