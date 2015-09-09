@@ -33,7 +33,7 @@ In Liferay context, ACE Editor is used. I think it's not very difficult to devel
 
 # AlloyUI & Eclipse IDE 
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the AlloyUI plugin (check aui.js) :
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), you can check the AlloyUI plugin (check aui.js) :
 
 ![Check AlloyUI Plugin](images/EclipseIDE_AlloyUICheckPlugin.png)
 
