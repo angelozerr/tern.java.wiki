@@ -1,6 +1,6 @@
 [tern.dojotoolkit](https://github.com/angelozerr/tern.dojotoolkit) provides the [dojotoolkit_*.js](https://github.com/angelozerr/tern.dojotoolkit/tree/master/plugin) Tern plugin which gives a support for [Dojo Toolkit](http://dojotoolkit.org/).
 
-After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **dojotoolkit_*** tern plugin and the version : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern / Modules** item and select the **Dojo Toolkit** tern plugin and the version : 
 
 ![Check Dojo Toolkit Plugin](images/EclipseIDE_DojoToolkitCheckPlugin.png)
 
