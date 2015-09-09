@@ -2,7 +2,7 @@
 
 [tern-jshint](https://github.com/angelozerr/tern-jshint) provides the [jshint.js](https://github.com/angelozerr/tern-jshint/blob/master/jshint.js) Tern plugin which is enable to validate your JavaScript files with JSHint.
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), you can check the `JSHint` plugin. 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), you can check the `JSHint` plugin. 
 
 ![Check JSHint Plugin](images/EclipseIDE_JSHintCheckPlugin.png)
 
