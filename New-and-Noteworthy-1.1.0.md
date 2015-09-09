@@ -18,6 +18,13 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 # Tern Property pages
 
-If project has JavaScript nature (JSDT) : JavaScript/Tern
-If project has NOT JavaScript nature (JSDT) : Tern
+**Tern project properties** is available:
+
+ * in `JavaScript / Tern` if your project has JavaScript Nature (JSDT):
+ 
+![Property with JSDT](images/EclipseIDE_TernProjectPropertiesWithJSDT.png)
+ 
+ * `Tern` if your project has NOT JavaScript Nature (JSDT):
+ 
+![Property without JSDT](images/EclipseIDE_TernProjectPropertiesWithoutJSDT.png)
 
