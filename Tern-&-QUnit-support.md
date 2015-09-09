@@ -1,6 +1,6 @@
 [tern-qunit](https://github.com/angelozerr/tern-qunit) provides a tern plugin for [QUnit](http://qunitjs.com/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **QUnit** tern plugin ([ECMAScript](Tern-&-ECMAScript-support) tern plugin must be selected too) : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern / Modules** item and select the **QUnit** tern plugin ([ECMAScript](Tern-&-ECMAScript-support) tern plugin must be selected too) : 
 
 ![Check jQUery UI Plugin](images/EclipseIDE_QUnitCheckPlugin.png)
 
