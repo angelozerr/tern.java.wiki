@@ -1,6 +1,6 @@
 [tern.js](http://ternjs.net/) provides the [node](https://github.com/marijnh/tern/blob/master/plugin/node.js) Tern plugin which gives a support for [Node.js](http://nodejs.org/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **node** tern plugin : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern / Modules** item and select the **node** tern plugin : 
 
 ![Check Node Plugin](images/EclipseIDE_NodeJSCheckNodePlugin.png)
 
