@@ -6,7 +6,7 @@ This support provides completion, hyperlink, text hover and validation for Closu
 
 # Closure configuration
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **closure** tern plugin : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **closure** tern plugin : 
 
 ![Select Closure Plugin](images/EclipseIDE_ClosureCheckPlugin.png)
 

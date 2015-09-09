@@ -1,6 +1,6 @@
 [tern.js](http://ternjs.net/) provides the [doc_comment](https://github.com/marijnh/tern/blob/master/plugin/doc_comment.js) tern plugin which gives a support for [JSDoc](http://usejsdoc.org/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **JSDoc Support** tern plugin : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **JSDoc Support** tern plugin : 
 
 ![Check JSDoc Plugin](images/EclipseIDE_JSDocCheckPlugin.png)
 

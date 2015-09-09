@@ -2,7 +2,7 @@
 
 You can play with the [online demo](ternjs.net/es6/doc/demo/#ES6) to see the Tern ES6 support.
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern** item and select the **ECMAScript 6** `version`: 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern** item and select the **ECMAScript 6** `version`: 
 
 ![Select ECMAScript Module](images/EclipseIDE_ECMAScriptCheckModule.png)
 

@@ -1,6 +1,6 @@
 [tern-jasmine](https://github.com/angelozerr/tern-jasmine) provides the [Jasmine](https://github.com/angelozerr/tern-jasmine/tree/master/jasmine.js) tern plugin which gives you a support for [Jasmine](http://jasmine.github.io/).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **jasmine** tern plugin : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **jasmine** tern plugin : 
 
 ![Select Jasmine Plugin](images/EclipseIDE_JasmineCheckPlugin.png)
 

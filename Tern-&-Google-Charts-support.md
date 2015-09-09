@@ -1,6 +1,6 @@
 [tern.googleapi](https://github.com/angelozerr/tern.googleapi) provides the [gcharts](https://github.com/angelozerr/tern.googleapi/tree/master/plugin) tern plugin which gives you a support for [Google Charts](https://developers.google.com/chart/interactive/docs/reference).
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Google Charts** tern plugin : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **Google Charts** tern plugin : 
 
 ![Select ExtJS Plugin](images/EclipseIDE_GChartCheckPlugin.png)
 

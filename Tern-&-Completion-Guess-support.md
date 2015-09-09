@@ -4,7 +4,7 @@ When completion is applied, it's possible to open a second completion with varia
 
 ![Completion applied](images/EclipseIDE_GuessTypesCompletionApplied.png)
 
-To activate this mode, you must check the Guess Completion tern plugin. After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **Completion Guess** tern plugin : 
+To activate this mode, you must check the Guess Completion tern plugin. After [installing](Installation-Update-Site) and [converting your project as Tern Project](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Project-Properties), click on **Tern / Modules** item and select the **Completion Guess** tern plugin : 
 
 ![tern completion](images/EclipseIDE_GuessTypesCheckPlugin.png)
 
