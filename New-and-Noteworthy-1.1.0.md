@@ -14,11 +14,25 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 # .tern-project
 
-1.1.0 uses `minimal_json 0.9.4` to format with indentation, `.tern-project` when it is saved.
+**1.1.0** uses `minimal_json 0.9.4` to format JSON with indentation; `.tern-project` is now saved with indentation:
+
+```json
+{
+  "plugins": {
+    "guess-types": {
+      
+    },
+    "outline": {
+      
+    }
+  },
+  "ecmaVersion": 5
+}
+```
 
 # Tern Property pages
 
-**Tern project properties** is available:
+[Tern project properties](Tern-Project-Properties) is available:
 
  * in `JavaScript / Tern` if your project has JavaScript Nature (JSDT):
  
@@ -27,4 +41,3 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
  * `Tern` if your project has NOT JavaScript Nature (JSDT):
  
 ![Property without JSDT](images/EclipseIDE_TernProjectPropertiesWithoutJSDT.png)
-
