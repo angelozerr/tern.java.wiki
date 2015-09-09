@@ -4,7 +4,7 @@
 
 ![jQuery Extension Completion](images/EclipseIDE_jQueryExtensionCSSSelectorsCompletion.png)
 
-After installing and converting your project as Tern Project (see [Tern-Eclipse-IDE](Tern-Eclipse-IDE)), open Project Properties, click on **Tern / Modules** item and select the **jQuery Extension** tern plugin ([ECMAScript](Tern-&-ECMAScript-support), [jQuery](Tern-&-jQuery-support), [Browser](Tern-&-Browser-support), [Browser Extension](Tern-&-Browser-Extension-support) tern plugins must be selected too) : 
+After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern / Modules** item and select the **jQuery Extension** tern plugin ([ECMAScript](Tern-&-ECMAScript-support), [jQuery](Tern-&-jQuery-support), [Browser](Tern-&-Browser-support), [Browser Extension](Tern-&-Browser-Extension-support) tern plugins must be selected too) : 
 
 ![Check jQuery Extension Plugin](images/EclipseIDE_jQueryExtensionCheckPlugin.png)
 
