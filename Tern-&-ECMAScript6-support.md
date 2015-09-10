@@ -18,7 +18,7 @@ Here a list of ES6 features:
 
 The tern-es6 support provides completion, hyperlink, navigation for ECMASCript 6, but not syntax coloration. JSDT should be improved for:
 
- * *Syntax coloration for ES6**. See [[ES6] Support for ECMAScript 6 syntax coloration (bug 477030)](https://bugs.eclipse.org/bugs/show_bug.cgi?id=477030).
+ * **Syntax coloration for ES6**. See [[ES6] Support for ECMAScript 6 syntax coloration (bug 477030)](https://bugs.eclipse.org/bugs/show_bug.cgi?id=477030).
 
  * **Validator for ES6**. See [[ES6] Support for ECMAScript 6 validation (bug 477031)](https://bugs.eclipse.org/bugs/show_bug.cgi?id=477031).
  
