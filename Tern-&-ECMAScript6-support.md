@@ -1,4 +1,4 @@
-[tern](http://ternjs.net/) provides a support for **ES6** with [ecma6.json](https://github.com/marijnh/tern/blob/master/defs/ecma6.json). It uses [acorn](https://github.com/marijnh/acorn) parser which is able to parse **ES6** JavaScript code.
+[tern](http://ternjs.net/) provides a support for **ES6** with [ecma6.json](https://github.com/marijnh/tern/blob/master/defs/ecma6.json). It uses [acorn](https://github.com/marijnh/acorn) parser which is able to parse **ES6** JavaScript code and provides completion, hyperlink for ES6 code.
 
 You can play with the [online demo](ternjs.net/es6/doc/demo/#ES6) to see the Tern ES6 support.
 
