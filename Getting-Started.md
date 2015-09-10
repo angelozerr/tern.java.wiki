@@ -16,6 +16,8 @@ If you want to use AngularJS, please install [AngularJS Eclipse](https://github.
 
 # Installation 
 
+**Tern IDE** is developped/tested with Eclipse 4.5 (Mars). It is advised to use this Eclipse version (even if Tern IDE could work with older version of Eclipse).
+
 To install **Tern IDE**, please read [Installation - Update Site](Installation-Update-Site) section.
 
 When you will use Tern IDE update site you will see that:
