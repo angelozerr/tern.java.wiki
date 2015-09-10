@@ -38,7 +38,7 @@ and benefit with [ES6 support](Tern-&-ECMAScript6-support) like [ES modules](Ter
 
 # Tern Property pages
 
-[Tern project properties](Tern-Project-Properties) is available:
+[Tern project properties](Tern-Eclipse-IDE#tern-project-properties) is available:
 
  * in `JavaScript / Tern` if your project has JavaScript Nature (JSDT):
  
