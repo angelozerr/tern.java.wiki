@@ -12,7 +12,10 @@ tern.js with [node.js](http://nodejs.org/). That's why you will see that, you mu
 
 ![jQuery completion](images/EclipseIDE_jQueryCompletionOnOn.png)
 
-If you want to use AngularJS, please install [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse) which is based on tern.java.
+If you want to use : 
+
+ * **AngularJS** please install [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse) which is based on tern.java.
+ * **Grunt/Gult** please install [JavaScript Build Eclipse](https://github.com/angelozerr/jsbuild-eclipse) which is based on tern.java.
 
 # Installation 
 
