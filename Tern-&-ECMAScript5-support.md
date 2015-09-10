@@ -2,7 +2,7 @@
 
 After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern** item and select the **ECMAScript 5** `version`: 
 
-![Select ECMAScript version](images/EclipseIDE_ECMAScriptSelectVersion.png)
+![Select ECMAScript version](images/EclipseIDE_ECMAScriptSelectVersion5.png)
 
 # Array
 
