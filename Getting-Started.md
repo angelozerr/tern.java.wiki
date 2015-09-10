@@ -12,11 +12,14 @@ tern.js with [node.js](http://nodejs.org/). That's why you will see that, you mu
 
 ![jQuery completion](images/EclipseIDE_jQueryCompletionOnOn.png)
 
-If you want to use AngularJS, please install [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse) which is based on tern.java.
+If you want to use : 
+
+ * **AngularJS** please install [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse) which is based on tern.java.
+ * **Grunt/Gult** please install [JavaScript Build Eclipse](https://github.com/angelozerr/jsbuild-eclipse) which is based on tern.java.
 
 # Installation 
 
-**Tern IDE** is developped/tested with Eclipse 4.4 (Luna). It is advised to use Luna (even if Tern IDE could work with older version of Eclipse).
+**Tern IDE** is developped/tested with Eclipse 4.5 (Mars). It is advised to use this Eclipse version (even if Tern IDE could work with older version of Eclipse).
 
 To install **Tern IDE**, please read [Installation - Update Site](Installation-Update-Site) section.
 
