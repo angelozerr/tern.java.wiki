@@ -12,7 +12,9 @@ Here a list of ES6 features:
 
 - [Modules support](Tern-&-ECMAScript-Modules-support)
 - [Class support](Tern-&-ECMAScript-Class-support)
-- [Promise](Tern-&-ECMAScript-Promise-support)    
+- [Promise](Tern-&-ECMAScript-Promise-support)
+
+TODO explain more features like template string, tuple, etc   
 
 # JSDT Limitation
 
