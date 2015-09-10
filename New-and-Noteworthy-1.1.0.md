@@ -2,6 +2,10 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 # Support for ES6
 
+tern-es6 was integrated. You can select ECMAScript version with Tern project property:
+
+![ECMAScript version](images/EclipseIDE_ECMAScriptSelectVersion.png)
+
 # Completion Guess
 
 [Completion guess](Tern-&-Completion-Guess-support) was improved for custom guessing.
