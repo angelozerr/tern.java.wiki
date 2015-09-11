@@ -16,7 +16,11 @@ tern script path can be configured :
 
 # Which version of tern.java?
 
-To avoid having freeze of Eclipse, you must install tern.java >= [1.0.0](New-and-Noteworthy-1.0.0) which provides the capability to [exclude path](Tern-Script-Path#includeexclude-tern-script-paths). 
+tern.java improves the problem of freeze in each release. So you must install [last version of tern.java](Installation-Update-Site):
+
+ * [1.0.0](New-and-Noteworthy-1.0.0) provides the capability to [exclude path](Tern-Script-Path#includeexclude-tern-script-paths).
+ * [0.9.0](New-and-Noteworthy-1.0.0) provides [Async tern completion](New-and-Noteworthy-0.9.0#async-tern-completion) to avoid freezing Eclipse when tern completion takes a long time.
 
 # Improvement ideas
+
  * idea to improve performance: use **tern condense** to analyze the first time a lot of js files and generate the result of the analyze with tern condense in file system. The second starts of tern server will use those result of analyze coming from file system
