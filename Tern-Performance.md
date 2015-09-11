@@ -4,7 +4,7 @@ When you have a **lot of JavaScript files** in your project, you can have **perf
 
 To have a good performance, here rules that you must follow : 
 
- * **don't parse JavaScript libraries * like jquery, angular, express, etc, if you have a tern plugin which support the JavaScript framework.
+ * **don't parse JavaScript libraries** like jquery, angular, express, etc, if you have a tern plugin which support the JavaScript framework.
  * **don't parse the whole JavaScript files** of your project. Parse only JavaScript files that you need.
 
 In tern.java, the parse of the JavaScript files is done the first time (when tern server is started) when tern completion, hyperlink, validation, hover is done. To know which JavaScript files must be parsed by tern, tern.java uses [tern script path](Tern-Script-Path) that you must configure. 
