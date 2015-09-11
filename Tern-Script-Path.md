@@ -1,5 +1,11 @@
-Before using Tern IDE features (completion, hyperlink, etc) in JavaScript files, you must configure **Tern Script Path** to load JavaScript of your project. 
-Tern Script Path can be compared to "Java Build Path" in Java context with the JDT Plugin.
+Before using Tern IDE features (completion, hyperlink, etc) in JavaScript files, you must configure **Tern Script Path** to load JavaScript of your project. Tern Script Path can be compared to "Java Build Path" in Java context with the JDT Plugin.
+
+Tern Script path can be configured : 
+
+ * at hand
+ * automatically by using JSDT Install Path.
+
+# Tern Script Path
 
 There exist 3 kinds of script path : 
 
@@ -78,3 +84,15 @@ If you expand file nodes, you will see the JS files which will be loaded :
 If you validate this configuration and you retry to open completion, you will see arr1, arr2 and arr3 : 
  
 ![Completion with Add Project](images/EclipseIDE_TernScriptPathsCompletionWithAddProject.png)
+
+# JSDT Install Path 
+
+## Include/Exclude Tern script paths
+
+When the completion, hyperlink, hover, validation is executed the first time tern.java load some JavaScript files according your configuration of tern script paths. 
+
+You can have performance problem, for instance if you use bower, npm which `download a lot of JavaScript files` inside `/bower_component` , `/node_modules` folder. Eclipse Mars excludes now by default those folders; tern.java is now able to use it.
+
+To improve performance, now you can `include/exclude JavaScripts files` to load by using `JSDT JavaScript / Include Path` : 
+
+![Include/Exclude path](images/EclipseIDE_TernSciptPathIncludeExcludeWithJSDT.png)
