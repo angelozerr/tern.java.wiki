@@ -85,7 +85,7 @@ If you validate this configuration and you retry to open completion, you will se
  
 ![Completion with Add Project](images/EclipseIDE_TernScriptPathsCompletionWithAddProject.png)
 
-# JSDT Install Path 
+# JSDT Include Path 
 
 ## Include/Exclude Tern script paths
 
