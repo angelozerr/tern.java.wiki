@@ -28,10 +28,6 @@ See [promise.js tests](https://github.com/marijnh/tern/blob/master/test/cases/pr
 
 ![Node Hover](images/EclipseIDE_NodeJSHoverOnRequire.png)
 
-## Node - Validation
-
-Node extension
-
 # RequireJS (required module)
 
 [RequireJS support](Tern-&-RequireJS-support) was improved to support required module. 
