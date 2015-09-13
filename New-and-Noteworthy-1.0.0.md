@@ -44,10 +44,6 @@ Node extension
 
 ![RequireJS Hyperlink](images/EclipseIDE_RequireJSHyperlinkOnRequiredModule.png)
 
-## Hover
-
-?
-
 ## Validation
 
 [RequireJS Extension](Tern-&-RequireJS-Extension-support) provides the capability to validate required module : 
