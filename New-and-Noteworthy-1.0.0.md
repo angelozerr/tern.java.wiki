@@ -84,7 +84,7 @@ Tern hyperlink is now available inside HTML editor :
 
 ![YUI Completion](images/EclipseIDE_YUICSSSelectorsCompletion.png)
 
-# YUI - Validation
+## YUI - Validation
 
 [Lint](Tern-Linter-Lint) validator was improved.
 
