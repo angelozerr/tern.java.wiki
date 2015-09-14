@@ -2,12 +2,6 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 # Support for ES6
 
-tern-es6 was integrated. You can select `ECMAScript version` with `Tern project property`:
-
-![ECMAScript version](images/EclipseIDE_ECMAScriptSelectVersion.png)
-
-and benefit with [ES6 support](Tern-&-ECMAScript6-support) like [ES modules](Tern-&-ECMAScript-Modules-support).
-
 # Completion Guess
 
 [Completion guess](Tern-&-Completion-Guess-support) was improved for custom guessing.
@@ -38,7 +32,7 @@ and benefit with [ES6 support](Tern-&-ECMAScript6-support) like [ES modules](Ter
 
 # Tern Property pages
 
-[Tern project properties](Tern-Eclipse-IDE#tern-project-properties) is available:
+[Tern project properties](Tern-Project-Properties) is available:
 
  * in `JavaScript / Tern` if your project has JavaScript Nature (JSDT):
  
@@ -47,3 +41,11 @@ and benefit with [ES6 support](Tern-&-ECMAScript6-support) like [ES modules](Ter
  * `Tern` if your project has NOT JavaScript Nature (JSDT):
  
 ![Property without JSDT](images/EclipseIDE_TernProjectPropertiesWithoutJSDT.png)
+
+# Phaser support
+
+Add a support for [Phaser](http://phaser.io/) :
+
+![Phaser Object Literal Completion](images/EclipseIDE_PhaserObjectLiteralCompletion.png)
+
+For more information, please read [Phaser](Tern-&-Phaser-support).

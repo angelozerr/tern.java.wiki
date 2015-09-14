@@ -28,6 +28,8 @@
         - [Class](Tern-&-ECMAScript-Class-support)
         - [Promise](Tern-&-ECMAScript-Promise-support)    
   - [ExtJS](Tern-&-ExtJS-support)
+  - **Game**
+    - [Phaser](Tern-&-Phaser-support)  
   - **Google**
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)
     - [Chrome Extension](Tern-&-Chrome-Extension-support)    

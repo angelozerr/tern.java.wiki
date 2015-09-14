@@ -86,6 +86,8 @@ Here a list of available tern modules :
     - [ES5](Tern-&-ECMAScript5-support)  
     - [ES6](Tern-&-ECMAScript6-support)  
   - [ExtJS](Tern-&-ExtJS-support)
+  - **Game**
+    - [Phaser](Tern-&-Phaser-support)  
   - **Google**
     - [Google Apps Script](Tern-&-Google-Apps-Script-support)
     - [Chrome Extension](Tern-&-Chrome-Extension-support)

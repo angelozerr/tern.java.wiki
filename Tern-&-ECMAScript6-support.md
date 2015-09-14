@@ -1,4 +1,4 @@
-[tern](http://ternjs.net/) provides a support for **ES6** with [ecma6.json](https://github.com/marijnh/tern/blob/master/defs/ecma6.json). It uses [acorn](https://github.com/marijnh/acorn) parser which is able to parse **ES6** JavaScript code and provides completion, hyperlink for ES6 code.
+[tern](http://ternjs.net/) provides a support for **ES6** with [ecma6.json](https://github.com/marijnh/tern/blob/master/defs/ecma6.json). It uses [acorn](https://github.com/marijnh/acorn) parser which is able to parse **ES6** JavaScript code.
 
 You can play with the [online demo](ternjs.net/es6/doc/demo/#ES6) to see the Tern ES6 support.
 
@@ -12,16 +12,11 @@ Here a list of ES6 features:
 
 - [Modules support](Tern-&-ECMAScript-Modules-support)
 - [Class support](Tern-&-ECMAScript-Class-support)
-- [Promise](Tern-&-ECMAScript-Promise-support)
-
-TODO explain more features like template string, tuple, etc   
+- [Promise](Tern-&-ECMAScript-Promise-support)    
 
 # JSDT Limitation
 
-The tern-es6 support provides completion, hyperlink, navigation for ECMASCript 6, but not syntax coloration. JSDT should be improved for:
-
- * **Syntax coloration for ES6**. See [[ES6] Support for ECMAScript 6 syntax coloration (bug 477030)](https://bugs.eclipse.org/bugs/show_bug.cgi?id=477030).
-
- * **Validator for ES6**. See [[ES6] Support for ECMAScript 6 validation (bug 477031)](https://bugs.eclipse.org/bugs/show_bug.cgi?id=477031).
+ * Syntax Highlight for ES6.
+ * Validator for ES6.
  
 To fix the problem with Validator, you can remove for the moment the JavaScript Nature (JSDT) from your project and use [Tern Linters](Tern-Linter). 
