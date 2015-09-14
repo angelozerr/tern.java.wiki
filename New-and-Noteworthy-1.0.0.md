@@ -22,33 +22,25 @@ See [promise.js tests](https://github.com/marijnh/tern/blob/master/test/cases/pr
 
 # Node  (required module)
 
-## Hover
+## Node - Hover
 
 [Node support](Tern-&-NodeJS-support) was improved to support hover for required module : 
 
 ![Node Hover](images/EclipseIDE_NodeJSHoverOnRequire.png)
 
-## Validation
-
-Node extension
-
 # RequireJS (required module)
 
 [RequireJS support](Tern-&-RequireJS-support) was improved to support required module. 
 
-## Completion 
+## RequireJS - Completion 
 
 ![RequireJS Completion](images/EclipseIDE_RequireJSCompletionOnRequiredModule.png)
 
-## Hyperlink
+## RequireJS - Hyperlink
 
 ![RequireJS Hyperlink](images/EclipseIDE_RequireJSHyperlinkOnRequiredModule.png)
 
-## Hover
-
-?
-
-## Validation
+## RequireJS - Validation
 
 [RequireJS Extension](Tern-&-RequireJS-Extension-support) provides the capability to validate required module : 
 
@@ -92,9 +84,11 @@ Tern hyperlink is now available inside HTML editor :
 
 ![YUI Completion](images/EclipseIDE_YUICSSSelectorsCompletion.png)
 
-# Validation
+## YUI - Validation
 
 [Lint](Tern-Linter-Lint) validator was improved.
+
+# tern-lint improvement
 
 ## Multiple type support
 
