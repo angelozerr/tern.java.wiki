@@ -5,9 +5,15 @@
 
 # New Preferences
 
+## ECMAScript
+
 Since [1.1.0](New-and-Noteworthy-1.1.0), Tern IDE provides an ECMAScript UI preferences. After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), click on **Tern** item and select the **ECMAScript** `version`: 
 
 ![Select ECMAScript version](images/EclipseIDE_ECMAScriptSelectVersion.png)
+
+## JSDoc
+
+tern can use `JSDoc` help the inference engine to discover types.
 
 # Old Preferences
 
