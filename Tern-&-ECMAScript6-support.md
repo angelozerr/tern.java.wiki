@@ -18,6 +18,8 @@ Here a list of ES6 features:
 
 At first please read https://gist.github.com/vrubezhny/18afdbf1194b59604c7d#file-wtp-jsdt-development-txt
 
+For ES6 support, JSDT have 2 big limitations:
+
  * Syntax Highlight for ES6.
  * Validator for ES6.
  
