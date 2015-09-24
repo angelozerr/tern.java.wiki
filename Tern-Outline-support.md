@@ -1,6 +1,6 @@
 [tern-outline](https://github.com/angelozerr/tern-outline) provides the [outline](https://github.com/angelozerr/tern-outline/outline.js) Tern plugin which gives a support for Outline. This plugin is used by `Tern Outline View` to fill it with the current content of JSDT JavaScript editor :
 
-![Tern Outline- Show View](images/EclipseIDE_TernOutlineCompareToOutline.png)
+![Tern Outline- Show View](images/EclipseIDE_TernExplorerCompareToOutline.png)
 
 This View provides the same features than JSDT Outline but it tries to improve it.
 
@@ -16,13 +16,13 @@ After installing and converting your project as Tern Project (see [Tern-Eclipse-
 
 Open the `Tern Outline View` with `Window/Show View/Other...` and select `JavaScript/Tern Outline`: 
 
-![Tern Outline- Show View](images/EclipseIDE_TernOutlineShowView.png)
+![Tern Outline- Show View](images/EclipseIDE_TernExplorerShowView.png)
 
 ## Use View
 
 The view displays the outline of the current JavaScript editor and is refreshed as soon as the editor content is changed:
 
-![Tern Outline](images/EclipseIDE_TernOutline.png)
+![Tern Outline](images/EclipseIDE_TernExplorer.png)
 
 # Tern Outline vs JSDT Outline
 
@@ -43,7 +43,7 @@ var n2 = arr;
 ```
 and compare the Tern Outline View with JSDT Outline:
 
-![Tern Outline- Show View](images/EclipseIDE_TernOutlineCompareToOutline.png)
+![Tern Outline- Show View](images/EclipseIDE_TernExplorerCompareToOutline.png)
 
 You can notice : 
 
@@ -60,7 +60,7 @@ As tern is based on acorn, it can parse ES6, so tern outline will be able to dis
 
 The tern outline will be able to display : 
 
- * angular modules, controllers like https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Outline-View
+ * angular modules, controllers like https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View
  * grunt/gulp tasks like https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started#build-explorer
 
 # Why an another View?
