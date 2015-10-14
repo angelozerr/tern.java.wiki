@@ -66,6 +66,6 @@ The JSHint file to use is saved inside `.tern-project` :
 Differences with the tern-jshint are : 
 
  * tern-jshint is able to validate JavaScript files with a WTP Tern Validator : so it provides as you type validation (not supported by jshint-eclipse) and Manula/Build validation.
- * tern-jshint is executed with node.js while jshint-eclipse is executed with Rhino.
+ * tern-jshint is executed with node.js while jshint-eclipse is executed with Rhino. Performance with tern-jshint should be better than jshint-eclipse.
  * tern-jshint highlight the text where there is an error while tern-jshint adds just a warning icon. 
- * jshint-eclipse has a powerfull support to match files which must be validated. Tern IDE must improve Tern Script path to ignore files for instance.
+ * jshint-eclipse has a powerfull support to match files which must be validated. Tern IDE uses JSDT Install Path where user can set complex pattern like minimatch.
