@@ -2,6 +2,15 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 # Support for ES6
 
+tern-es6 was integrated and provides 
+
+# Tern Outline
+
+[Tern Outline](Tern-Outline-support) was improved:
+
+ * to support ES6 features like ES6 class.
+ * to avoid freezing Eclipse when outline is refreshed with a big JavaScript files.
+
 # Completion Guess
 
 [Completion guess](Tern-&-Completion-Guess-support) was improved for custom guessing.
