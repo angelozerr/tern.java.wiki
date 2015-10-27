@@ -2,13 +2,16 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 # Support for ES6
 
-tern-es6 was integrated and provides 
+tern-es6 was integrated and provides ES6 features completion, hyperlink.
 
 # Tern Outline
 
 [Tern Outline](Tern-Outline-support) was improved:
 
- * to support ES6 features like ES6 class.
+ * to support ES6 features like ES6 class:
+ 
+![Tern Outline - ES6 Class](images/EclipseIDE_TernOutline_ES6Class.png)
+ 
  * to avoid freezing Eclipse when outline is refreshed with a big JavaScript file.
 
 # Completion Guess
