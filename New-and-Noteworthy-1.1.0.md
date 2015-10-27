@@ -56,4 +56,9 @@ A basic editor for `.tern-project` is now available:
 
 ![.tern-project editor](images/EclipseIDE_TernProjectEditor.png)
 
-It will be improved in the next version by using [WTP JSON Editor](https://github.com/angelozerr/eclipse-wtp-json) which will belong to soon to Eclipse WTP. You can add your idea in the [issue 358](https://github.com/angelozerr/tern.java/issues/358)
+It will be improved in the next version:
+
+ * by using [WTP JSON Editor](https://github.com/angelozerr/eclipse-wtp-json) which will belong to soon to Eclipse WTP to provide completion, coloration, validation. 
+ * with several tabs to configure it like PDE MANIFEST.MS editor.
+
+You can add your idea in the [issue 358](https://github.com/angelozerr/tern.java/issues/358)
