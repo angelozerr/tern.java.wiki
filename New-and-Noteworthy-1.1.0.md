@@ -49,3 +49,11 @@ Add a support for [Phaser](http://phaser.io/) :
 ![Phaser Object Literal Completion](images/EclipseIDE_PhaserObjectLiteralCompletion.png)
 
 For more information, please read [Phaser](Tern-&-Phaser-support).
+
+# .tern-project editor
+
+A basic editor for `.tern-project` is now available:
+
+![.tern-project editor](images/EclipseIDE_TernProjectEditor.png)
+
+It will be improved in the next version by using [WTP JSON Editor](https://github.com/angelozerr/eclipse-wtp-json) which will belong to soon to Eclipse WTP. You can add your idea in the [issue 358](https://github.com/angelozerr/tern.java/issues/358)
