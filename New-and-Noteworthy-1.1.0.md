@@ -9,7 +9,7 @@ tern-es6 was integrated and provides
 [Tern Outline](Tern-Outline-support) was improved:
 
  * to support ES6 features like ES6 class.
- * to avoid freezing Eclipse when outline is refreshed with a big JavaScript files.
+ * to avoid freezing Eclipse when outline is refreshed with a big JavaScript file.
 
 # Completion Guess
 
