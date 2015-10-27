@@ -2,3 +2,4 @@ Tern.java has in-built support for various node.js debuggers. From tern.java upd
 
 ### Supported debuggers
 - Webclipse JavaScript Debugger - Eclipse marketplace installation [![Eclipse install](https://marketplace.eclipse.org/sites/all/modules/custom/marketplace/images/installbutton.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2456312)
+- Nodeclipse JavaScript Debugger - [Nodeclipse on Github](https://github.com/Nodeclipse/nodeclipse-1), Eclipse marketplace installation [![Eclipse install](https://marketplace.eclipse.org/sites/all/modules/custom/marketplace/images/installbutton.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=759140)
