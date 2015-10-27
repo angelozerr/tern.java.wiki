@@ -10,6 +10,7 @@
 - **Tern Toolings**
     - [Tern Toolings](Tern-Toolings)
     - [Debugging tern.js](Debugging-tern.js-with-Nodeclipse)
+    - [Debugging tern.js on node.js](Debugging-Tern.js-on-Node.js)
     - [Creating Tern Plugins](Creating-Tern-Plugins)
     - [Development Resources](Tern-Toolings-Development-Resources)
 - **Tern Modules**
