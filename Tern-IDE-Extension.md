@@ -4,6 +4,8 @@
 
 This will allow Tern.java to be seamlessly integrated to other products. See [issue 38](https://github.com/angelozerr/tern.java/pull/38) and [issue 99](https://github.com/angelozerr/tern.java/issues/99#issuecomment-48016895) for discussion about this extension point.
 
+You can find a sample in the Eclispe project [ternNatureAdapters](https://github.com/angelozerr/tern.java/tree/master/samples/ternNatureAdapters)
+
 Other products may declare a custom project nature to be treated as a Tern nature by adding the following extension into some plugin.xml with 
 **tern.eclipse.ide.core.ternNatureAdapters** extension point.
 
