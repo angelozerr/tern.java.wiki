@@ -165,3 +165,14 @@ See Liferay IDE https://github.com/liferay/liferay-ide/blob/master/jsdt/plugins/
 This will allow to install tern modules with the **ternModuleInstalls** extension point. See [issue 322](https://github.com/angelozerr/tern.java/pull/322) and [issue 332](https://github.com/angelozerr/tern.java/issues/332) for discussion about this extension point.
 
 You can find the following sample in the Eclispe project [ternModuleInstalls](https://github.com/angelozerr/tern.java/tree/master/samples/ternModuleInstalls)
+
+```xml
+<extension
+      point="tern.eclipse.ide.core.ternModuleInstalls">
+   <moduleInstall
+         id="ternModuleInstalls.mylibrary"
+         name="Install Tern My Library"
+         src="modules/tern-mylibrary.zip">
+   </moduleInstall>	   
+</extension>
+```
