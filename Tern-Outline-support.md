@@ -54,7 +54,9 @@ You can notice :
 
 ## ES6
 
-As tern is based on acorn, it can parse ES6, so tern outline will be able to display ES6 class.
+As tern is based on acorn, it can parse ES6, so tern outline is able to display ES6 class.
+
+![](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_TernOutline_ES6Class.png)
 
 ## Extension
 
