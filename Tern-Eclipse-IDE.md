@@ -1,6 +1,6 @@
 # Tern IDE - Installation
 
-It is recommanded to use the Eclipse JEE distribution because Tern Eclipse IDE works with WebTools and JSDT (extends completion of JSDT), see the [Technical-information](technical information) and [issue #29](https://github.com/angelozerr/angularjs-eclipse/issues/29).
+It is recommanded to use the Eclipse JEE distribution because Tern Eclipse IDE works with WebTools and JSDT (extends completion of JSDT), see the [Technical-information](Technical-information) and [issue #29](https://github.com/angelozerr/angularjs-eclipse/issues/29).
 
 * Install Tern Eclipse IDE via the [update site](https://github.com/angelozerr/tern.java/wiki/Installation-Update-Site) or with Marketplace [![Eclipse install](https://marketplace.eclipse.org/sites/all/modules/custom/marketplace/images/installbutton.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1784264).
 * By default, tern.java uses **embed node.js**, so you can use tern.java out of box, but you can [configure Node.js](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js). 
