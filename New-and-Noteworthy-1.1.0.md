@@ -2,7 +2,11 @@ Here's a list of the most noteworthy things in the tern.java 1.1.0 release which
 
 # Support for ES6
 
-tern-es6 was integrated and provides ES6 features completion, hyperlink.
+tern-es6 was integrated and provides ES6 features completion, hyperlink. Here a screenshot with ES6 modules completion:
+
+![ES6 modules completion](images/EclipseIDE_ESModulesCompletion.png)
+
+See [ES6 features](https://github.com/angelozerr/tern.java/wiki/Tern-&-ECMAScript6-support) for more information.
 
 # Tern Outline
 
