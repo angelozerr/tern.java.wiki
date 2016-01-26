@@ -21,3 +21,20 @@ If you activate [Lint](Tern-Linter-Lint) linter, you can validate ES modules fro
 [Tern Outline](Tern-Outline-support) is able to display ES modules:
 
 ![ES Modules outline](images/EclipseIDE_ESModulesOutline.png)
+
+
+# Linter improvement
+
+## JSHint
+
+You can update .jshintrc config and if you change the content of JavaScript editor, the new config is used (TODO: refresh editor when .jshintrc is changed and saved).
+
+Error/Warning are improved.
+
+## ESLint
+
+[ESLint doesn't support range location](https://github.com/eslint/eslint/issues/3307), so you can just highlight error just with one character, but tern-eslint hacks it to support range:
+
+![ESLint syntax error](images/1.2.0/ESLintSyntaxErrorHighlight.png)
+
+You can update eslint.json config and if you change the content of JavaSCript editor, the new config is used (TODO: refresh editor when eslint.json is changed and saved).
