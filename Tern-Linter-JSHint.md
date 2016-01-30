@@ -8,7 +8,7 @@ After [installing](Installation-Update-Site) and [converting your project as Ter
 
 or go at `Tern / Validation / JSHint` and click on `Enable` checkbox.
 
-After that your JavaScript files are validate with JSHint : 
+After that your JavaScript files are validated with JSHint : 
 
 ![JSHint sample](images/EclipseIDE_JSHintSample.png)
 

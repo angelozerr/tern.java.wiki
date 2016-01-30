@@ -27,12 +27,23 @@ If you activate [Lint](Tern-Linter-Lint) linter, you can validate ES modules fro
 
 ## JSHint
 
+[JSHint support](Tern-Linter-JSHint) was improved.
+
+## Update .jshintrc on the fly
+
 You can update .jshintrc config and if you change the content of JavaScript editor, the new config is used (TODO: refresh editor when .jshintrc is changed and saved).
+
+## Error/Warning
 
 Error/Warning are improved.
 
 ## ESLint
 
+[ESLint support](Tern-Linter-ESLint) was improved.
+
+## Update eslint.json on the fly
+
+You can update eslint.json config and if you change the content of JavaScript editor, the new config is used (TODO: refresh editor when eslint.json is changed and saved).
 
 ### Highlight improvement
 
@@ -44,6 +55,6 @@ You can update eslint.json config and if you change the content of JavaSCript ed
 
 ### Quick Fix
 
-ESLint provides fix for some rules (see http://eslint.org/blog/2015/09/eslint-v1.4.0-released/, http://eslint.org/blog/2015/09/eslint-v1.5.0-released/, http://eslint.org/blog/2015/10/eslint-v1.6.0-released/) tern.java uses it for Quick Fix:
+ESLint provides [rules that support fixes]( http://eslint.org/docs/rules/). tern.java can use those fixes for `Quick Fix`:
 
-![ESLint quick fix](images/1.2.0/ESLintQuickFix.gif)
+![ESLint Quick Fix](images/EclipseIDE_ESLintQuickFix.gif)
