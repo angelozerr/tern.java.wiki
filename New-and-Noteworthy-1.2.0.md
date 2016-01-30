@@ -46,4 +46,4 @@ You can update eslint.json config and if you change the content of JavaSCript ed
 
 ESLint provides fix for some rules (see http://eslint.org/blog/2015/09/eslint-v1.4.0-released/, http://eslint.org/blog/2015/09/eslint-v1.5.0-released/, http://eslint.org/blog/2015/10/eslint-v1.6.0-released/) tern.java uses it for Quick Fix:
 
-![ESLint quick fix](images/1.2.0/ESLintQuickFix.png)
+![ESLint quick fix](images/1.2.0/ESLintQuickFix.gif)
