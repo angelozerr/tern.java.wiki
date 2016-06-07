@@ -6,6 +6,7 @@ If you wish you can see those JSON request/response which can b ehelpful:
 
  * if you wish to check that ternjs is working or discover a problem a(why my completion doesn't work?)
  * if you are developping a custom tern plugin.
+
 # How to use it?
 
 ![Console Property](images/EclipseIDE_TernConsoleProperty.png)
