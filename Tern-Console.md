@@ -8,8 +8,6 @@ If you wish you can see those JSON request/response which can b ehelpful:
  * if you are developping a custom tern plugin.
 # How to use it?
 
-Connect Tern server with console
-
 ![Console Property](images/EclipseIDE_TernConsoleProperty.png)
 
 Once you have activated this preference, if you try to open an HTML editor, validation is done and starts using tern server, the tern console opens automaticly and display JSON request/response : 
