@@ -2,22 +2,28 @@
 
 Tern IDE provides 2 Update Site for install it :
 
- * use http://oss.opensagres.fr/tern.repository/1.1.0/ if you wish to install the last release of tern IDE. (Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
+ * use http://oss.opensagres.fr/tern.repository/1.2.0/ if you wish to install the last release of tern IDE. (Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
 [sources](https://github.com/Nodeclipse/www.nodeclipse.org/tree/gh-pages/updates/anide) )
- * http://oss.opensagres.fr/tern.repository/1.2.0-SNAPSHOT/ if you wish to install the current version of Tern IDE which is not released. (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
+ * http://oss.opensagres.fr/tern.repository/1.3.0-SNAPSHOT/ if you wish to install the current version of Tern IDE which is not released. (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
 
 If you wish to use 
 
  * AngularJS Eclipse, please read [here](https://github.com/angelozerr/angularjs-eclipse/wiki/Getting-Started)
  * Grunt/Gulp, please read [here](https://github.com/angelozerr/jsbuild-eclipse/wiki/Getting-Started)
 
-## 1.2.0-SNAPSHOT (snapshot)
+## 1.3.0-SNAPSHOT (snapshot)
 
-Update site for 1.2.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/1.2.0-SNAPSHOT/
+Update site for 1.3.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/1.3.0-SNAPSHOT/
+
+See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-1.3.0) for more information.
+
+## 1.2.0 at 09/11/2015 (released)
+
+Update site for 1.2.0 is available at http://oss.opensagres.fr/tern.repository/1.2.0/
 
 See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-1.2.0) for more information.
 
-## 1.1.0 at 09/11/2015 (released)
+## 1.1.0 at 06/16/2016 (released)
 
 Update site for 1.1.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.repository/1.1.0/
 
