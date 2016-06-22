@@ -17,7 +17,7 @@ Update site for 1.3.0-SNAPSHOT is available at http://oss.opensagres.fr/tern.rep
 
 See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-1.3.0) for more information.
 
-## 1.2.0 at 09/11/2015 (released)
+## 1.2.0 at 09/11/2016 (released)
 
 Update site for 1.2.0 is available at http://oss.opensagres.fr/tern.repository/1.2.0/
 
