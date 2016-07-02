@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the tern.java 1.2.0 release which will be available for download at ?. You can see [issues for 1.2.0](https://github.com/angelozerr/tern.java/milestones/1.2.0) 
+Here's a list of the most noteworthy things in the tern.java 1.2.0 release which is available for download at 16/06/2016. You can see [issues for 1.2.0](https://github.com/angelozerr/tern.java/milestones/1.2.0) 
 
 # ES modules
 
