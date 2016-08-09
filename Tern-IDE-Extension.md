@@ -176,3 +176,70 @@ You can find the following sample in the Eclispe project [ternModuleInstalls](ht
    </moduleInstall>	   
 </extension>
 ```
+
+## nodeJSInstalls
+
+This extension point allows developers to specify their own Node.js install location. This can be done in two ways:
+
+1. A developer can implement _INodejsInstallProvider_ interface to programmatically tell Tern.java where Node.js is installed. This is useful for situations where you need to do some computations before specifying the location path.
+2. Bundle Node.js in the extending bundle and specify the location of the Node program relative to the bundle. If you ship Node.js in your bundle in the form of a ZIP archive, make sure you specify the ZIP location within the bundle using the _zip_ attribute.
+
+### Samples
+
+This is a sample of a location where the node program is expected to be in the PATH. You can find this example in the plugin.xml in [tern.eclipse.ide.server.nodejs.core](https://github.com/angelozerr/tern.java/blob/master/eclipse/tern.eclipse.ide.server.nodejs.core/plugin.xml).
+```xml
+<extension point="tern.eclipse.ide.server.nodejs.core.nodeJSInstalls" >
+	<install id="node-native" name="%nodeJSInstall.name" path="" />
+</extension>
+```
+This second sample shows you how you can specify a Node.js that is bundled in your plugin. You can find this sample in the [embedded tern.eclipse.ide.server.nodejs.embed.win32.win32.x86_64](https://github.com/angelozerr/tern.java/blob/master/eclipse/embed/tern.eclipse.ide.server.nodejs.embed.win32.win32.x86_64/plugin.xml) plugin.
+
+```xml
+<extension point="tern.eclipse.ide.server.nodejs.core.nodeJSInstalls" >
+	<install 
+		id="node-v4.2.4-win32-x86_64"
+		name="%nodeJSInstall_v4.2.4.name"
+		path="/node-v4.2.4-win32-x86_64/node.exe" 
+		zip="/node-v4.2.4-win32-x86_64.zip" />
+</extension>
+```
+
+If you don't specify a _zip_ value, then Tern.java will take the path as an uncompressed directory.
+
+The last scenario is for when you need to perform some computation before specifying the Node.js location, for instance for the case where you ship Node.js in a location other than your current bundle, or maybe you ship it as a tarball hence you need to uncompress it before adding that location to the registry. For this cases you can use the following approach:
+
+```xml
+<extension
+         point="tern.eclipse.ide.server.nodejs.core.nodeJSInstalls">
+      <install
+            class="myextension.nodejs.internal.core.NodeJSInstallProvider"
+            id="myextension.nodejs.core.install.provider"
+            name="My own Node.js">
+      </install>
+</extension>
+```
+
+As you can see in this scenario, you must provide a _name_, which is the displayed name in UI, an _id_ and a _class_ which must implement _tern.eclipse.ide.server.nodejs.core.INodejsInstallProvider_. This interface contains only one method with which you must return the location where the node program lives. Take this implementation as an example:
+
+```java
+public class NodeJSInstallProvider implements INodejsInstallProvider {
+
+	@Override
+	public File getPath() {
+		File nodeLocation = null;
+		nodeLocation = new File("/home/myhome/nodejs/bin/node");
+		if (nodeLocation != null && nodeLocation.canExecute()) {
+			return nodeLocation;
+		}
+		
+		// If doesn't exist, then uncompress it.
+		File baseDir = FileLocator.getBundleFile(Platform.getBundle("myPluginId"));
+		File tar = new File(baseDir, "myOwnNodeJS.tar");
+		nodeLocation = MyTarUtils.uncompress(tar);
+		
+		return nodeLocation;
+	}
+}
+```
+
+In this scenario, we are expecting a node program in _$HOME/nodejs/bin_ directory. If it doesn't exist, then its uncompressing a tarball archive that is in the current bundle.
