@@ -206,7 +206,7 @@ This second sample shows you how you can specify a Node.js that is bundled in yo
 
 If you don't specify a _zip_ value, then Tern.java will take the path as an uncompressed directory.
 
-The last scenario is for when you need to perform some computation before specifying the Node.js location, for instance for the case where you ship Node.js in a location other than your current bundle, or maybe you ship it as a tarball hence you need to uncompress it before adding that location to the registry. For this cases you can use the following approach:
+The last scenario is for when you need to perform some computation before specifying the Node.js location, for instance for the case where you ship Node.js in a location other than your current bundle, or maybe you ship it as a tarball hence you need to uncompress it before adding that location to the registry. For these cases you can use the following approach:
 
 ```xml
 <extension
@@ -228,7 +228,7 @@ public class NodeJSInstallProvider implements INodejsInstallProvider {
 	public File getPath() {
 		File nodeLocation = null;
 		nodeLocation = new File("/home/myhome/nodejs/bin/node");
-		if (nodeLocation != null && nodeLocation.canExecute()) {
+		if (nodeLocation.exists() && nodeLocation.canExecute()) {
 			return nodeLocation;
 		}
 		
@@ -242,4 +242,4 @@ public class NodeJSInstallProvider implements INodejsInstallProvider {
 }
 ```
 
-In this scenario, we are expecting a node program in _$HOME/nodejs/bin_ directory. If it doesn't exist, then its uncompressing a tarball archive that is in the current bundle.
+In this scenario, we are expecting a node program in _/home/myhome/nodejs/bin_ directory. If it doesn't exist, then its uncompressing a tarball archive that is in the current bundle.
