@@ -1,6 +1,6 @@
 # Tern Validation with ESLint
 
-[tern-eslint](https://github.com/angelozerr/tern-eslint) provides the [eslint.js](https://github.com/angelozerr/tern-eslint/blob/master/eslint.js) Tern plugin which is enable to validate your JavaScript files with ESLint.
+[tern-eslint](https://github.com/angelozerr/tern-eslint) provides the [eslint.js](https://github.com/angelozerr/tern-eslint/blob/master/eslint.js) Tern plugin which enables to validate your JavaScript files with ESLint.
 
 After [installing](Installation-Update-Site) and [converting your project as Tern Project](Tern-Eclipse-IDE#convert-to-tern-project), go at [Tern project property](Tern-Eclipse-IDE#tern-project-properties), you can check the **eslint** plugin. 
 
@@ -8,18 +8,18 @@ After [installing](Installation-Update-Site) and [converting your project as Ter
 
 or go at `Tern / Validation / ESLint` and click on `Enable` checkbox.
 
-After that you your JavaScript files are validated with ESLint : 
+After that your JavaScript files are validated with ESLint: 
 
 ![ESLint sample](images/EclipseIDE_ESLintSample.png)
 
-# ESLint Preferences : 
+# ESLint Preferences: 
 
 You can configure ESLint with UI project property page `Tern / Validation / ESLint`. 
 
-There are 2 means to configure ESLint : 
+There are 2 means to configure ESLint: 
 
- * **config** : it stores the ESLint configuration in the `.tern-project`.
- * **configFile** : it uses a ESLint config from a selected `eslint.json` file.
+ * **config**: it stores the ESLint configuration in the `.tern-project`.
+ * **configFile**: it uses a ESLint config from a selected `eslint.json` file.
 
 ## config
 
@@ -27,7 +27,7 @@ After checked the `Enable` checkbox, a treeview displays ESLint option that you 
 
 	TODO!
 
-The ESLint configuration is saved inside `.tern-project` :
+The ESLint configuration is saved inside `.tern-project`:
 
 ```json
 {
@@ -67,6 +67,6 @@ ESLint provides [rules that support fixes]( http://eslint.org/docs/rules/). tern
 
 ![ESLint Quick Fix](images/EclipseIDE_ESLintQuickFix.gif)
 
-# TODO : 
+# TODO: 
 
 Provide an UI Preferences to customize ESLint. See https://github.com/angelozerr/tern.java/issues/234
