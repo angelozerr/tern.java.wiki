@@ -15,7 +15,7 @@ tern.js with [node.js](http://nodejs.org/). That's why you will see that, you mu
 If you want to use : 
 
  * **AngularJS** please install [AngularJS Eclipse](https://github.com/angelozerr/angularjs-eclipse) which is based on tern.java.
- * **Grunt/Gult** please install [JavaScript Build Eclipse](https://github.com/angelozerr/jsbuild-eclipse) which is based on tern.java.
+ * **Grunt/Gulp** please install [JavaScript Build Eclipse](https://github.com/angelozerr/jsbuild-eclipse) which is based on tern.java.
 
 # Installation 
 
